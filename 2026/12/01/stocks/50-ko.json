@@ -1,0 +1,39 @@
+{
+  "schema": "mb/item@1",
+  "id": "ko",
+  "section": "stocks",
+  "ticker": "KO",
+  "name": "Coca-Cola",
+  "listing": "NYSE",
+  "price": 95.94,
+  "currency": "USD",
+  "change_abs": -1.46,
+  "change_pct_1d": -1.5,
+  "change_pct_5d": -1.08,
+  "change_pct_1m": 3.36,
+  "news": [
+    {
+      "id": "braun-144",
+      "headline": "Form 144 filed for 93,887 KO shares by officer Henrique Braun",
+      "summary": "The notice, accepted at 13:24 ET on 27 November, is for 93,887 shares obtained by option exercise and worth $9.16m at the $97.59 reference price it uses - routine diversification rather than a verdict, but this filer's first proposed sale since 12 November 2025, filed as the shares sit within 5% of both a $100.56 high and a $99.84 consensus target.",
+      "published": "2026-11-27",
+      "url": "https://www.sec.gov/Archives/edgar/data/1827313/000195004726011581/0001950047-26-011581-index.htm",
+      "source": "SEC EDGAR"
+    }
+  ],
+  "kind": "item",
+  "order": 50,
+  "as_of": "30 Nov 16:00 ET, close",
+  "sources": [
+    {
+      "url": "https://stockanalysis.com/stocks/KO/"
+    },
+    {
+      "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001827313&type=144&owner=include&count=10"
+    }
+  ],
+  "flags": [
+    "KO goes ex-dividend today, 1 December 2026, on the $0.53 quarterly payout ($2.12 a year, 2.21% at Monday's close) - Monday's move is about three times the ~0.55% the dividend removes, and it printed the session before the ex-date, so it is not a dividend effect.",
+    "Consensus target $99.84 against a 52-week high of $100.56: the stock is priced within 5% of both, which is the caveat on every 'defensive compounder' framing of this holding."
+  ]
+}

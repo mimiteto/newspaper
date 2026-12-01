@@ -1,0 +1,28 @@
+{
+  "schema": "mb/item@1",
+  "id": "dfnd",
+  "section": "stocks",
+  "ticker": "DFND",
+  "name": "SireN DIVCON Dividend Defender ETF",
+  "listing": "Cboe BZX",
+  "price": 43.22,
+  "currency": "USD",
+  "change_abs": -0.64,
+  "change_pct_1d": -1.46,
+  "kind": "item",
+  "text": "A 75% long / 25% short dividend-defender sleeve: 61 holdings, 38.82% in ten, $9.08m of assets, 1.75% expense ratio, and the largest single position is a government money-market fund (FGXXX) at 12.59%, which is what the short leg is parked in.",
+  "order": 120,
+  "as_of": "12 Dec 2025 - last print found, a year old",
+  "sources": [
+    {
+      "url": "https://stockanalysis.com/etf/DFND/history/"
+    },
+    {
+      "url": "https://stockanalysis.com/etf/DFND/"
+    }
+  ],
+  "flags": [
+    "No 30 November quote was found for DFND: Yahoo Finance returns no bars for the ticker at all, and stockanalysis.com's history for the fund stops at 12 December 2025 (open 43.22, high 43.22, low 43.22, close 43.22 on 787 shares) - that is the number printed here, dated as what it is.",
+    "The 27 November brief carried the same 43.22 as a half-day close with a 'thin trade' flag; the price had not moved because the data had not moved. That flag is wrong and this one replaces it."
+  ]
+}

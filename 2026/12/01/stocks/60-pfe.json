@@ -1,0 +1,38 @@
+{
+  "schema": "mb/item@1",
+  "id": "pfe",
+  "section": "stocks",
+  "ticker": "PFE",
+  "name": "Pfizer",
+  "listing": "NYSE",
+  "price": 28.59,
+  "currency": "USD",
+  "change_abs": 0.07,
+  "change_pct_1d": 0.25,
+  "change_pct_5d": 4.34,
+  "change_pct_1m": -4.54,
+  "news": [
+    {
+      "id": "oxbryta-withdrawal",
+      "headline": "FDA withdraws approval for Oxbryta (voxelotor)",
+      "summary": "The Federal Register notice published Monday withdraws both Global Blood Therapeutics applications for the sickle-cell drug (NDA 213137 and 216157) after the HOPE Kids 2 confirmatory trial failed to clear the benefit-risk bar and GBT asked for the withdrawal itself - the franchise closes without an enforcement fight, the notice sets no group guidance, and the shares closed up anyway.",
+      "published": "2026-11-30",
+      "url": "https://www.federalregister.gov/documents/2026-11-30/2026-24166/global-blood-therapeutics-withdrawal-of-approval-of-new-drug-application-for-oxbryta-voxelotor",
+      "source": "Federal Register"
+    }
+  ],
+  "kind": "item",
+  "order": 60,
+  "as_of": "30 Nov 16:01 ET, close",
+  "sources": [
+    {
+      "url": "https://stockanalysis.com/stocks/PFE/"
+    },
+    {
+      "url": "https://www.federalregister.gov/api/v1/documents.json?conditions%5Bterm%5D=Oxbryta&per_page=5"
+    }
+  ],
+  "flags": [
+    "Dividend mechanics from the quote page, not the news: $1.72 a year (6.02% at Monday's close), last ex-date 6 November 2026 - the next cash event on this line, and the reason a flat day here is still a paid day."
+  ]
+}

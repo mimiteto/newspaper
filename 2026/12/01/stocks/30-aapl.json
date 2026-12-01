@@ -1,0 +1,35 @@
+{
+  "schema": "mb/item@1",
+  "id": "aapl",
+  "section": "stocks",
+  "ticker": "AAPL",
+  "name": "Apple",
+  "listing": "NASDAQ",
+  "price": 354.0,
+  "currency": "USD",
+  "change_abs": -4.54,
+  "change_pct_1d": -1.27,
+  "change_pct_5d": 3.34,
+  "change_pct_1m": 1.46,
+  "news": [
+    {
+      "id": "openai-countersuit",
+      "headline": "OpenAI countersues Apple over trade secrets and hardware suppliers",
+      "summary": "OpenAI's counterclaims in California say Apple took its trade secrets through a former employee and discouraged hardware suppliers from working on OpenAI's devices, turning a poaching case into a two-sided fight over who is allowed to build AI hardware - the one market where Apple's margin story has no answers yet, and Monday's fall came while the rest of the mega-cap complex rallied.",
+      "published": "2026-11-28",
+      "url": "https://www.reuters.com/5f374b32b07b/technology/openai-countersues-apple-stealing-trade-secrets-ft-reports-2026-11-27/",
+      "source": "Reuters"
+    }
+  ],
+  "kind": "item",
+  "order": 30,
+  "as_of": "30 Nov 16:00 ET, close",
+  "sources": [
+    {
+      "url": "https://stockanalysis.com/stocks/AAPL/"
+    }
+  ],
+  "flags": [
+    "Apple's 52-week high is 360.83 and Monday's high 359.44 - the stock is 1.9% off a record while trading above the analyst consensus target of 347.36, so the pullback is from a level the Street says is too high."
+  ]
+}

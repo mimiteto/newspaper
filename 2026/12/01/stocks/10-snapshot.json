@@ -1,0 +1,25 @@
+{
+  "schema": "mb/item@1",
+  "id": "snapshot",
+  "section": "stocks",
+  "kind": "context",
+  "text": "S&P 500 7,344.73, +47.24 (+0.65%) on the day as a tech-led rebound carried November into December: the Nasdaq Composite gained 1.45% to 24,479 on Alphabet's 7.35% jump and Nvidia's 1.37%, while software lagged and Apple fell. Europe did not follow - the STOXX 600 finished Monday flat at 643.92 and closed the month 0.44% lower, its biggest one-month fall since September. EUR/USD 1.0894 and EUR/GBP 0.8349 on the European Central Bank's 30 November reference fixings; Xetra printed its 17:35-17:36 CET close and US names the 16:00 ET close, each stamped per item.",
+  "order": 10,
+  "sources": [
+    {
+      "url": "https://www.investing.com/news/stock-market-news/wall-st-futures-rise-as-ai-trade-steadies-after-volatile-run-5055288"
+    },
+    {
+      "url": "https://www.fool.com/coverage/stock-market-today/2026-11-30/stock-market-today-nov-30-alphabet-jumps-7-35-as-investors-rotate-back-into-ai-linked-mega-caps/"
+    },
+    {
+      "url": "https://www.morningstar.com/news/dow-jones/202611306248/stoxx-europe-600-index-ends-the-month-044-lower-at-64392-data-talk"
+    },
+    {
+      "url": "https://api.frankfurter.dev/v1/latest?base=EUR&symbols=USD,GBP"
+    },
+    {
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EGSPC?range=3mo&interval=1d"
+    }
+  ]
+}

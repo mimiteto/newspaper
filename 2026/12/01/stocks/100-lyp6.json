@@ -1,0 +1,72 @@
+{
+  "schema": "mb/item@1",
+  "id": "lyp6",
+  "section": "stocks",
+  "ticker": "LYP6",
+  "name": "Amundi Core STOXX Europe 600 UCITS ETF Acc",
+  "listing": "Xetra",
+  "price": 318.65,
+  "currency": "EUR",
+  "change_abs": -0.15,
+  "change_pct_1d": -0.05,
+  "change_pct_5d": 1.06,
+  "change_pct_1m": -0.2,
+  "holdings": [
+    {
+      "rank": 1,
+      "name": "ASML Holding N.V.",
+      "weight_pct": 3.38,
+      "as_of": "25 Nov 2026"
+    },
+    {
+      "rank": 2,
+      "name": "Roche Holding AG",
+      "weight_pct": 2.38,
+      "as_of": "25 Nov 2026"
+    },
+    {
+      "rank": 3,
+      "name": "Novartis AG",
+      "weight_pct": 2.05,
+      "as_of": "25 Nov 2026"
+    },
+    {
+      "rank": 4,
+      "name": "AstraZeneca PLC",
+      "weight_pct": 1.98,
+      "as_of": "25 Nov 2026"
+    },
+    {
+      "rank": 5,
+      "name": "HSBC Holdings plc",
+      "weight_pct": 1.92,
+      "as_of": "25 Nov 2026"
+    }
+  ],
+  "news": [
+    {
+      "id": "november-fall",
+      "headline": "STOXX 600 ends November 0.44% lower at 643.92",
+      "summary": "Monday was flat (+0.01%) and a third straight gain, but the month closed -0.44% and -2.83 points, the largest one-month point and percentage fall since September 2026, on AI-outlook nerves and Spain's political shift; the index is still up 2.86% in the last three sessions, which is the shape this fund carried into December.",
+      "published": "2026-11-30",
+      "url": "https://www.morningstar.com/news/dow-jones/202611306248/stoxx-europe-600-index-ends-the-month-044-lower-at-64392-data-talk",
+      "source": "Dow Jones / Morningstar"
+    }
+  ],
+  "kind": "item",
+  "text": "11.71% of the fund in five names, 19.64% in ten, out of 611 holdings and EUR 22.33bn. Top five weights per stockanalysis.com, updated 25 Nov 2026:",
+  "order": 100,
+  "as_of": "30 Nov 17:36 CET, delayed",
+  "sources": [
+    {
+      "url": "https://stockanalysis.com/quote/etr/LYP6/holdings/"
+    },
+    {
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/LYP6.DE?range=3mo&interval=1d"
+    }
+  ],
+  "flags": [
+    "The month's -0.44% is the index's, quoted from Dow Jones data at the 17:36 CET close; the fund's own monthly figure would be a euro print against a different close and is not printed.",
+    "SAP is the fund's eighth-largest holding at 1.47%, so the DAX-tape stories this week touch it - but LYP6 tracks the 611-name STOXX Europe 600, top-weighted in ASML, and is not a DAX or EURO STOXX 50 fund."
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "schema": "mb/item@1",
+  "id": "ubu7",
+  "section": "stocks",
+  "ticker": "UBU7",
+  "name": "UBS Core MSCI World UCITS ETF dis",
+  "listing": "Xetra",
+  "price": 108.45,
+  "currency": "EUR",
+  "change_abs": 1.12,
+  "change_pct_1d": 1.04,
+  "holdings": [
+    {
+      "rank": 1,
+      "name": "Apple Inc",
+      "weight_pct": 6.08,
+      "as_of": "24 Nov 2026"
+    },
+    {
+      "rank": 2,
+      "name": "NVIDIA Corporation",
+      "weight_pct": 4.18,
+      "as_of": "24 Nov 2026"
+    },
+    {
+      "rank": 3,
+      "name": "Microsoft Corporation",
+      "weight_pct": 4.1,
+      "as_of": "24 Nov 2026"
+    },
+    {
+      "rank": 4,
+      "name": "Alphabet Inc",
+      "weight_pct": 3.42,
+      "as_of": "24 Nov 2026"
+    },
+    {
+      "rank": 5,
+      "name": "Amazon.com, Inc.",
+      "weight_pct": 2.86,
+      "as_of": "24 Nov 2026"
+    }
+  ],
+  "kind": "item",
+  "text": "20.64% of the fund in five names, 26.36% in ten, out of 1,256 holdings and EUR 2.25bn. Top five weights per stockanalysis.com, updated 24 Nov 2026:",
+  "order": 90,
+  "as_of": "30 Nov 17:36 CET, delayed",
+  "sources": [
+    {
+      "url": "https://stockanalysis.com/quote/etr/UBU7/holdings/"
+    }
+  ],
+  "flags": [
+    "Holdings here are dated 24 Nov 2026, two days behind the S&P sleeve's 26 Nov refresh: the same five names, with NVIDIA and Microsoft swapped at second and third because the MSCI World weight is global and the S&P weight is not."
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "schema": "mb/item@1",
+  "id": "dkng",
+  "section": "stocks",
+  "ticker": "DKNG",
+  "name": "DraftKings",
+  "listing": "NASDAQ",
+  "price": 17.83,
+  "currency": "USD",
+  "change_abs": 0.0,
+  "change_pct_1d": 0.0,
+  "change_pct_5d": 12.85,
+  "change_pct_1m": -13.95,
+  "news": [
+    {
+      "id": "dkex-volume",
+      "headline": "StoneX keeps Buy and a $30 target as DKeX weekly volume jumps 25.5%",
+      "summary": "DraftKings' own prediction exchange traded $1.68bn of contract face value in the week to 27 November, 25.5% above the prior week against 14.9% for the ten tracked exchanges and 12.8% for Kalshi, lifting its share 34 basis points to 4.00% - the first hard volume datapoint behind the $650-700m Predictions spend that cut the stock 21% in November.",
+      "published": "2026-11-30",
+      "url": "https://www.investing.com/news/analyst-ratings/draftkings-stock-holds-buy-rating-as-dkex-volume-surges-255-93CH-5055578",
+      "source": "Investing.com"
+    }
+  ],
+  "kind": "item",
+  "order": 70,
+  "as_of": "30 Nov 16:00 ET, close",
+  "sources": [
+    {
+      "url": "https://stockanalysis.com/stocks/DKNG/"
+    }
+  ],
+  "flags": [
+    "Monday traded down to 17.44 and closed level with Friday, so the day itself carries no information after a +12.85% week; StoneX's $30 sits against a Morgan Stanley Equal Weight and $23 from 23 November.",
+    "Volume on the DKeX figure is contract face value from StoneX via Investing.com, and the item is AI-assisted copy reviewed by an editor - the underlying weekly number is not a company filing."
+  ]
+}

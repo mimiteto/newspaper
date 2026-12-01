@@ -1,0 +1,48 @@
+{
+  "schema": "mb/item@1",
+  "id": "sapse",
+  "section": "stocks",
+  "ticker": "SAP.DE",
+  "name": "SAP SE",
+  "listing": "Xetra",
+  "price": 192.36,
+  "currency": "EUR",
+  "change_abs": -3.28,
+  "change_pct_1d": -1.68,
+  "change_pct_5d": 3.23,
+  "change_pct_1m": -8.94,
+  "news": [
+    {
+      "id": "software-rotation",
+      "headline": "Among the day's biggest Euro Stoxx 50 losers as money rotates from software into chips",
+      "summary": "No new company disclosure explains Monday: aktiencheck attributes the fall to a rotation into semiconductors, with Salesforce, ServiceNow, Adobe, Atlassian, Workday and Intuit also down on a blog post from Anthropic's chief about replacing external software with in-house builds - the disintermediation fear that is the actual thesis risk in this holding, not the headline.",
+      "published": "2026-11-30",
+      "url": "https://aktiencheck.de/artikel/sap-aktie-rutscht-unter-193-euro-eurostoxx50-verlierer-des-tages-stellenabbau",
+      "source": "AktienCheck"
+    },
+    {
+      "id": "handelsblatt-15000",
+      "headline": "Handelsblatt puts the job-cut figure as high as 15,000",
+      "summary": "After Bloomberg reported at least 10,000 positions, Handelsblatt now cites up to 15,000, still unconfirmed and not yet put to the works council, with a handover of tasks due by end of March - and CFO Dominik Asam speaks at a UBS technology conference today, where the market expects comment on both the restructuring and a fourth quarter that carries roughly half the year's bookings.",
+      "published": "2026-11-30",
+      "url": "https://aktiencheck.de/artikel/sap-aktie-handelsblatt-nennt-bis-zu-15000-stellen",
+      "source": "AktienCheck"
+    }
+  ],
+  "kind": "item",
+  "order": 20,
+  "as_of": "30 Nov 17:36 CET, delayed",
+  "sources": [
+    {
+      "url": "https://stockanalysis.com/quote/etr/SAP/"
+    },
+    {
+      "url": "https://www.finanzen.ch/nachrichten/aktien/sap-aktie-kursbewegung-30-11-2026-1031803626"
+    }
+  ],
+  "flags": [
+    "Neither job-cut figure is confirmed by SAP: Bloomberg's 'at least 10,000' and Handelsblatt's 'up to 15,000' are both press reports, the works council has not been informed, and SAP's position is that it does not comment on speculation - aktiencheck puts any decision no earlier than the year-end results, scheduled 28 January 2027.",
+    "A US write-up printed Monday's move in SAP as -3.05% - that is the New York ADR session in dollars, not the -1.68% Xetra close in euros printed here.",
+    "UBS confirms Neutral with a EUR 215 target (Michael Briest) against a 29-analyst consensus of EUR 243.54; UBS sees margin headroom in the restructuring, which is the same report the bears are trading."
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "schema": "mb/item@1",
+  "id": "msft",
+  "section": "stocks",
+  "ticker": "MSFT",
+  "name": "Microsoft",
+  "listing": "NASDAQ",
+  "price": 487.2,
+  "currency": "USD",
+  "change_abs": -5.65,
+  "change_pct_1d": -1.15,
+  "change_pct_5d": 0.55,
+  "change_pct_1m": -8.1,
+  "news": [
+    {
+      "id": "dma-gatekeeper",
+      "headline": "EU set to label Azure a DMA 'gatekeeper'",
+      "summary": "Reuters reports the European Commission will find Microsoft Azure - 21% of global cloud infrastructure, behind AWS at 28% - a gatekeeper under the Digital Markets Act, adding interoperability, data-portability and self-preferencing conditions on top of the ones it has been arguing about since June; the cost and design consequences for Azure are the number this holding is valued on, and none of them are in a model yet.",
+      "published": "2026-11-30",
+      "url": "https://www.investing.com/news/stock-market-news/amazon-microsoft-cloud-units-to-fall-under-new-onerous-big-tech-gatekeeper-rules-sources-say-5056432",
+      "source": "Reuters / Investing.com"
+    }
+  ],
+  "kind": "item",
+  "order": 40,
+  "as_of": "30 Nov 16:00 ET, close",
+  "sources": [
+    {
+      "url": "https://stockanalysis.com/stocks/MSFT/"
+    }
+  ]
+}

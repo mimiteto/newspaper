@@ -1,0 +1,62 @@
+{
+  "schema": "mb/item@1",
+  "id": "vhyl",
+  "section": "stocks",
+  "ticker": "VHYL",
+  "name": "Vanguard FTSE All-World High Div Yield UCITS ETF USD dist",
+  "listing": "Euronext Amsterdam",
+  "price": 83.3,
+  "currency": "EUR",
+  "change_abs": 0.56,
+  "change_pct_1d": 0.67,
+  "change_pct_5d": 2.05,
+  "change_pct_1m": 0.09,
+  "holdings": [
+    {
+      "rank": 1,
+      "name": "JPMorgan Chase & Co.",
+      "weight_pct": 2.04,
+      "as_of": "31 Oct 2026"
+    },
+    {
+      "rank": 2,
+      "name": "Samsung Electronics Co., Ltd.",
+      "weight_pct": 1.76,
+      "as_of": "31 Oct 2026"
+    },
+    {
+      "rank": 3,
+      "name": "ExxonMobil Holdings Corporation",
+      "weight_pct": 1.75,
+      "as_of": "31 Oct 2026"
+    },
+    {
+      "rank": 4,
+      "name": "Johnson & Johnson",
+      "weight_pct": 1.49,
+      "as_of": "31 Oct 2026"
+    },
+    {
+      "rank": 5,
+      "name": "AbbVie Inc.",
+      "weight_pct": 1.18,
+      "as_of": "31 Oct 2026"
+    }
+  ],
+  "kind": "item",
+  "text": "8.22% of the fund in five names, 12.67% in ten, out of 2,431 holdings and EUR 10.48bn. Top five weights per stockanalysis.com, updated 31 Oct 2026:",
+  "order": 110,
+  "as_of": "30 Nov 17:35 CET, Euronext Amsterdam close",
+  "sources": [
+    {
+      "url": "https://stockanalysis.com/quote/ams/VHYL/holdings/"
+    },
+    {
+      "url": "https://etftrace.com/fund/VHYL"
+    }
+  ],
+  "flags": [
+    "This line is quoted fresh today: stockanalysis.com now carries the Amsterdam listing (AMS:VHYL), which last week it did not - the 27 November brief had to fall back to a stale Amsterdam close and name VGWD as the Xetra line for this ISIN.",
+    "ETF Trace's 50-largest list, also dated 31 Oct 2026, rounds the same five to 2.0 / 2.0 / 1.7 / 1.5 / 1.2; the two-decimal stockanalysis weights are printed here, and neither source's portfolio is live."
+  ]
+}
