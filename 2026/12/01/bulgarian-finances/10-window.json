@@ -1,0 +1,22 @@
+{
+  "schema": "mb/item@1",
+  "id": "window",
+  "section": "bulgarian-finances",
+  "kind": "context",
+  "text": "Прозорецът е 30 ноември - 1 декември 2026 г.: данъчният пакет за 2027 г. преминава от текста в неговото тълкуване (ДДС при нови сгради), Кодексът на труда добави санкция за самия работник, бюджетната комисия е свикана извънредно днес по четири фискални закона, а Държавен вестник излезе с промени в ЗЧРБ. Ново решение за МРЗ в прозореца не открити - най-новото остава приемането на бюджета и на бюджета на ДОО на първо четене на 25 ноември, което е извън двата дни; проверени са БНТ, БНР, Investor.bg, Mediapool, Darik, Vesti.bg, bTV Новини, capital.bg, eurocom.bg, dv.parliament.bg и парламент.bg.",
+  "order": 10,
+  "sources": [
+    {
+      "url": "https://www.bntnews.bg/"
+    },
+    {
+      "url": "https://www.investor.bg/"
+    },
+    {
+      "url": "https://dv.parliament.bg/DVWeb/"
+    },
+    {
+      "url": "https://www.parliament.bg/bg/committees-sitting"
+    }
+  ]
+}
