@@ -1,0 +1,8 @@
+{
+  "schema": "mb/item@1",
+  "id": "generation",
+  "section": "weather",
+  "kind": "context",
+  "text": "Generated 2026-12-01 03:18 Europe/Sofia from an open-meteo run whose current block is stamped 02:30 local and an air-quality block stamped 02:00, cross-checked against wttr.in's reading of the same air and against the open-meteo air-quality API; a pre-dawn run, so everything below is today's forecast rather than today's weather.",
+  "order": 10
+}

@@ -1,0 +1,22 @@
+{
+  "schema": "mb/item@1",
+  "id": "conditions",
+  "section": "weather",
+  "provider": "open-meteo + wttr.in",
+  "kind": "item",
+  "label": "Conditions",
+  "text": "Mainly clear at 02:30 - WMO code 1, 22 % cloud cover, 81 % humidity, a 5.2 km/h wind with 12.6 km/h gusts - and the hourly series then holds WMO code 0 (clear) unbroken from 04:00 to 16:00, with the daily code 2 (partly cloudy) only for the record and the cloud returning after 23:00; wttr.in has partly cloud now, sunny at midday, a 5 km/h wind and 10 km visibility, and calls tonight's window smoky haze on 4 km.",
+  "order": 30,
+  "as_of": "02:30 local",
+  "sources": [
+    {
+      "url": "https://api.open-meteo.com/v1/forecast?latitude=42.7382&longitude=23.5975&current=temperature_2m,relative_humidity_2m,apparent_temperature,is_day,precipitation,weather_code,cloud_cover,wind_speed_10m,wind_gusts_10m&daily=temperature_2m_max,temperature_2m_min,weather_code,sunrise,sunset&hourly=temperature_2m,precipitation,precipitation_probability,weather_code&timezone=Europe%2FSofia&forecast_days=3"
+    },
+    {
+      "url": "https://wttr.in/Novi+Iskar?2nqT"
+    }
+  ],
+  "flags": [
+    "The 10 km to 4 km visibility drop and the 'smoky haze' label are wttr.in only - open-meteo reports no visibility in the block used, so the two are not a contradiction to resolve, just one provider's night-time inversion reading."
+  ]
+}

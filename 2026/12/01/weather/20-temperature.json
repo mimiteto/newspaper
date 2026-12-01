@@ -1,0 +1,24 @@
+{
+  "schema": "mb/item@1",
+  "id": "temperature",
+  "section": "weather",
+  "metric": "air_temperature",
+  "provider": "open-meteo",
+  "kind": "item",
+  "label": "Temperature today",
+  "text": "High -2.3 °C / low -12.3 °C, with -8.7 °C (feels like -12.9 °C) at the 02:30 reference and the peak sitting in the 14:00 hour; the whole day stays below zero, the overnight floor around 07:00-08:00 is near -11 °C, and tomorrow is colder still at night (-13.3 °C) for a barely higher -1.6 °C high.",
+  "order": 20,
+  "as_of": "02:30 local",
+  "sources": [
+    {
+      "url": "https://api.open-meteo.com/v1/forecast?latitude=42.7382&longitude=23.5975&current=temperature_2m,relative_humidity_2m,apparent_temperature,is_day,precipitation,weather_code,cloud_cover,wind_speed_10m,wind_gusts_10m&daily=temperature_2m_max,temperature_2m_min,apparent_temperature_max,apparent_temperature_min,precipitation_sum,precipitation_probability_max,precipitation_hours,weather_code,wind_speed_10m_max,wind_gusts_10m_max,sunrise,sunset,daylight_duration,uv_index_max&hourly=temperature_2m,precipitation,precipitation_probability,weather_code&timezone=Europe%2FSofia&forecast_days=3"
+    },
+    {
+      "url": "https://wttr.in/Novi+Iskar?2nqT"
+    }
+  ],
+  "flags": [
+    "Today's high is -2.3 °C on open-meteo against roughly -6 °C in wttr.in's midday slot, and the two providers disagree now as well: -8.7 °C (feels -12.9 °C) versus -10 °C (feels -13 °C) - the same air, two numbers, and the gap is larger than the afternoon thaw.",
+    "open-meteo's daily low of -12.3 °C is not reachable in the hourly array, whose coldest hour today is -12.1 °C at 22:00-23:00; the daily figure is taken from finer 15-minute data, so the -12 °C is quoted as an overnight floor and not as an hourly value."
+  ]
+}

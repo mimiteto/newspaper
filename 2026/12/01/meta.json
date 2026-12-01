@@ -1,0 +1,14 @@
+{
+  "schema": "mb/day@1",
+  "date": "2026-12-01",
+  "location": "Novi Iskar",
+  "timezone": "Europe/Sofia",
+  "started": "2026-12-01T02:42:48+02:00",
+  "finished": "",
+  "sections": [
+    "weather",
+    "stocks",
+    "bulgarian-finances"
+  ],
+  "source": "pi morning-brief"
+}

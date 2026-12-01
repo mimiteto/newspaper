@@ -1,0 +1,23 @@
+{
+  "schema": "mb/item@1",
+  "id": "air_daylight",
+  "section": "weather",
+  "metric": "air_quality_index",
+  "provider": "open-meteo air-quality API",
+  "kind": "item",
+  "label": "Air & daylight",
+  "text": "US AQI 40 (european_aqi 24) at 02:00 with PM10 8.5 and PM2.5 7.0 µg/m³, ozone 62, NO2 3.8, SO2 1.6 and dust 0 - but the hourly index climbs all day to 51 by 22:00 as PM2.5 roughly triples to about 19 µg/m³ in the evening, crossing from good into moderate after 20:00; the sun gives 9 h 16 min of daylight between 07:36 and 16:52 with a maximum UV index of 2.35.",
+  "order": 50,
+  "as_of": "02:00 local",
+  "sources": [
+    {
+      "url": "https://air-quality-api.open-meteo.com/v1/air-quality?latitude=42.7382&longitude=23.5975&current=european_aqi,us_aqi,pm10,pm2_5,carbon_monoxide,nitrogen_dioxide,ozone,sulphur_dioxide,dust&hourly=us_aqi,pm2_5&timezone=Europe%2FSofia&forecast_days=2"
+    },
+    {
+      "url": "https://api.open-meteo.com/v1/forecast?latitude=42.7382&longitude=23.5975&daily=sunrise,sunset,daylight_duration,uv_index_max&timezone=Europe%2FSofia&forecast_days=3"
+    }
+  ],
+  "flags": [
+    "The AQI path and the evening PM2.5 peak are model fields from the air-quality API (CAMS), not a station measurement for Novi Iskar, and they are the one number here with no wttr.in cross-check."
+  ]
+}

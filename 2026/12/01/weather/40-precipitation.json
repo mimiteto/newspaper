@@ -1,0 +1,22 @@
+{
+  "schema": "mb/item@1",
+  "id": "precipitation",
+  "section": "weather",
+  "provider": "open-meteo",
+  "kind": "item",
+  "label": "Precipitation",
+  "text": "Nothing falls - today's daily sum is 0.0 mm over 0.0 precipitation hours with a maximum hourly probability of 0 %, and tomorrow is identical at 0.0 mm and 0 % - so the water story is ice: with the afternoon peak at -2.3 °C today and -1.6 °C tomorrow, no surface thaws, and the wind stays light at 6.6 km/h maximum (16.9 km/h gusts) all day.",
+  "order": 40,
+  "as_of": "02:30 local",
+  "sources": [
+    {
+      "url": "https://api.open-meteo.com/v1/forecast?latitude=42.7382&longitude=23.5975&daily=precipitation_sum,precipitation_probability_max,precipitation_hours,wind_speed_10m_max,wind_gusts_10m_max&hourly=precipitation,precipitation_probability&timezone=Europe%2FSofia&forecast_days=3"
+    },
+    {
+      "url": "https://wttr.in/Novi+Iskar?2nqT"
+    }
+  ],
+  "flags": [
+    "Both providers agree on dry for once: wttr.in prints 0.0 mm with 6 % and 13 % hourly probability for today's noon and night slots, and 4 % and 5 % for tomorrow."
+  ]
+}
