@@ -1,0 +1,27 @@
+{
+  "schema": "mb/item@1",
+  "id": "budget-2027-second-reading",
+  "section": "bulgarian-finances",
+  "topic": "ДДС",
+  "kind": "item",
+  "label": "Бюджет 2027: 11 предложения за промени преди второто четене",
+  "text": "Справка на Economic.bg в сайта на Народното събрание към сутринта на 1 декември брои едва 11 предложения за промени, внесени от парламентарни групи, при краен срок за внасяне 2 декември, след като бюджетът мина на първо четене със 126 гласа само с подкрепата на „Прогресивна България“.",
+  "order": 10,
+  "sources": [
+    {
+      "url": "https://www.economic.bg/bg/a/view/budjet-2027-vyrvi-kym-vtoro-chetene-s-oskydni-predlojenija-za-promeni"
+    },
+    {
+      "url": "https://www.bta.bg/bg/news/economy/1254587-parlamentat-prie-na-parvo-chetene-zakonoproekta-za-darzhavniya-byudzhet-za-2027-"
+    },
+    {
+      "url": "https://news.google.com/rss/search?q=бюджет 2027 when:2d&hl=bg&gl=BG&ceid=BG:bg"
+    },
+    {
+      "url": "https://www.economic.bg/rss.xml"
+    }
+  ],
+  "flags": [
+    "Първото четене (25 ноември) е извън прозореца от два дни; в прозореца е подготовката за второто — параметрите (дефицит 3,5% от БВП на касова и 4,2% на начислена основа, нов дълг до 8,6 млрд. евро) са от съобщението на БТА от 25 ноември."
+  ]
+}
