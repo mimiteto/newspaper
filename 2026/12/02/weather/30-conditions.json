@@ -1,0 +1,23 @@
+{
+  "schema": "mb/item@1",
+  "id": "conditions",
+  "section": "weather",
+  "provider": "open-meteo",
+  "kind": "item",
+  "label": "Conditions",
+  "text": "Fog now with 99% humidity and a near-calm 2.9 km/h west wind, thinning to partly cloudy from mid-morning, and it stays dry and almost windless all day at a 5.2 km/h maximum.",
+  "order": 30,
+  "as_of": "07:45 local",
+  "sources": [
+    {
+      "url": "https://api.open-meteo.com/v1/forecast?latitude=42.7382&longitude=23.5975&current=temperature_2m,relative_humidity_2m,apparent_temperature,is_day,precipitation,weather_code,cloud_cover,wind_speed_10m,wind_direction_10m&timezone=Europe%2FSofia"
+    },
+    {
+      "url": "https://wttr.in/Novi+Iskar?2nqT"
+    }
+  ],
+  "flags": [
+    "Sky state disagrees between providers at the same moment: open-meteo current weather code 45 (fog) vs wttr.in 'Partly Cloudy', and wttr.in turns to 'Smoky haze' overnight while open-meteo keeps it partly cloudy.",
+    "With 99% relative humidity at -14 °C the fog is ice fog; assume black ice on untreated surfaces through the morning commute even though precipitation is zero."
+  ]
+}

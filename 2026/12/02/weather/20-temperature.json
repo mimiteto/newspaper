@@ -1,0 +1,23 @@
+{
+  "schema": "mb/item@1",
+  "id": "temperature",
+  "section": "weather",
+  "metric": "air_temperature",
+  "provider": "open-meteo",
+  "kind": "item",
+  "label": "Temperature today",
+  "text": "High -1.9 °C / low -14.4 °C, -14.4 °C (feels like -18.4 °C) at 07:45 local, with the peak sitting in the 14:00-15:00 hours at -2.8 to -2.0 °C.",
+  "order": 20,
+  "as_of": "07:45 local",
+  "sources": [
+    {
+      "url": "https://api.open-meteo.com/v1/forecast?latitude=42.7382&longitude=23.5975&daily=temperature_2m_max,temperature_2m_min,apparent_temperature_max,apparent_temperature_min&timezone=Europe%2FSofia"
+    },
+    {
+      "url": "https://api.open-meteo.com/v1/forecast?latitude=42.7382&longitude=23.5975&hourly=temperature_2m,apparent_temperature&timezone=Europe%2FSofia&forecast_days=2"
+    }
+  ],
+  "flags": [
+    "Overnight min equals the current reading: the cold is not a morning leftover, it is already the coldest the day will see only after sunset drops back toward -7.5 °C."
+  ]
+}

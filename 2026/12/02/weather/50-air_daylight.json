@@ -1,0 +1,23 @@
+{
+  "schema": "mb/item@1",
+  "id": "air_daylight",
+  "section": "weather",
+  "metric": "us_aqi",
+  "provider": "open-meteo air-quality",
+  "kind": "item",
+  "label": "Air & daylight",
+  "text": "US AQI 54 (moderate) on PM2.5 of 7.9 µg/m³ and PM10 of 8.6 µg/m³ with ozone at 70 µg/m³; 9h15m of daylight between 07:37 and 16:52, max UV index 2.5.",
+  "order": 50,
+  "as_of": "07:00 local",
+  "sources": [
+    {
+      "url": "https://air-quality-api.open-meteo.com/v1/air-quality?latitude=42.7382&longitude=23.5975&current=us_aqi,pm2_5,pm10,ozone,nitrogen_dioxide,sulphur_dioxide,carbon_monoxide,european_aqi&timezone=Europe%2FSofia"
+    },
+    {
+      "url": "https://api.open-meteo.com/v1/forecast?latitude=42.7382&longitude=23.5975&daily=sunrise,sunset,daylight_duration,uv_index_max&timezone=Europe%2FSofia"
+    }
+  ],
+  "flags": [
+    "The air-quality block is stamped an hour behind the forecast block (07:00 vs 07:45) and CO at 164 µg/m³ is the one constituent lifted by a temperature inversion under near-calm wind."
+  ]
+}
