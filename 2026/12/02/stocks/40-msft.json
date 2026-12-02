@@ -1,0 +1,48 @@
+{
+  "schema": "mb/item@1",
+  "id": "msft",
+  "section": "stocks",
+  "ticker": "MSFT",
+  "name": "Microsoft",
+  "listing": "NASDAQ",
+  "price": 475.46,
+  "currency": "USD",
+  "change_abs": -11.74,
+  "change_pct_1d": -2.41,
+  "change_pct_5d": -1.87,
+  "change_pct_1m": -10.31,
+  "news": [
+    {
+      "id": "aws-quick-suite",
+      "headline": "AWS launches Quick Docs, Sheets and Slides aimed at Microsoft 365",
+      "summary": "Amazon unveiled AI-native rivals to Word, Excel and PowerPoint at re:Invent on 30 November, deployable at no extra cost to AWS Quick subscribers, and Microsoft gave up the most market value of any S&P 500 stock on the day — around $87bn — putting its pricing power on Copilot seats, not its Azure growth, in doubt.",
+      "published": "2026-12-01",
+      "url": "https://www.fool.com/investing/2026-12-01/microsoft-stock-is-now-down-for-2026-here-s-where-i-stand-on-it/",
+      "source": "The Motley Fool"
+    },
+    {
+      "id": "outage-sla-cost",
+      "headline": "Microsoft's own commercial CEO sizes the Outlook outage at nearly $500m",
+      "summary": "Judson Althoff told the UBS conference the November Outlook outage could take 1-2 percentage points off Microsoft 365 commercial cloud growth, worth close to $500m before FX, with service-level credits to be paid — an unusually precise, self-reported hit to the guidance line.",
+      "published": "2026-12-01",
+      "url": "https://www.cnbc.com/2026/12/01/microsoft-outlook-outage-revenue-impact.html",
+      "source": "CNBC"
+    },
+    {
+      "id": "azure-gatekeeper",
+      "headline": "Commission expected to name Azure a DMA gatekeeper before year-end",
+      "summary": "The European Commission is widely expected to designate Azure a gatekeeper under the Digital Markets Act before the end of December, bringing interoperability and self-preferencing obligations and fines of up to 10% of global revenue — a regulatory overhang on the one segment still growing at 48%.",
+      "published": "2026-12-01",
+      "url": "https://www.investing.com/news/stock-market-news/why-is-microsoft-stock-sliding-today-93CH-5059097",
+      "source": "Investing.com"
+    }
+  ],
+  "kind": "item",
+  "order": 40,
+  "as_of": "1 Dec 16:00 ET",
+  "sources": [
+    {
+      "url": "https://finance.yahoo.com/quote/MSFT/"
+    }
+  ]
+}

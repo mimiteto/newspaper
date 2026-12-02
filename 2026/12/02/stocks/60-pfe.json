@@ -1,0 +1,40 @@
+{
+  "schema": "mb/item@1",
+  "id": "pfe",
+  "section": "stocks",
+  "ticker": "PFE",
+  "name": "Pfizer",
+  "listing": "NYSE",
+  "price": 28.27,
+  "currency": "USD",
+  "change_abs": -0.32,
+  "change_pct_1d": -1.12,
+  "change_pct_5d": 3.18,
+  "change_pct_1m": -5.61,
+  "news": [
+    {
+      "id": "jefferies-target",
+      "headline": "Jefferies lifts Pfizer's target to $37 from $36",
+      "summary": "Jefferies nudged its target up to $37, one of the few positive revisions on a stock that trades on 9.6 forward earnings with a 6% yield while the street consensus sits near $3.02 of 2026 earnings.",
+      "published": "2026-12-01",
+      "url": "https://rallies.ai/news/jefferies-raises-pfizer-target-price-to-37-from-36-8cc492152997caec",
+      "source": "Rallies (Jefferies note)"
+    },
+    {
+      "id": "glp1-patent-cliff",
+      "headline": "Ten Phase 3 obesity trials run against the 2028 Eliquis cliff",
+      "summary": "Pfizer has ten late-stage obesity trials running or planned around monthly berobenatide, first approval targeted for 2028, which is precisely the year Eliquis loses exclusivity — the whole 6% yield thesis is a race between those two dates, and the stock still sits more than 50% below its 2021 high.",
+      "published": "2026-12-01",
+      "url": "https://www.fool.com/investing/2026-12-01/pfizer-is-running-10-phase-3-obesity-trials-this-year-heres-what-a-monthly-glp-1-could-do-for-the-stock/",
+      "source": "The Motley Fool"
+    }
+  ],
+  "kind": "item",
+  "order": 60,
+  "as_of": "1 Dec 16:00 ET",
+  "sources": [
+    {
+      "url": "https://finance.yahoo.com/quote/PFE/"
+    }
+  ]
+}

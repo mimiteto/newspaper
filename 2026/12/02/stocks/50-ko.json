@@ -1,0 +1,48 @@
+{
+  "schema": "mb/item@1",
+  "id": "ko",
+  "section": "stocks",
+  "ticker": "KO",
+  "name": "Coca-Cola",
+  "listing": "NYSE",
+  "price": 93.98,
+  "currency": "USD",
+  "change_abs": -1.96,
+  "change_pct_1d": -2.04,
+  "change_pct_5d": -3.1,
+  "change_pct_1m": 1.25,
+  "news": [
+    {
+      "id": "burry-short",
+      "headline": "Burry discloses shorts on Coca-Cola, citing valuation and the IRS dispute",
+      "summary": "Michael Burry revealed new short positions against Coca-Cola alongside Apple, JPMorgan and Costco, arguing that the market's 'safe' compounders are too expensive and pointing at the transfer-pricing fight with the IRS, where commentary has put the exposure at up to $22bn.",
+      "published": "2026-12-01",
+      "url": "https://simplywall.st/stocks/us/food-beverage-tobacco/nyse-ko/coca-cola/news/coca-cola-ko-faces-fresh-short-pressure-from-michael-burry/amp",
+      "source": "Simply Wall St"
+    },
+    {
+      "id": "ceo-10b51-sale",
+      "headline": "CEO Henrique Braun sold 93,887 shares at $97.28 under a 10b5-1 plan",
+      "summary": "The new chief executive's 27 November sale, about $9.1m and roughly half his direct stake, was tax withholding on vesting awards under a pre-arranged plan, but it was the headline MarketBeat attached to a 2% down-day on 31% above-average volume.",
+      "published": "2026-12-01",
+      "url": "https://www.marketbeat.com/instant-alerts/price-coca-cola-nyse-ko-stock-falls-21-on-insider-selling-2026-12-01/",
+      "source": "MarketBeat"
+    },
+    {
+      "id": "buffett-berkshire",
+      "headline": "Warren Buffett, Coca-Cola's holder of 35 years, dies at 96",
+      "summary": "Berkshire Hathaway confirmed Buffett's death on Tuesday at 96, a month after he handed the CEO chair to Greg Abel; Coca-Cola was his defining holding and Apple his largest position, so the question for both is now whether the new board's capital allocation keeps a 31-times-staple on the books.",
+      "published": "2026-12-01",
+      "url": "https://www.nytimes.com/2026-12-01/business/warren-buffett-dead.html",
+      "source": "The New York Times"
+    }
+  ],
+  "kind": "item",
+  "order": 50,
+  "as_of": "1 Dec 16:00 ET",
+  "sources": [
+    {
+      "url": "https://finance.yahoo.com/quote/KO/"
+    }
+  ]
+}

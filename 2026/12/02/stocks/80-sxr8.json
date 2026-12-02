@@ -1,0 +1,70 @@
+{
+  "schema": "mb/item@1",
+  "id": "sxr8",
+  "section": "stocks",
+  "ticker": "SXRV",
+  "name": "iShares Core S&P 500 UCITS ETF Acc",
+  "listing": "Euronext Amsterdam",
+  "price": 735.78,
+  "currency": "EUR",
+  "change_abs": 7.12,
+  "change_pct_1d": 0.98,
+  "change_pct_5d": 2.34,
+  "change_pct_1m": 0.13,
+  "news": [
+    {
+      "id": "chips-december-rally",
+      "headline": "Nvidia and Broadcom lead a $500bn chip rally — best December start in nearly 30 years",
+      "summary": "The PHLX semiconductor index gained about 5% and a 62-stock Yahoo chip basket about $500bn of value as the AI trade recovered, which is the whole reason an S&P 500 tracker rose on a day the index's largest software weight fell 2.4%.",
+      "published": "2026-12-01",
+      "url": "https://finance.yahoo.com/markets/article/nvidia-broadcom-lead-500-billion-rally-as-chips-head-for-best-start-to-december-in-nearly-30-years-202346565.html",
+      "source": "Yahoo Finance"
+    }
+  ],
+  "holdings": [
+    {
+      "rank": 1,
+      "name": "Apple Inc.",
+      "weight_pct": 8.31,
+      "as_of": "27 Nov 2026"
+    },
+    {
+      "rank": 2,
+      "name": "Microsoft Corporation",
+      "weight_pct": 5.81,
+      "as_of": "27 Nov 2026"
+    },
+    {
+      "rank": 3,
+      "name": "NVIDIA Corporation",
+      "weight_pct": 5.78,
+      "as_of": "27 Nov 2026"
+    },
+    {
+      "rank": 4,
+      "name": "Amazon.com, Inc.",
+      "weight_pct": 3.96,
+      "as_of": "27 Nov 2026"
+    },
+    {
+      "rank": 5,
+      "name": "Alphabet Inc. Class A",
+      "weight_pct": 2.56,
+      "as_of": "27 Nov 2026"
+    }
+  ],
+  "kind": "item",
+  "order": 80,
+  "as_of": "1 Dec 17:35 CET",
+  "sources": [
+    {
+      "url": "https://stockanalysis.com/quote/ams/CSPX/holdings/"
+    },
+    {
+      "url": "https://finance.yahoo.com/quote/CSPX.AS/"
+    }
+  ],
+  "flags": [
+    "The watch-list ticker SXRV resolves on Xetra to iShares NASDAQ 100 UCITS ETF (€1,450.60, +1.61% on 1 Dec), not the S&P 500 accumulator of ISIN IE00B5BMR087. The quote here is the Amsterdam line of that ISIN (AMS:CSPX), and the holdings below are that fund's; the two providers agree to the cent on it."
+  ]
+}

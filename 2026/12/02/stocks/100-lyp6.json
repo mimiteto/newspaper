@@ -1,0 +1,70 @@
+{
+  "schema": "mb/item@1",
+  "id": "lyp6",
+  "section": "stocks",
+  "ticker": "LYP6",
+  "name": "Amundi Core STOXX Europe 600 UCITS ETF Acc",
+  "listing": "Xetra",
+  "price": 321.15,
+  "currency": "EUR",
+  "change_abs": 2.5,
+  "change_pct_1d": 0.78,
+  "change_pct_5d": 1.86,
+  "change_pct_1m": 0.58,
+  "news": [
+    {
+      "id": "software-shunned",
+      "headline": "Europe bought chips, wind and pharma and shunned software",
+      "summary": "The DAX rose 0.73% and the TecDAX 1.07% on 1 December while software names stayed bid-against, with SAP, ATOSS and TeamViewer all lower — the sector mix that decides whether a 600-tracker's day looks like the index or not.",
+      "published": "2026-12-01",
+      "url": "https://aktiencheck.de/artikel/sap-aktie-der-dax-steigt-sap-faellt-groesster-tecdax-verlierer-schliesst-unter",
+      "source": "AktienCheck"
+    }
+  ],
+  "holdings": [
+    {
+      "rank": 1,
+      "name": "ASML Holding N.V.",
+      "weight_pct": 3.38,
+      "as_of": "fetched 2 Dec 2026 (page unstamped)"
+    },
+    {
+      "rank": 2,
+      "name": "Roche Holding AG",
+      "weight_pct": 2.38,
+      "as_of": "fetched 2 Dec 2026 (page unstamped)"
+    },
+    {
+      "rank": 3,
+      "name": "Novartis AG",
+      "weight_pct": 2.05,
+      "as_of": "fetched 2 Dec 2026 (page unstamped)"
+    },
+    {
+      "rank": 4,
+      "name": "AstraZeneca PLC",
+      "weight_pct": 1.98,
+      "as_of": "fetched 2 Dec 2026 (page unstamped)"
+    },
+    {
+      "rank": 5,
+      "name": "HSBC Holdings plc",
+      "weight_pct": 1.92,
+      "as_of": "fetched 2 Dec 2026 (page unstamped)"
+    }
+  ],
+  "kind": "item",
+  "order": 100,
+  "as_of": "1 Dec 17:36 CET",
+  "sources": [
+    {
+      "url": "https://stockanalysis.com/quote/etr/LYP6/"
+    },
+    {
+      "url": "https://finance.yahoo.com/quote/LYP6.DE/"
+    }
+  ],
+  "flags": [
+    "Confirmed as the STOXX Europe 600 line (611 holdings, tracks the STOXX Europe 600 Net Return EUR index), not a EURO STOXX 50 fund. The weights below carry no update stamp on the page, so they are dated to the fetch."
+  ]
+}

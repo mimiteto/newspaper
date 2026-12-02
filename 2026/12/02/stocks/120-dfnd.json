@@ -1,0 +1,25 @@
+{
+  "schema": "mb/item@1",
+  "id": "dfnd",
+  "section": "stocks",
+  "ticker": "DFND",
+  "name": "SireN DIVCON Dividend Defender ETF",
+  "listing": "Cboe BZX",
+  "price": 43.22,
+  "currency": "USD",
+  "change_abs": -0.58,
+  "change_pct_1d": -1.32,
+  "kind": "item",
+  "text": "A 75/25 long-short dividend-defender sleeve small enough that a single session barely trades, so its line carries yesterday's uncertainty rather than a fresh view.",
+  "order": 120,
+  "as_of": "no session stamp on the quote page — fetched 2 Dec 08:05 local",
+  "sources": [
+    {
+      "url": "https://stockanalysis.com/etf/dfnd/"
+    }
+  ],
+  "flags": [
+    "STALE/UNCONFIRMED: Yahoo returns no price series for this symbol and stockanalysis shows the last print at 43.22 against a 43.80 previous close on only 787 shares, with no date rendered on the page — the $9.1m fund has $0.48 trailing dividend and its most recent ex-date shown is 12 Dec 2025.",
+    "Identity check: this is the Siren long/short dividend defender (75% long, 25% short, 61 holdings), not the VanEck Global Defence ETF that trades as DFND on the ASX and not any iShares defence fund."
+  ]
+}

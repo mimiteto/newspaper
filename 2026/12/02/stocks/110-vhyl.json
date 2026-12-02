@@ -1,0 +1,60 @@
+{
+  "schema": "mb/item@1",
+  "id": "vhyl",
+  "section": "stocks",
+  "ticker": "VHYL",
+  "name": "Vanguard FTSE All-World High Div Yield UCITS ETF USD dist",
+  "listing": "Euronext Amsterdam",
+  "price": 83.931,
+  "currency": "EUR",
+  "change_abs": 0.64,
+  "change_pct_1d": 0.76,
+  "change_pct_5d": 2.83,
+  "change_pct_1m": 0.85,
+  "holdings": [
+    {
+      "rank": 1,
+      "name": "JPMorgan Chase & Co.",
+      "weight_pct": 2.0,
+      "as_of": "31 Oct 2026"
+    },
+    {
+      "rank": 2,
+      "name": "Samsung Electronics Co., Ltd.",
+      "weight_pct": 2.0,
+      "as_of": "31 Oct 2026"
+    },
+    {
+      "rank": 3,
+      "name": "ExxonMobil Holdings Corporation",
+      "weight_pct": 1.7,
+      "as_of": "31 Oct 2026"
+    },
+    {
+      "rank": 4,
+      "name": "Johnson & Johnson",
+      "weight_pct": 1.5,
+      "as_of": "31 Oct 2026"
+    },
+    {
+      "rank": 5,
+      "name": "AbbVie Inc.",
+      "weight_pct": 1.2,
+      "as_of": "31 Oct 2026"
+    }
+  ],
+  "kind": "item",
+  "order": 110,
+  "as_of": "1 Dec 17:35 CET",
+  "sources": [
+    {
+      "url": "https://etftrace.com/fund/vhyl"
+    },
+    {
+      "url": "https://finance.yahoo.com/quote/VHYL.AS/"
+    }
+  ],
+  "flags": [
+    "Quote taken from the Amsterdam line (VHYL NA); stockanalysis has no VHYL page, the Xetra line for ISIN IE00B8GKDB10 is VGWD (€83.98, +0.73% the same day), and the holdings come from ETF Trace, which rounds weights to one decimal (2,887 holdings as of 31 Oct 2026, top 10 = 12.7%)."
+  ]
+}

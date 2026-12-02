@@ -1,0 +1,64 @@
+{
+  "schema": "mb/item@1",
+  "id": "ubu7",
+  "section": "stocks",
+  "ticker": "UBU7",
+  "name": "UBS Core MSCI World UCITS ETF dis",
+  "listing": "Xetra",
+  "price": 109.52,
+  "currency": "EUR",
+  "change_abs": 1.08,
+  "change_pct_1d": 0.99,
+  "change_pct_5d": 2.59,
+  "change_pct_1m": 0.13,
+  "news": [
+    {
+      "id": "top-weights-diverge",
+      "headline": "The fund's two heaviest weights moved in opposite directions on Tuesday",
+      "summary": "Apple and NVIDIA at 6.08% and 4.18% of this MSCI World tracker are the same two names the AI rotation bought, while its third weight Microsoft gave up the day's largest slice of S&P 500 value, so a single session moved the top three positions by roughly 18 basis points of fund weight in opposite directions.",
+      "published": "2026-12-01",
+      "url": "https://stocktreemap.com/blog/microsoft-stock-amazon-quick-docs-office",
+      "source": "StockTreeMap"
+    }
+  ],
+  "holdings": [
+    {
+      "rank": 1,
+      "name": "Apple Inc.",
+      "weight_pct": 6.08,
+      "as_of": "24 Nov 2026"
+    },
+    {
+      "rank": 2,
+      "name": "NVIDIA Corporation",
+      "weight_pct": 4.18,
+      "as_of": "24 Nov 2026"
+    },
+    {
+      "rank": 3,
+      "name": "Microsoft Corporation",
+      "weight_pct": 4.1,
+      "as_of": "24 Nov 2026"
+    },
+    {
+      "rank": 4,
+      "name": "Amazon.com, Inc.",
+      "weight_pct": 2.86,
+      "as_of": "24 Nov 2026"
+    },
+    {
+      "rank": 5,
+      "name": "Alphabet Inc. Class A",
+      "weight_pct": 1.91,
+      "as_of": "24 Nov 2026"
+    }
+  ],
+  "kind": "item",
+  "order": 90,
+  "as_of": "1 Dec 17:36 CET",
+  "sources": [
+    {
+      "url": "https://stockanalysis.com/quote/etr/UBU7/holdings/"
+    }
+  ]
+}

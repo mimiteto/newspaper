@@ -1,0 +1,40 @@
+{
+  "schema": "mb/item@1",
+  "id": "dkng",
+  "section": "stocks",
+  "ticker": "DKNG",
+  "name": "DraftKings",
+  "listing": "NASDAQ",
+  "price": 17.7,
+  "currency": "USD",
+  "change_abs": -0.13,
+  "change_pct_1d": -0.73,
+  "change_pct_5d": 12.03,
+  "change_pct_1m": -14.58,
+  "news": [
+    {
+      "id": "mgc-access-point",
+      "headline": "DraftKings tells Massachusetts it routes app users to its CFTC prediction markets",
+      "summary": "In a tri-annual filing presented to the Massachusetts Gaming Commission, DraftKings disclosed that eligible customers can reach DraftKings Predictions from inside the licensed sportsbook app with funds strictly segregated and no sports event contracts in the state — the clearest picture yet of how the predictions business is actually distributed, and how close it sits to a regulator's red line.",
+      "published": "2026-12-01",
+      "url": "https://rg.org/news/prediction-markets/draftkings-predictions-access-point-massachusetts-app-mgc-report",
+      "source": "RG.org"
+    },
+    {
+      "id": "meta-takes-testing",
+      "headline": "Meta starts internal testing of the Takes prediction-market app",
+      "summary": "Meta began internal testing of a prediction-market app called Takes, which Benzinga pointed to as part of the reason gambling equities keep repricing their distribution advantage — DraftKings' $350m annualised predictions profit assumes it owns the customer relationship.",
+      "published": "2026-12-01",
+      "url": "https://www.benzinga.com/quote/DKNG",
+      "source": "Benzinga"
+    }
+  ],
+  "kind": "item",
+  "order": 70,
+  "as_of": "1 Dec 16:00 ET",
+  "sources": [
+    {
+      "url": "https://finance.yahoo.com/quote/DKNG/"
+    }
+  ]
+}

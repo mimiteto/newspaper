@@ -1,0 +1,40 @@
+{
+  "schema": "mb/item@1",
+  "id": "aapl",
+  "section": "stocks",
+  "ticker": "AAPL",
+  "name": "Apple",
+  "listing": "NASDAQ",
+  "price": 351.19,
+  "currency": "USD",
+  "change_abs": -2.81,
+  "change_pct_1d": -0.79,
+  "change_pct_5d": 2.52,
+  "change_pct_1m": 0.65,
+  "news": [
+    {
+      "id": "coo-share-sale",
+      "headline": "COO Sabih Khan sold 110,000 shares for $38.8m, no 10b5-1 plan on the first block",
+      "summary": "Apple's chief operating officer sold 55,000 shares at $349.38 and 55,000 at $356.26 in late November and the Form 4 landed on 30 November; the first block was filed as a discretionary sale rather than a pre-arranged plan, and Apple insiders are net sellers of $70.6m over three months.",
+      "published": "2026-12-01",
+      "url": "https://www.tipranks.com/news/apple-coo-sells-38-8-million-in-stock-should-investors-worry",
+      "source": "TipRanks"
+    },
+    {
+      "id": "bernstein-china",
+      "headline": "Bernstein keeps Apple Outperform on a $380 target despite a flat China Double-Eleven",
+      "summary": "Mark Li called China's Singles' Day smartphone festival muted but kept Apple at Outperform with a $380 target because share is still rising at home and abroad, pointing to the foldable iPhone Duo — a direct counterweight to the demand scare that has capped the multiple.",
+      "published": "2026-11-30",
+      "url": "https://www.finanzen.net/analyse/apple_outperform-bernstein_research_1123794",
+      "source": "dpa-AFX / Finanzen.net"
+    }
+  ],
+  "kind": "item",
+  "order": 30,
+  "as_of": "1 Dec 16:00 ET",
+  "sources": [
+    {
+      "url": "https://finance.yahoo.com/quote/AAPL/"
+    }
+  ]
+}
