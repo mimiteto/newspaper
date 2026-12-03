@@ -1,0 +1,21 @@
+{
+  "schema": "mb/item@1",
+  "id": "precipitation",
+  "section": "weather",
+  "kind": "item",
+  "label": "Precipitation",
+  "text": "Nothing fell today - 0.0 mm in every hourly slot at 0% probability - and tomorrow is the same dry at 0.0 mm; the first sign of moisture is Friday evening, when hourly probability climbs to 5% while the daily total is still zero. The overnight story is the floor, not the sky: tomorrow's minimum lifts from -10.1 °C to -6.8 °C.",
+  "order": 40,
+  "as_of": "21:45 local",
+  "sources": [
+    {
+      "url": "https://api.open-meteo.com/v1/forecast?latitude=42.7382&longitude=23.5975&daily=precipitation_sum,precipitation_probability_max&timezone=Europe%2FSofia&forecast_days=3"
+    },
+    {
+      "url": "https://api.open-meteo.com/v1/forecast?latitude=42.7382&longitude=23.5975&hourly=precipitation,precipitation_probability&timezone=Europe%2FSofia&forecast_days=3"
+    }
+  ],
+  "flags": [
+    "Both providers agree on dry: wttr.in shows 0.0 mm with 2-6% probability for tonight and 0.0 mm at 3-7% for Friday."
+  ]
+}

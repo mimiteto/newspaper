@@ -1,0 +1,23 @@
+{
+  "schema": "mb/item@1",
+  "id": "conditions",
+  "section": "weather",
+  "provider": "open-meteo",
+  "kind": "item",
+  "label": "Conditions",
+  "text": "Mainly clear now with 29% cloud, 86% humidity and a light 4.3 km/h north-north-west wind under a high 1034.9 hPa sea-level pressure, and it stays dry and near-calm through the night with a 5.9 km/h maximum for the day; tomorrow keeps the same dry, partly cloudy shape.",
+  "order": 30,
+  "as_of": "21:45 local",
+  "sources": [
+    {
+      "url": "https://api.open-meteo.com/v1/forecast?latitude=42.7382&longitude=23.5975&current=temperature_2m,relative_humidity_2m,apparent_temperature,is_day,precipitation,weather_code,cloud_cover,wind_speed_10m,wind_direction_10m,pressure_msl&timezone=Europe%2FSofia"
+    },
+    {
+      "url": "https://wttr.in/Novi+Iskar?2nqT"
+    }
+  ],
+  "flags": [
+    "Sky state disagrees at the same moment: open-meteo current code 1 (mainly clear) and 29% cloud cover against wttr.in 'Smoky haze' with 10 km visibility - and the air-quality API's PM2.5 of 55.5 µg/m³ supports the haze label, not the clear one.",
+    "Pressure quoted is mean sea level (1034.9 hPa); it is not comparable with a station reading at Novi Iskar's elevation."
+  ]
+}

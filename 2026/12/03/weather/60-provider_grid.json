@@ -1,0 +1,16 @@
+{
+  "schema": "mb/item@1",
+  "id": "provider_grid",
+  "section": "weather",
+  "kind": "flag",
+  "text": "The two providers are not measuring the same ground: wttr.in geocodes Novi Iskar to 42.8144/23.3583 while every open-meteo call here uses the 42.7382/23.5975 grid point, about 21 km apart, and each cross-check above is between those two nodes.",
+  "order": 60,
+  "sources": [
+    {
+      "url": "https://wttr.in/Novi+Iskar?2nqT"
+    }
+  ],
+  "flags": [
+    "Provider disagreement on sky state (clear vs smoky haze) and on the daily high (1.3 °C) is at least partly a grid difference, not a model disagreement."
+  ]
+}

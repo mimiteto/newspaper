@@ -1,0 +1,24 @@
+{
+  "schema": "mb/item@1",
+  "id": "air_daylight",
+  "section": "weather",
+  "metric": "us_aqi",
+  "provider": "open-meteo air-quality",
+  "kind": "item",
+  "label": "Air & daylight",
+  "text": "US AQI 67 (moderate) and European AQI 63 on PM2.5 of 55.5 µg/m³, PM10 of 58.7 µg/m³, ozone 34.0, NO₂ 31.7 and CO 427 µg/m³; 9h14m of daylight between 07:38 and 16:52, max UV index 2.5.",
+  "order": 50,
+  "as_of": "21:00 local (air-quality block), 21:45 (daylight)",
+  "sources": [
+    {
+      "url": "https://air-quality-api.open-meteo.com/v1/air-quality?latitude=42.7382&longitude=23.5975&current=us_aqi,european_aqi,pm2_5,pm10,ozone,nitrogen_dioxide,sulphur_dioxide,carbon_monoxide&timezone=Europe%2FSofia"
+    },
+    {
+      "url": "https://api.open-meteo.com/v1/forecast?latitude=42.7382&longitude=23.5975&daily=sunrise,sunset,daylight_duration,uv_index_max&timezone=Europe%2FSofia"
+    }
+  ],
+  "flags": [
+    "The composite index and its main constituent do not agree: PM2.5 of 55.5 µg/m³ is in a band well above 'moderate' on its own, so read the particulate number rather than the AQI 67 headline - open-meteo computes the index from an averaged series while the constituent is an instantaneous value.",
+    "Ozone is low (34.0 µg/m³) while PM and CO are lifted: that is the evening heating-plus-inversion signature, not photochemical smog, and it is worse than the daytime reading would suggest at ground level."
+  ]
+}
