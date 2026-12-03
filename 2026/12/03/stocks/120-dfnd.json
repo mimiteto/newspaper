@@ -1,0 +1,23 @@
+{
+  "schema": "mb/item@1",
+  "id": "dfnd",
+  "section": "stocks",
+  "ticker": "DFND",
+  "name": "SireN DIVCON Dividend Defender ETF",
+  "listing": "Cboe US (BZX)",
+  "price": 43.22,
+  "currency": "USD",
+  "kind": "item",
+  "text": "The long/short dividend-defender sleeve has no quote to report: its last trade predates this year entirely, so this line carries a stale print rather than a view, and the sleeve itself should be checked against the broker's own position list.",
+  "order": 120,
+  "as_of": "last recorded trade 12 Dec 2025 — no session on 2 or 3 Dec 2026",
+  "sources": [
+    {
+      "url": "https://stockanalysis.com/etf/dfnd/"
+    }
+  ],
+  "flags": [
+    "STALE (11+ months): stockanalysis renders the price as 'Inactive · Last trade price on Dec 12, 2025' and marks the fund state=delisted/archived; Yahoo returns metadata but zero daily bars for the last six months, so there is no 1-day, 5-day or 1-month change to print and none is invented.",
+    "Identity: this is the Siren long/short dividend defender (61 holdings, 1.75% expense ratio, $9.08m fund, last shown ex-date 12 Dec 2025). The DFND ticker now also resolves to unrelated funds — iShares Global Aerospace & Defence UCITS ETF (IE000U9ODG19) in Europe and VanEck Global Defence ETF on the ASX (A$32.04 on 1 Dec 2026) — so no defence-fund price may be substituted here."
+  ]
+}

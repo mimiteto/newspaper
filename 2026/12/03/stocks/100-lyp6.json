@@ -1,0 +1,71 @@
+{
+  "schema": "mb/item@1",
+  "id": "lyp6",
+  "section": "stocks",
+  "ticker": "LYP6",
+  "name": "Amundi Core STOXX Europe 600 UCITS ETF Acc",
+  "listing": "Xetra",
+  "price": 324.95,
+  "currency": "EUR",
+  "change_abs": 0.0,
+  "change_pct_1d": 0.0,
+  "change_pct_5d": 3.03,
+  "change_pct_1m": 0.0,
+  "news": [
+    {
+      "id": "stoxx-sixth-day-defence",
+      "headline": "STOXX 600 rises for a sixth session as defence offsets financials",
+      "summary": "The STOXX Europe 600 closed at 656.67, up 0.10% and higher for a sixth consecutive session — its longest advance since August — with defence up 2.1% to a late-September high and financials lagging while investors waited on US payrolls; Italy's FTSE MIB fell 0.66% and the DAX and CAC 40 finished within 0.1% of unchanged.",
+      "published": "2026-12-03",
+      "url": "https://www.investing.com/news/economy-news/european-shares-gain-on-industrials-tech-boost-ahead-of-huang-testimony-economic-data-5063612",
+      "source": "Reuters / Investing.com"
+    }
+  ],
+  "holdings": [
+    {
+      "rank": 1,
+      "name": "ASML Holding N.V.",
+      "weight_pct": 3.43,
+      "as_of": "26 Nov 2026"
+    },
+    {
+      "rank": 2,
+      "name": "Roche Holding AG",
+      "weight_pct": 2.34,
+      "as_of": "26 Nov 2026"
+    },
+    {
+      "rank": 3,
+      "name": "Novartis AG",
+      "weight_pct": 2.01,
+      "as_of": "26 Nov 2026"
+    },
+    {
+      "rank": 4,
+      "name": "AstraZeneca PLC",
+      "weight_pct": 1.96,
+      "as_of": "26 Nov 2026"
+    },
+    {
+      "rank": 5,
+      "name": "HSBC Holdings plc",
+      "weight_pct": 1.93,
+      "as_of": "26 Nov 2026"
+    }
+  ],
+  "kind": "item",
+  "order": 100,
+  "as_of": "3 Dec 17:36 CET",
+  "sources": [
+    {
+      "url": "https://stockanalysis.com/quote/etr/LYP6/"
+    },
+    {
+      "url": "https://finance.yahoo.com/quote/LYP6.DE/"
+    }
+  ],
+  "flags": [
+    "Probably an unfilled close, not a flat day: the 3 Dec print is byte-identical to 2 Dec at €324.95 on both providers while the tracked STOXX 600 rose 0.10% and the line itself traded a 323.85-325.75 range. Read the 0.00% as 'no fill recorded'.",
+    "Confirmed as the STOXX Europe 600 line (612 holdings), not a EURO STOXX 50 fund; holdings weights carry a 26 Nov 2026 update stamp from the data source."
+  ]
+}

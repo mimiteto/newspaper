@@ -1,0 +1,51 @@
+{
+  "schema": "mb/item@1",
+  "id": "aapl",
+  "section": "stocks",
+  "ticker": "AAPL",
+  "name": "Apple",
+  "listing": "NASDAQ",
+  "price": 345.74,
+  "currency": "USD",
+  "change_abs": -5.21,
+  "change_pct_1d": -1.48,
+  "change_pct_5d": -2.77,
+  "change_pct_1m": 4.17,
+  "news": [
+    {
+      "id": "openai-481-secrets",
+      "headline": "Apple asks a court to widen its OpenAI suit to 481 trade secrets",
+      "summary": "Apple has asked a federal court to amend its trade-secrets case against OpenAI from 104 alleged secrets to 481 or more, OpenAI countersued on 27 November blaming accidental iCloud syncing, and no ruling has landed — a litigation overhang on the one name that is still up over the month while its megacap peers fall.",
+      "published": "2026-12-03",
+      "url": "https://kalkine.ca/news/technology/apple-nasdaqaapl-dips-as-court-filing-seeks-to-lift-openai-trade-secrets-claims-to-481",
+      "source": "Kalkine"
+    },
+    {
+      "id": "counterpoint-50-revenue",
+      "headline": "Apple took half of all global smartphone revenue in Q3",
+      "summary": "Counterpoint puts Apple at 50% of global smartphone industry revenue in the September quarter, up from 44% a year earlier, on a 19% rise in average selling price past $1,000 while shipments fell 1% and unit share stayed at 23% — the pricing power that the whole services-and-hardware compounding argument rests on, without a unit story behind it.",
+      "published": "2026-12-03",
+      "url": "https://invezz.com/news/2026-12-03/why-is-apple-stock-falling-today/",
+      "source": "Invezz"
+    },
+    {
+      "id": "evercore-homeview-380",
+      "headline": "Evercore keeps $380 on 8-10 week waits for HomeView",
+      "summary": "Evercore ISI reiterated Outperform and a $380 target on early demand for the wall-mounted HomeView, which launched on 13 November and shows delivery slots as late as 23 February for in-store pickup — the first evidence on whether Apple can create hardware demand outside the iPhone replacement cycle while wearables shrank 8% last quarter.",
+      "published": "2026-12-03",
+      "url": "https://www.investing.com/news/analyst-ratings/apple-stock-price-target-held-at-380-by-evercore-isi-on-homeview-demand-93CH-5064959",
+      "source": "Investing.com"
+    }
+  ],
+  "kind": "item",
+  "order": 30,
+  "as_of": "3 Dec 14:48 ET (intraday)",
+  "sources": [
+    {
+      "url": "https://finance.yahoo.com/quote/AAPL/"
+    },
+    {
+      "url": "https://invezz.com/news/2026-12-03/why-is-apple-stock-falling-today/"
+    }
+  ]
+}

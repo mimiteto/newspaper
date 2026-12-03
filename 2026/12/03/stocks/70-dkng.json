@@ -1,0 +1,46 @@
+{
+  "schema": "mb/item@1",
+  "id": "dkng",
+  "section": "stocks",
+  "ticker": "DKNG",
+  "name": "DraftKings",
+  "listing": "NASDAQ",
+  "price": 17.85,
+  "currency": "USD",
+  "change_abs": 0.72,
+  "change_pct_1d": 4.17,
+  "change_pct_5d": 1.1,
+  "change_pct_1m": -18.63,
+  "news": [
+    {
+      "id": "dkex-crypto-migration",
+      "headline": "Crypto prediction markets are moving onto DraftKings' own DKeX this month",
+      "summary": "Management is targeting the migration of crypto-related prediction markets to its own DKeX exchange during December, with crypto approaching a double-digit share of Predictions consumer volume and combined brokerage/exchange/market-making take rates of about 11.1% in September-October of which DraftKings captures only about two-thirds — the first hard test of whether the reported $650-700m Predictions spend converts into margin.",
+      "published": "2026-12-03",
+      "url": "https://finance.yahoo.com/markets/crypto/articles/dkngs-crypto-migration-unlock-more-134700863.html",
+      "source": "Zacks / Yahoo Finance"
+    },
+    {
+      "id": "prediction-market-probe",
+      "headline": "US opens a consumer-protection probe into prediction markets as the shares hit a daily high",
+      "summary": "CNN reported on 3 December that the US has opened a consumer-protection investigation into prediction markets with the scope undisclosed, and DraftKings traded to a new intraday high in the same session; same-day German financial coverage framed the move as a forthcoming CFTC proposal that would apply sports-betting-style advertising limits and curb incentive programmes — either way the tape treated federal attention as a moat for the already-licensed operator rather than a threat.",
+      "published": "2026-12-03",
+      "url": "https://www.gate.com/news/detail/draftkings-hits-new-daily-high-on-december-3-amid-us-prediction-market-26051780",
+      "source": "Gate News (citing CNN)"
+    }
+  ],
+  "kind": "item",
+  "order": 70,
+  "as_of": "3 Dec 14:48 ET (intraday)",
+  "sources": [
+    {
+      "url": "https://finance.yahoo.com/quote/DKNG/"
+    },
+    {
+      "url": "https://www.gate.com/news/detail/draftkings-hits-new-daily-high-on-december-3-amid-us-prediction-market-26051780"
+    }
+  ],
+  "flags": [
+    "The CFTC-regulation item and the daily high are reported together by secondary outlets and neither the primary CFTC text nor a DraftKings comment has been seen here; the direction of that day's move should not be attributed to it with confidence."
+  ]
+}

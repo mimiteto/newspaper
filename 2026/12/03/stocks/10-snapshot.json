@@ -1,0 +1,27 @@
+{
+  "schema": "mb/item@1",
+  "id": "snapshot",
+  "section": "stocks",
+  "kind": "context",
+  "text": "S&P 500 7,384.80 at 14:48 ET, swinging between -0.8% and +0.2% on an artificial-intelligence-versus-encryption scare and Nvidia CEO Jensen Huang's first congressional hearing; STOXX Europe 600 656.67 (+0.10%) for a sixth straight session, DAX 25,812.68 (+0.04%), US 10-year 5.07%, bitcoin -12.6%, EUR/USD 1.0824, with Friday's US payrolls and next week's Fed decision the next catalysts.",
+  "order": 10,
+  "as_of": "3 Dec 14:48 ET / 20:48 CET",
+  "sources": [
+    {
+      "url": "https://finance.yahoo.com/quote/%5EGSPC/"
+    },
+    {
+      "url": "https://apnews.com/article/stocks-markets-nvidia-ai-oil-rates-17c2269d42045d58402e51f85057f3de"
+    },
+    {
+      "url": "https://www.cnbc.com/2026-12-03/treasury-yields-bonds-fed.html"
+    },
+    {
+      "url": "https://www.investing.com/news/economy-news/european-shares-gain-on-industrials-tech-boost-ahead-of-huang-testimony-economic-data-5063612"
+    }
+  ],
+  "flags": [
+    "Mixed stamps in one section: the Xetra and Amsterdam lines are the 3 Dec close (17:35-17:36 CET), every US line is an intraday print taken at 14:48 ET with the session still open, so a US number here is not a close and will move before tomorrow's paper.",
+    "Currency caveat for the EUR-denominated funds: EUR/USD is 1.0824, about 3.4% lower than a month ago, which inflates the euro value of their dollar assets; comparing a Xetra fund's monthly percentage with a US index percentage is not a tracking gap."
+  ]
+}

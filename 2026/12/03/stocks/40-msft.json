@@ -1,0 +1,51 @@
+{
+  "schema": "mb/item@1",
+  "id": "msft",
+  "section": "stocks",
+  "ticker": "MSFT",
+  "name": "Microsoft",
+  "listing": "NASDAQ",
+  "price": 467.32,
+  "currency": "USD",
+  "change_abs": -9.22,
+  "change_pct_1d": -1.94,
+  "change_pct_5d": -4.62,
+  "change_pct_1m": -10.3,
+  "news": [
+    {
+      "id": "outlook-outage-500m",
+      "headline": "Microsoft puts the November Outlook outage at close to $500m of revenue",
+      "summary": "Judson Althoff told the UBS Global Tech Conference that the near-total, roughly one-day November Outlook outage will cost close to $500m and pull Microsoft 365 Commercial Cloud year-over-year growth down 1-2 percentage points, with service-level credits owed to customers — a self-reported revenue hole in the exact annuity line that justifies the multiple.",
+      "published": "2026-12-03",
+      "url": "https://www.investing.com/news/stock-market-news/why-is-microsoft-stock-sliding-today-93CH-5064984",
+      "source": "Investing.com"
+    },
+    {
+      "id": "hyperscaler-capex-58tn",
+      "headline": "S&P Global lifts five-hyperscaler AI build-out to $5.8tn through 2030",
+      "summary": "A report published today by S&P Global Market Intelligence raised its 2026-2030 capex estimate for the five largest hyperscalers from $5.3tn to $5.8tn, projects collective AI capital spending above operating cash flow through 2028 and net debt doubling, against Microsoft's already reported 27% free-cash-flow decline in its most recent quarter.",
+      "published": "2026-12-03",
+      "url": "https://www.streetinsider.com/Investing/Microsoft+stock+slips+on+outage+costs+and+AI+spending+concerns/27432828.html",
+      "source": "StreetInsider"
+    },
+    {
+      "id": "morgan-stanley-650",
+      "headline": "Morgan Stanley keeps Overweight and $650 on Azure Foundry's lead",
+      "summary": "Morgan Stanley reiterated Overweight with a $650 target, citing Azure Foundry's leading position in managed AI platform adoption — the strongest published dissent from a tape that has taken the shares down 10% in a month on the outage and capex story.",
+      "published": "2026-12-03",
+      "url": "https://www.investing.com/news/stock-market-news/why-is-microsoft-stock-sliding-today-93CH-5064984",
+      "source": "Investing.com"
+    }
+  ],
+  "kind": "item",
+  "order": 40,
+  "as_of": "3 Dec 14:48 ET (intraday)",
+  "sources": [
+    {
+      "url": "https://finance.yahoo.com/quote/MSFT/"
+    },
+    {
+      "url": "https://www.cnbc.com/2026-12-01/microsoft-outlook-outage-revenue-impact.html"
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "schema": "mb/item@1",
+  "id": "ko",
+  "section": "stocks",
+  "ticker": "KO",
+  "name": "Coca-Cola",
+  "listing": "NYSE",
+  "price": 94.9,
+  "currency": "USD",
+  "change_abs": 0.32,
+  "change_pct_1d": 0.34,
+  "change_pct_5d": -2.76,
+  "change_pct_1m": 0.11,
+  "news": [
+    {
+      "id": "murphy-retires-elkins",
+      "headline": "CFO Murphy retires in 2027; David Elkins takes over in April",
+      "summary": "Speaking at the Morgan Stanley Global Consumer & Retail Conference on 2 December, the president and CFO said he will retire in 2027 after 38 years, that David Elkins becomes CFO in April 2027, and that the growth algorithm is being rebalanced to 4-6% of revenue split roughly evenly between volume and price — a leadership-transition question on a holding that was the year's dividend sanctuary.",
+      "published": "2026-12-02",
+      "url": "https://www.investing.com/news/transcripts/the-cocacola-company-at-morgan-stanley-conference-balancing-growth-93CH-5062152",
+      "source": "Investing.com"
+    },
+    {
+      "id": "yield-compression-2pc",
+      "headline": "A 39% year has cut the dividend yield to 2.2%",
+      "summary": "Coca-Cola is up about 39% year-to-date, comfortably ahead of the S&P 500, which has compressed the yield from roughly 3% to 2.2-2.3% despite February's 4% raise to $2.12; analysts model about $2.30 for 2027 (an 8.5% increase) against at least $13bn of expected free cash flow and a ~69% payout — the yield the position was bought for is no longer the yield on the current price.",
+      "published": "2026-12-03",
+      "url": "https://www.fool.com/investing/2026-12-03/coca-colas-yield-fell-to-23-after-its-39-rally-heres-why-income-investors-shouldnt-give-up-on-it/",
+      "source": "Motley Fool"
+    },
+    {
+      "id": "regal-cinema-deal",
+      "headline": "Coca-Cola replaces PepsiCo on 7,600 cinema screens",
+      "summary": "A global beverage partnership with Regal Global Entertainment puts Coca-Cola brands on more than 7,600 screens across nine countries and five cinema chains, taking the placement from PepsiCo — small in revenue, but it is an exclusive on-premise channel taken off a rival.",
+      "published": "2026-12-02",
+      "url": "https://www.americanbankingnews.com/2026-12-03/coca-cola-nyseko-shares-down-2-1-after-insider-selling.html",
+      "source": "American Banking News"
+    }
+  ],
+  "kind": "item",
+  "order": 50,
+  "as_of": "3 Dec 14:48 ET (intraday)",
+  "sources": [
+    {
+      "url": "https://finance.yahoo.com/quote/KO/"
+    },
+    {
+      "url": "https://www.fool.com/investing/2026-12-03/how-many-shares-coca-cola-you-need-1000-dividend-income-2027/"
+    }
+  ]
+}

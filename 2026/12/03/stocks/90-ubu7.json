@@ -1,0 +1,67 @@
+{
+  "schema": "mb/item@1",
+  "id": "ubu7",
+  "section": "stocks",
+  "ticker": "UBU7",
+  "name": "UBS Core MSCI World UCITS ETF dis",
+  "listing": "Xetra",
+  "price": 110.42,
+  "currency": "EUR",
+  "change_abs": 0.44,
+  "change_pct_1d": 0.4,
+  "change_pct_5d": 4.09,
+  "change_pct_1m": 0.44,
+  "news": [
+    {
+      "id": "growth-to-value-rotation",
+      "headline": "Global managers keep rotating from growth into value and out of US technology",
+      "summary": "Amundi's December investment views describe this year's move out of growth into value and the recent selling of US technology as broadly consistent with its own positioning, favouring Europe, Japan, the UK and emerging markets over concentrated markets — a fund-level statement for a MSCI World tracker whose three heaviest weights are exactly the names being rotated out of.",
+      "published": "2026-12-01",
+      "url": "https://research-center.amundi.com/article/global-investment-views-december-2026",
+      "source": "Amundi Research Center"
+    }
+  ],
+  "holdings": [
+    {
+      "rank": 1,
+      "name": "Apple Inc.",
+      "weight_pct": 6.08,
+      "as_of": "27 Nov 2026"
+    },
+    {
+      "rank": 2,
+      "name": "Microsoft Corporation",
+      "weight_pct": 4.02,
+      "as_of": "27 Nov 2026"
+    },
+    {
+      "rank": 3,
+      "name": "NVIDIA Corporation",
+      "weight_pct": 4.0,
+      "as_of": "27 Nov 2026"
+    },
+    {
+      "rank": 4,
+      "name": "Amazon.com, Inc.",
+      "weight_pct": 2.84,
+      "as_of": "27 Nov 2026"
+    },
+    {
+      "rank": 5,
+      "name": "Alphabet Inc. Class A",
+      "weight_pct": 1.87,
+      "as_of": "27 Nov 2026"
+    }
+  ],
+  "kind": "item",
+  "order": 90,
+  "as_of": "3 Dec 17:36 CET",
+  "sources": [
+    {
+      "url": "https://stockanalysis.com/quote/etr/UBU7/holdings/"
+    },
+    {
+      "url": "https://finance.yahoo.com/quote/UBU7.DE/"
+    }
+  ]
+}

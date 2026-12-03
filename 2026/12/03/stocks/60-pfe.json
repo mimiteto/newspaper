@@ -1,0 +1,46 @@
+{
+  "schema": "mb/item@1",
+  "id": "pfe",
+  "section": "stocks",
+  "ticker": "PFE",
+  "name": "Pfizer",
+  "listing": "NYSE",
+  "price": 28.21,
+  "currency": "USD",
+  "change_abs": -0.4,
+  "change_pct_1d": -1.42,
+  "change_pct_5d": -0.9,
+  "change_pct_1m": -5.98,
+  "news": [
+    {
+      "id": "litfulo-vitiligo-nda",
+      "headline": "FDA accepts the Litfulo vitiligo application, decision targeted 2H 2027",
+      "summary": "The FDA has accepted Pfizer's supplemental application for ritlecitinib (Litfulo) in nonsegmental vitiligo in adults, supported by the TRANQUILLO and TRANQUILLO 2 phase 3 repigmentation trials, with a decision targeted for the second half of 2027 — a genuine dermatology expansion that cannot touch the 2027 patent-cliff arithmetic or the dividend coverage in the meantime.",
+      "published": "2026-12-02",
+      "url": "https://finance.yahoo.com/healthcare/articles/pfizer-shares-climb-fda-reviews-153219742.html",
+      "source": "Yahoo Finance / GuruFocus"
+    },
+    {
+      "id": "post-earnings-drift",
+      "headline": "Pfizer is down 7.1% in the month since its own Q3 beat",
+      "summary": "Zacks records PFE 7.1% lower in the four weeks since a third quarter that beat on both lines (adjusted EPS $0.87 against $0.72 expected on $16.58bn of revenue, with new products up 32% operationally), which frames today's weakness as the market trading the 2027 patent cliff and COVID/Prevnar decline rather than the print itself.",
+      "published": "2026-12-03",
+      "url": "https://finance.yahoo.com/healthcare/articles/why-pfizer-pfe-down-7-153018724.html",
+      "source": "Zacks"
+    }
+  ],
+  "kind": "item",
+  "order": 60,
+  "as_of": "3 Dec 14:48 ET (intraday)",
+  "sources": [
+    {
+      "url": "https://finance.yahoo.com/quote/PFE/"
+    },
+    {
+      "url": "https://simplywall.st/stocks/us/pharmaceuticals-biotech/nyse-pfe/pfizer/news/did-fda-vitiligo-filing-just-shift-pfizer-pfe-investment-nar"
+    }
+  ],
+  "flags": [
+    "The FDA-acceptance story was reported as a rally on Wednesday morning; this line is down on the day, so the news and the price are pointing in different directions and neither is wrong."
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "schema": "mb/item@1",
+  "id": "vhyl",
+  "section": "stocks",
+  "ticker": "VHYL",
+  "name": "Vanguard FTSE All-World High Div Yield UCITS ETF USD dist",
+  "listing": "Euronext Amsterdam",
+  "price": 84.546,
+  "currency": "EUR",
+  "change_abs": 0.0,
+  "change_pct_1d": 0.0,
+  "change_pct_5d": 3.19,
+  "change_pct_1m": 1.11,
+  "news": [
+    {
+      "id": "european-earnings-yield",
+      "headline": "Europe's income-heavy indices pay far more on earnings than their own bonds",
+      "summary": "A 3 December note puts the STOXX Europe 600 on about 14.5 times forward earnings (a 6.9% earnings yield against a 3.30% Bund) and the FTSE 100 on 12.1 times (8.3% against a 5.25% gilt), while the S&P 500's 5.7% barely clears a 5.05% US 10-year and equal-weighted Europe and the UK outperformed — the valuation gap a global high-dividend ETF is the cheapest way to express.",
+      "published": "2026-12-03",
+      "url": "https://www.ipekscope.com/articles/lets-do-the-math/",
+      "source": "Swissquote / ipekScope"
+    }
+  ],
+  "holdings": [
+    {
+      "rank": 1,
+      "name": "JPMorgan Chase & Co.",
+      "weight_pct": 2.04,
+      "as_of": "31 Oct 2026"
+    },
+    {
+      "rank": 2,
+      "name": "Samsung Electronics Co., Ltd.",
+      "weight_pct": 1.76,
+      "as_of": "31 Oct 2026"
+    },
+    {
+      "rank": 3,
+      "name": "ExxonMobil Holdings Corporation",
+      "weight_pct": 1.75,
+      "as_of": "31 Oct 2026"
+    },
+    {
+      "rank": 4,
+      "name": "Johnson & Johnson",
+      "weight_pct": 1.49,
+      "as_of": "31 Oct 2026"
+    },
+    {
+      "rank": 5,
+      "name": "AbbVie Inc.",
+      "weight_pct": 1.18,
+      "as_of": "31 Oct 2026"
+    }
+  ],
+  "kind": "item",
+  "order": 110,
+  "as_of": "3 Dec 17:35 CET",
+  "sources": [
+    {
+      "url": "https://stockanalysis.com/quote/ams/VHYL/holdings/"
+    },
+    {
+      "url": "https://finance.yahoo.com/quote/VHYL.AS/"
+    }
+  ],
+  "flags": [
+    "The daily change here is a rounding artefact: the Amsterdam line moved €0.003 (84.543 to 84.546) and the Xetra line for ISIN IE00B8GKDB10 closed at the same €84.54 it printed on 2 Dec — neither venue recorded a meaningful move on a day the fund's underlying index rose.",
+    "Holdings are stockanalysis's Amsterdam page for this ISIN (2,431 holdings), last updated 31 Oct 2026 — the October vintage is why Samsung appears at 1.76% where ETF Trace's October rounding gave 2.0%."
+  ]
+}

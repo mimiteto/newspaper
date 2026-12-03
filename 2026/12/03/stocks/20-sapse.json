@@ -1,0 +1,51 @@
+{
+  "schema": "mb/item@1",
+  "id": "sapse",
+  "section": "stocks",
+  "ticker": "SAP.DE",
+  "name": "SAP SE",
+  "listing": "Xetra",
+  "price": 186.02,
+  "currency": "EUR",
+  "change_abs": -3.06,
+  "change_pct_1d": -1.62,
+  "change_pct_5d": -4.18,
+  "change_pct_1m": -13.2,
+  "news": [
+    {
+      "id": "buybacks-board-change",
+      "headline": "Buy-backs pass 11.6m shares as Saueressig handover and TechWolf close land",
+      "summary": "SAP has taken back roughly 11.6 million shares in the current programme, nearly 2 million of them in a single week over Xetra, with a further tranche of up to €10bn promised to 2027; Thomas Saueressig is leaving with duties passing to Emmanuel Raptopoulos from January and the TechWolf skills-analytics acquisition has closed — the cash-return and continuity story under a share that is again well below €200.",
+      "published": "2026-12-03",
+      "url": "https://aktiencheck.de/artikel/sap-aktie-droht-der-naechste-grosse-stellenabbau-was-der-ki-umbau-fuer-europas",
+      "source": "AktienCheck"
+    },
+    {
+      "id": "jpm-restructuring-750m",
+      "headline": "JPMorgan sizes an AI restructuring at about €750m of adjusted operating profit",
+      "summary": "The reported restructuring of at least 10,000 roles (about 9% of a 113,000-strong workforce) is being priced by JPMorgan as roughly €750m of additional adjusted operating profit, with clarity expected when SAP tables its full-year results at the end of January — which turns the layoff story from a cost charge into the margin item propping up a stock that has lost 13% in a month.",
+      "published": "2026-12-03",
+      "url": "https://aktiencheck.de/artikel/sap-aktie-droht-der-naechste-grosse-stellenabbau-was-der-ki-umbau-fuer-europas",
+      "source": "AktienCheck"
+    },
+    {
+      "id": "ai-survey-88pc",
+      "headline": "SAP's own lab says 88% of workers already had their jobs changed by AI",
+      "summary": "SAP's Future of Work Research Lab published a survey of 4,016 employees and managers in which 88% said AI had already changed their work and half of those changes arrived without guidance from above, while 72% of C-suite respondents said most 'AI transformation' is just faster automation — a study from the same company whose management has been signalling a workforce reconfiguration.",
+      "published": "2026-12-03",
+      "url": "https://www.fortune.com/2026-12-03/sap-research-ai-push-without-clear-guidance-future-of-work-potential-layoffs-ceo-christian-klein/",
+      "source": "Fortune"
+    }
+  ],
+  "kind": "item",
+  "order": 20,
+  "as_of": "3 Dec 17:35 CET",
+  "sources": [
+    {
+      "url": "https://finance.yahoo.com/quote/SAP.DE/"
+    },
+    {
+      "url": "https://aktiencheck.de/artikel/sap-aktie-droht-der-naechste-grosse-stellenabbau-was-der-ki-umbau-fuer-europas"
+    }
+  ]
+}
