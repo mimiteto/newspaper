@@ -1,0 +1,27 @@
+{
+  "schema": "mb/item@1",
+  "id": "temperature",
+  "section": "weather",
+  "metric": "air_temperature",
+  "provider": "open-meteo",
+  "kind": "item",
+  "label": "Temperature today",
+  "text": "High -2.9 °C / low -7.8 °C, -5.2 °C (feels like -8.7 °C) at 22:30, the peak having sat at -2.9 °C in the 15:00–16:00 hours and the floor of -7.8 °C banked around 06:00 before sunrise; the overnight floor drops again to -8.4 °C by 08:00 tomorrow and Sunday runs -8.5 °C to -1.6 °C.",
+  "order": 20,
+  "as_of": "22:30 local",
+  "sources": [
+    {
+      "url": "https://api.open-meteo.com/v1/forecast?latitude=42.7382&longitude=23.5975&daily=temperature_2m_max,temperature_2m_min,apparent_temperature_max,apparent_temperature_min&timezone=Europe%2FSofia&forecast_days=3"
+    },
+    {
+      "url": "https://api.open-meteo.com/v1/forecast?latitude=42.7382&longitude=23.5975&hourly=temperature_2m,apparent_temperature&timezone=Europe%2FSofia&forecast_days=2"
+    },
+    {
+      "url": "https://wttr.in/Novi+Iskar?2nqT"
+    }
+  ],
+  "flags": [
+    "The live reading agrees between providers (-5.2 °C open-meteo vs -5 °C wttr.in), but tomorrow's low does not: open-meteo's daily minimum for 6 December is -8.5 °C while wttr.in's daily block says -9 °C — a 0.5 °C gap between two grid points about 21 km apart.",
+    "Apparent temperature never got above -6.6 °C today and the overnight low sits under a light wind at -8.4 °C by 08:00 — the felt cold, not the thermometer, is what makes an untreated side street slippery at dawn."
+  ]
+}

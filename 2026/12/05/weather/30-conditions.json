@@ -1,0 +1,26 @@
+{
+  "schema": "mb/item@1",
+  "id": "conditions",
+  "section": "weather",
+  "provider": "open-meteo",
+  "kind": "item",
+  "label": "Conditions",
+  "text": "Partly cloudy now with 81% cloud, 91% humidity and a light 3.7 km/h west-north-west wind under a high 1035.1 hPa sea-level pressure; the sky clears through the night and early morning — cloud cover falls to 23% by 05:00 tomorrow — before rebuilding to about 80% by midday.",
+  "order": 30,
+  "as_of": "22:30 local",
+  "sources": [
+    {
+      "url": "https://api.open-meteo.com/v1/forecast?latitude=42.7382&longitude=23.5975&current=temperature_2m,relative_humidity_2m,apparent_temperature,is_day,precipitation,weather_code,cloud_cover,wind_speed_10m,wind_direction_10m,pressure_msl&timezone=Europe%2FSofia"
+    },
+    {
+      "url": "https://api.open-meteo.com/v1/forecast?latitude=42.7382&longitude=23.5975&hourly=cloud_cover&timezone=Europe%2FSofia&forecast_days=2"
+    },
+    {
+      "url": "https://wttr.in/Novi+Iskar?2nqT"
+    }
+  ],
+  "flags": [
+    "The two providers do not describe the same sky at the same moment: open-meteo current weather code 2 (partly cloudy) with 81% cloud cover against wttr.in 'Light freezing rain' at 10 km visibility and 74% cloud — and the air-quality API's PM2.5 of 75.2 µg/m³ is consistent with moisture-laden air holding particulate near the ground.",
+    "Pressure quoted is mean sea level (1035.1 hPa); it is not comparable with a station reading at Novi Iskar's elevation."
+  ]
+}

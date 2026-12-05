@@ -1,0 +1,21 @@
+{
+  "schema": "mb/item@1",
+  "id": "precipitation",
+  "section": "weather",
+  "kind": "item",
+  "label": "Precipitation",
+  "text": "Nothing measurable has fallen — 0.0 mm in every hourly slot today and a 3% maximum probability that never materialised — and both following days stay dry at 0.0 mm with a 5% peak probability tomorrow and 0% on Monday; the story for the next 24 hours is the floor, not the sky, as tomorrow's minimum falls from -7.8 °C to -8.5 °C.",
+  "order": 40,
+  "as_of": "22:30 local",
+  "sources": [
+    {
+      "url": "https://api.open-meteo.com/v1/forecast?latitude=42.7382&longitude=23.5975&daily=precipitation_sum,precipitation_probability_max&timezone=Europe%2FSofia&forecast_days=3"
+    },
+    {
+      "url": "https://api.open-meteo.com/v1/forecast?latitude=42.7382&longitude=23.5975&hourly=precipitation,precipitation_probability&timezone=Europe%2FSofia&forecast_days=3"
+    }
+  ],
+  "flags": [
+    "open-meteo and wttr.in disagree on whether anything is falling at all: open-meteo reports 0.0 mm with a 0-3% probability, while wttr.in labels the current hour 'Light freezing rain' and tonight 'Light snow' at a 26% probability — with 0.0 mm accumulated in both. Read wttr's label as a precipitation-type classifier near the freezing level, not as measurable accumulation."
+  ]
+}

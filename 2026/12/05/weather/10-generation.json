@@ -1,0 +1,19 @@
+{
+  "schema": "mb/item@1",
+  "id": "generation",
+  "section": "weather",
+  "kind": "context",
+  "text": "Generated 2026-12-05 22:40 Europe/Sofia — a Saturday-evening brief, so the temperature and precipitation lines report the day that has run plus the overnight direction; the forecast block is the 22:30 local current reading (open-meteo), cross-checked against wttr.in and the open-meteo air-quality API (22:00 block).",
+  "order": 10,
+  "sources": [
+    {
+      "url": "https://api.open-meteo.com/v1/forecast?latitude=42.7382&longitude=23.5975&timezone=Europe%2FSofia"
+    },
+    {
+      "url": "https://wttr.in/Novi+Iskar?2nqT"
+    },
+    {
+      "url": "https://air-quality-api.open-meteo.com/v1/air-quality?latitude=42.7382&longitude=23.5975&current=us_aqi,european_aqi,pm2_5,pm10,ozone,nitrogen_dioxide,sulphur_dioxide,carbon_monoxide&timezone=Europe%2FSofia"
+    }
+  ]
+}
