@@ -1,0 +1,55 @@
+{
+  "schema": "mb/item@1",
+  "id": "msft",
+  "section": "stocks",
+  "ticker": "MSFT",
+  "name": "Microsoft",
+  "listing": "NASDAQ",
+  "price": 450.0,
+  "currency": "USD",
+  "change_abs": -17.11,
+  "change_pct_1d": -3.66,
+  "change_pct_5d": -8.69,
+  "change_pct_1m": -19.04,
+  "news": [
+    {
+      "id": "openai-stake-135bn",
+      "headline": "The OpenAI miss repriced a $135bn stake and a $250bn Azure commitment",
+      "summary": "The Journal reported OpenAI ended November at roughly $50bn of annualised revenue — flat against two months earlier and about 20% below its internal fourth-quarter target of more than $60bn, with GPT-6.2's adoption the main drag — which cuts twice for Microsoft: the stake was valued at about $135bn (roughly 27% as-converted) under the October 2025 terms, and OpenAI's contracted incremental $250bn of Azure purchases is about 7.4% of Microsoft's $3.37tn market value, so the question becomes how fast that commitment converts.",
+      "published": "2026-12-04",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/microsoft-stocks-fall-2-9-192519013.html",
+      "source": "GuruFocus / Yahoo Finance"
+    },
+    {
+      "id": "aseity-sell-burry-100bn",
+      "headline": "Aseity downgrades to Sell; Burry counts $100bn of unfinished projects",
+      "summary": "Aseity Research cut Microsoft from Hold to Sell on weakening free cash flow, accelerating capital expenditure on short-lived assets and a stalled commercial backlog, expecting free cash flow not to exceed the prior year's $67bn before fiscal 2029, while Michael Burry — who still ranks Microsoft best among the hyperscalers — put $364.6bn of not-yet-commenced leases on the September 30 balance sheet, estimated about $100bn tied up in unfinished projects the company does not disclose, and noted three-quarters of its $45.2bn quarterly capex went to short-lived assets, mainly processors.",
+      "published": "2026-12-04",
+      "url": "https://invezz.com/in/news/2026/12/04/microsoft-stock-falls-2percent-heres-why/",
+      "source": "Invezz"
+    },
+    {
+      "id": "morgan-stanley-650-again",
+      "headline": "Morgan Stanley holds $650 on Azure Foundry while the shares fall a fifth in a month",
+      "summary": "Morgan Stanley reiterated Overweight with a $650 target citing Azure Foundry's lead in managed AI platform adoption — the most published dissent against a stock down 19.04% in a month on the outage cost, the hyperscaler capex estimate and now the OpenAI revenue question, with the fiscal-second-quarter Azure growth rate and any colour on OpenAI-related consumption the next measurable test.",
+      "published": "2026-12-04",
+      "url": "https://www.investing.com/news/stock-market-news/why-is-microsoft-stock-sliding-today-93CH-5067623",
+      "source": "Investing.com"
+    }
+  ],
+  "kind": "item",
+  "order": 40,
+  "as_of": "4 Dec 16:00 ET (close)",
+  "sources": [
+    {
+      "url": "https://finance.yahoo.com/quote/MSFT/"
+    },
+    {
+      "url": "https://finance.yahoo.com/markets/stocks/articles/microsoft-stocks-fall-2-9-192519013.html"
+    }
+  ],
+  "flags": [
+    "Microsoft fell less than the chipmakers it is most coupled to (-3.66% against Nvidia -7.81%, AMD -8.01%, Broadcom -7.82%), so the tape is pricing it as exposure to the OpenAI question rather than as an AI-infrastructure name.",
+    "The $135bn stake valuation and the 27% as-converted figure come from the partnership terms Microsoft laid out in October 2025 and are repeated by secondary coverage; they are not a current mark-to-market of the holding."
+  ]
+}

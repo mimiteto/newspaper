@@ -1,0 +1,79 @@
+{
+  "schema": "mb/item@1",
+  "id": "ubu7",
+  "section": "stocks",
+  "ticker": "UBU7",
+  "name": "UBS Core MSCI World UCITS ETF dis",
+  "listing": "Xetra",
+  "price": 109.33,
+  "currency": "EUR",
+  "change_abs": -1.09,
+  "change_pct_1d": -0.99,
+  "change_pct_5d": 1.86,
+  "change_pct_1m": 1.57,
+  "holdings": [
+    {
+      "rank": 1,
+      "name": "Apple Inc.",
+      "weight_pct": 5.94,
+      "as_of": "30 Nov 2026"
+    },
+    {
+      "rank": 2,
+      "name": "NVIDIA Corporation",
+      "weight_pct": 4.01,
+      "as_of": "30 Nov 2026"
+    },
+    {
+      "rank": 3,
+      "name": "Microsoft Corporation",
+      "weight_pct": 3.92,
+      "as_of": "30 Nov 2026"
+    },
+    {
+      "rank": 4,
+      "name": "Amazon.com, Inc.",
+      "weight_pct": 2.86,
+      "as_of": "30 Nov 2026"
+    },
+    {
+      "rank": 5,
+      "name": "Alphabet Inc. Class A",
+      "weight_pct": 1.98,
+      "as_of": "30 Nov 2026"
+    }
+  ],
+  "news": [
+    {
+      "id": "european-semis-sold",
+      "headline": "European semiconductor names sold as investors cut AI exposure",
+      "summary": "ASML, BE Semiconductor Industries, ASM International, Infineon and STMicroelectronics all finished lower in Europe on Friday as investors reduced exposure to AI and semiconductor-related stocks, even as the STOXX Europe 600 closed flat — the same repricing that took Nvidia down 7.81% in New York, and the reason a globally diversified tracker fell almost 1% while the European benchmark did not move.",
+      "published": "2026-12-04",
+      "url": "https://www.sharecast.com/",
+      "source": "Sharecast News"
+    },
+    {
+      "id": "hyperscaler-capex-58tn",
+      "headline": "Five-hyperscaler AI build-out raised to $5.8tn through 2030",
+      "summary": "S&P Global Market Intelligence lifted its 2026-2030 capital-expenditure estimate for the five largest hyperscalers from $5.3tn to $5.8tn and projects their collective AI spending above operating cash flow through 2028 with net debt doubling — the fund-level statement of why the market is repricing this basket, whose three heaviest weights are exactly the companies writing those cheques.",
+      "published": "2026-12-04",
+      "url": "https://www.streetinsider.com/Investing/Microsoft+shares+drop+on+OpenAI+miss+and+cost+concerns/27438100.html",
+      "source": "StreetInsider"
+    }
+  ],
+  "kind": "item",
+  "order": 90,
+  "as_of": "4 Dec 17:35 CET",
+  "sources": [
+    {
+      "url": "https://stockanalysis.com/quote/etr/UBU7/holdings/"
+    },
+    {
+      "url": "https://finance.yahoo.com/quote/UBU7.DE/"
+    }
+  ],
+  "flags": [
+    "The European-close stamp (17:35 CET) precedes the US close by hours, so this line's -0.99% is a Xetra print taken while the American session that drove the move was still open; the fund's own net asset value will differ.",
+    "Holdings are stockanalysis's Xetra page for this fund (1,257 holdings) last updated 30 November 2026 — a vintage that predates Friday's move entirely, so the weights are not what the portfolio held on 4 December."
+  ]
+}

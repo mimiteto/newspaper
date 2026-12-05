@@ -1,0 +1,28 @@
+{
+  "schema": "mb/item@1",
+  "id": "snapshot",
+  "section": "stocks",
+  "kind": "context",
+  "text": "S&P 500 7,297.07 (-1.47%) and Nasdaq 24,186.78 (-2.37%) at Friday's close, erased by an AI repricing that took Nvidia -7.81% on a delayed 10-Q and AMD and Broadcom about -8% each after the Journal put OpenAI's annualised revenue some 20% below its own target; Europe did not follow — STOXX Europe 600 656.60 (flat), DAX 25,917.05 (+0.40%), CAC 40 8,347.40 (-0.2%) — while November payrolls came in at -6,000 against +86,000 expected, the 10-year eased to 5.02%, bitcoin broke below $50,000 and the Federal Reserve still meets Wednesday with a quarter-point hike about 94% priced.",
+  "order": 10,
+  "as_of": "4 Dec 22:00 CET / 16:00 ET (US close); Xetra and Amsterdam 17:35 CET",
+  "sources": [
+    {
+      "url": "https://www.investing.com/news/economy-news/wall-st-futures-retreat-as-openai-report-rekindles-ai-concerns-5066825"
+    },
+    {
+      "url": "https://apnews.com/article/stocks-dow-nasdaq-wall-street-3bc4ddd96bd53fd0f3b81dafae86ad06"
+    },
+    {
+      "url": "https://www.cnbc.com/2026/12/03/stock-market-today-live-updates.html"
+    },
+    {
+      "url": "https://www.semafor.com/article/12/04/2026/nvidia-likely-to-delay-quarterly-filing-in-midst-of-ceo-jensen-huangs-dc-testimony"
+    }
+  ],
+  "flags": [
+    "Two different trading days sit in one section: every US line is the Friday 4 December close (the market was shut for the weekend when this was written at 22:40 CET Saturday), while the Xetra and Amsterdam lines are the same Friday's 17:35 CET close. There is no newer print to compare against until Monday.",
+    "The week netted out to almost nothing — S&P 500 and Dow about flat, Nasdaq +0.2% — so Friday's -1.47% is the giving-back of four sessions of gains, not the start of a visible downtrend on the week's numbers.",
+    "Currency caveat for the EUR-denominated funds: EUR/USD is 1.0813, down 0.29% on the day and 3.75% over the month, which flatters the euro value of their dollar assets. A Xetra fund's monthly percentage compared with a US index percentage is therefore not a tracking gap."
+  ]
+}

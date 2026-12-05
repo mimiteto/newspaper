@@ -1,0 +1,55 @@
+{
+  "schema": "mb/item@1",
+  "id": "aapl",
+  "section": "stocks",
+  "ticker": "AAPL",
+  "name": "Apple",
+  "listing": "NASDAQ",
+  "price": 345.87,
+  "currency": "USD",
+  "change_abs": -0.98,
+  "change_pct_1d": -0.28,
+  "change_pct_5d": -3.53,
+  "change_pct_1m": -1.04,
+  "news": [
+    {
+      "id": "safety-in-devices",
+      "headline": "Apple is being bought as a compounder, not an AI spender",
+      "summary": "Apple rose 1.03% to $350.41 early while the Nasdaq opened 1.6% lower, and gave most of it back to finish -0.28% at $345.87 — investors treating it as a devices-and-services business rather than an infrastructure spender on a day the AI trade was repriced, with a fourth quarter of $114.5bn revenue (+12%), $2.10 diluted EPS, 47.9% gross margin and a December-quarter guide of $154bn to $158bn behind it.",
+      "published": "2026-12-04",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/apple-stocks-move-higher-while-184603683.html",
+      "source": "GuruFocus / Yahoo Finance"
+    },
+    {
+      "id": "duo-oled-66",
+      "headline": "Foldable iPhone Duo display forecast cut to 6.6 million on component problems",
+      "summary": "Component reliability problems and supply-chain constraints have cut the 2026 forecast for OLED panels for Apple's first foldable phone to 6.6 million units, with the worldwide foldable-OLED estimate cut to 25.8 million — an execution risk on the one form factor meant to restart the hardware cycle, though these are panel-shipment forecasts rather than confirmed unit sales.",
+      "published": "2026-12-04",
+      "url": "https://goldesel.de/aktien/news/apple-aktie-produktionsprobleme-senken-iphone-duo-oled-prognose-auf-66-millionen",
+      "source": "Goldesel Research"
+    },
+    {
+      "id": "foldable-apps-400k",
+      "headline": "Foldable-optimised apps double to 400,000 in under two weeks",
+      "summary": "Marketing chief Greg Joswiak said on 4 December that more than 400,000 apps have been adapted for the foldable Duo's large display, double the 200,000 reported on 16 November and ten times the 100,000 of 6 November — real progress on the criticism that apps appeared centred or unused on the unfolded screen, but still under 20% of the App Store catalogue with several high-traffic apps unoptimised.",
+      "published": "2026-12-04",
+      "url": "https://www.boerse-express.com/news/articles/apple-aktie-foldable-apps-holen-auf-969369",
+      "source": "Börse Express"
+    }
+  ],
+  "kind": "item",
+  "order": 30,
+  "as_of": "4 Dec 16:00 ET (close)",
+  "sources": [
+    {
+      "url": "https://finance.yahoo.com/quote/AAPL/"
+    },
+    {
+      "url": "https://finance.yahoo.com/markets/stocks/articles/apple-stocks-move-higher-while-184603683.html"
+    }
+  ],
+  "flags": [
+    "Apple is the one megacap here that barely moved (-0.28%) on a -2.37% Nasdaq day, which is why it looks resilient; the same article notes the shares trade 16.7% above GuruFocus's $300.38 fair-value estimate at about 39 times trailing earnings, so the safety premium is not free.",
+    "The OLED number is a component forecast from a research shop, not an Apple figure, and no confirmed production or sales volume exists for the Duo — do not read the cut as a demand signal."
+  ]
+}

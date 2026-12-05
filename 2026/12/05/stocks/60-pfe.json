@@ -1,0 +1,55 @@
+{
+  "schema": "mb/item@1",
+  "id": "pfe",
+  "section": "stocks",
+  "ticker": "PFE",
+  "name": "Pfizer",
+  "listing": "NYSE",
+  "price": 28.86,
+  "currency": "USD",
+  "change_abs": 0.54,
+  "change_pct_1d": 1.91,
+  "change_pct_5d": 1.19,
+  "change_pct_1m": -6.27,
+  "news": [
+    {
+      "id": "mfn-white-house",
+      "headline": "Most-favoured-nation drug pricing deal announced at the White House",
+      "summary": "Pfizer's chief executive Albert Bourla joined the President at the White House on 4 December to announce an agreement on lower US medicine prices, presented as the first of several deals intended to secure most-favoured-nation pricing with more manufacturers to follow — placing the company at the centre of a policy push and tying its US commercial environment directly to negotiations still being worked out.",
+      "published": "2026-12-04",
+      "url": "https://www.ad-hoc-news.de/boerse/news/corporate-news/pfizer-stock-bourla-announces-mfn-drug-price-deal-at-white-house/70639180",
+      "source": "ad-hoc-news / pharmaphorum"
+    },
+    {
+      "id": "bourla-china-frenemies",
+      "headline": "Bourla: \"I don't care if a medicine comes from North Korea — I want the medicine\"",
+      "summary": "Pushing back on a House committee report that says the US is \"ceding the future of innovative medicines to China\" and proposes limiting the FDA's use of Chinese trial data, Bourla said about 80% of Washington's effort goes into slowing China rather than becoming better than it, while conceding the intellectual-property risk is real — \"we spend billions to develop this formula on a piece of paper… if you don't protect that, you don't have an industry\" — and calling the Chinese \"frenemies\".",
+      "published": "2026-12-04",
+      "url": "https://fortune.com/2026/12/04/pfizer-ceo-albert-bourla-china-medicine-scare/",
+      "source": "Fortune / CEO Daily"
+    },
+    {
+      "id": "loe-2027-mid-december",
+      "headline": "The 2027 forecast lands mid-December and names the patent cliff first",
+      "summary": "Pfizer said it will give its 2027 outlook around the middle of December, and on its 3 November call management listed as the first thing shaping that year \"the LOE impact not only in the US with Ibrance and Xtandi\" and then Eliquis abroad at the end of 2026 — against launched-and-acquired products that brought in $3.8bn in the September quarter and grew 32%, roughly $11.8bn of trailing free cash flow against about $9.8bn of dividends, and a cushion thin enough that a deeper patent hit could squeeze the payout.",
+      "published": "2026-12-04",
+      "url": "https://www.trefis.com/stock/pfe/articles/631373/what-is-the-biggest-threat-to-pfizer-stock-now/2026-12-04",
+      "source": "Trefis"
+    }
+  ],
+  "kind": "item",
+  "order": 60,
+  "as_of": "4 Dec 16:00 ET (close)",
+  "sources": [
+    {
+      "url": "https://finance.yahoo.com/quote/PFE/"
+    },
+    {
+      "url": "https://www.ad-hoc-news.de/boerse/news/corporate-news/pfizer-stock-bourla-announces-mfn-drug-price-deal-at-white-house/70639180"
+    }
+  ],
+  "flags": [
+    "A pricing deal announced by the White House is a policy exposure being created, not revenue being booked; nothing in the announcement states prices, volumes or effective dates for Pfizer specifically.",
+    "The mid-December 2027 forecast is a company-stated timing, not a confirmed date — treat the coming days as the window to watch, not a calendar entry."
+  ]
+}

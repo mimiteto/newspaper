@@ -1,0 +1,79 @@
+{
+  "schema": "mb/item@1",
+  "id": "vhyl",
+  "section": "stocks",
+  "ticker": "VHYL",
+  "name": "Vanguard FTSE All-World High Div Yield UCITS ETF USD dist",
+  "listing": "Euronext Amsterdam",
+  "price": 84.484,
+  "currency": "EUR",
+  "change_abs": -0.062,
+  "change_pct_1d": -0.07,
+  "change_pct_5d": 2.11,
+  "change_pct_1m": 1.91,
+  "holdings": [
+    {
+      "rank": 1,
+      "name": "JPMorgan Chase & Co.",
+      "weight_pct": 2.04,
+      "as_of": "31 Oct 2026"
+    },
+    {
+      "rank": 2,
+      "name": "Samsung Electronics Co., Ltd.",
+      "weight_pct": 1.76,
+      "as_of": "31 Oct 2026"
+    },
+    {
+      "rank": 3,
+      "name": "ExxonMobil Holdings Corporation",
+      "weight_pct": 1.75,
+      "as_of": "31 Oct 2026"
+    },
+    {
+      "rank": 4,
+      "name": "Johnson & Johnson",
+      "weight_pct": 1.49,
+      "as_of": "31 Oct 2026"
+    },
+    {
+      "rank": 5,
+      "name": "AbbVie Inc.",
+      "weight_pct": 1.18,
+      "as_of": "31 Oct 2026"
+    }
+  ],
+  "news": [
+    {
+      "id": "dividend-fund-dispersion",
+      "headline": "Two dividend funds finished 27 percentage points apart over the year",
+      "summary": "In the twelve months to 3 December the iShares Core Dividend ETF returned 36.6% and the Northern Trust Quality Dividend ETF 9.2%, against 9.3% for the SPDR S&P 500 ETF, with the median fund in a 55-fund, $264bn category at 16.9% and the aggregate bond benchmark at -1.2% — the median beat the index, but which stocks each rule lets in separated leaders from laggards by 27 points, which is the whole risk in an income mandate bought as a single line.",
+      "published": "2026-12-04",
+      "url": "https://etf.net/news/median-dividend-etf-beat-spy-2026-12-04",
+      "source": "ETF.net Research"
+    },
+    {
+      "id": "income-categories-recover",
+      "headline": "All six active-income categories recover after the worst week since 2025",
+      "summary": "The equal-weighted year-to-date total return for active dividend-growth funds rose 2.41 points to 12.42% through 1 December, against 7.5% for the Dow Jones Industrial Average, with the category leader up 20.30% at a 2.5% yield — an income sleeve that has now recovered from a bad week and is being measured on total return rather than on the payout alone.",
+      "published": "2026-12-02",
+      "url": "https://www.dividend.com/news/2026/12/02/active-etf-income-scorecard-all-six-categories-recover-worst-week/",
+      "source": "Dividend.com"
+    }
+  ],
+  "kind": "item",
+  "order": 110,
+  "as_of": "4 Dec 17:35 CET",
+  "sources": [
+    {
+      "url": "https://stockanalysis.com/quote/ams/VHYL/holdings/"
+    },
+    {
+      "url": "https://finance.yahoo.com/quote/VHYL.AS/"
+    }
+  ],
+  "flags": [
+    "The daily change is a rounding artefact, as it has been for the last two briefs: the Amsterdam line moved €0.062 (84.546 to 84.484) on a day the fund's semiconductor-heavy second weight, Samsung Electronics at 1.76%, fell 6.07%. Neither venue recorded a move worth reading as a view.",
+    "Holdings are stockanalysis's Amsterdam page for this ISIN (2,431 holdings), last updated 31 October 2026 — a month-old vintage, which is why the weights predate both November's rotation and Friday's selling."
+  ]
+}

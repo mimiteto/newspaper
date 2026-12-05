@@ -1,0 +1,80 @@
+{
+  "schema": "mb/item@1",
+  "id": "lyp6",
+  "section": "stocks",
+  "ticker": "LYP6",
+  "name": "Amundi Core STOXX Europe 600 UCITS ETF Acc",
+  "listing": "Xetra",
+  "price": 325.15,
+  "currency": "EUR",
+  "change_abs": 0.2,
+  "change_pct_1d": 0.06,
+  "change_pct_5d": 1.99,
+  "change_pct_1m": 0.35,
+  "holdings": [
+    {
+      "rank": 1,
+      "name": "ASML Holding N.V.",
+      "weight_pct": 3.44,
+      "as_of": "2 Dec 2026"
+    },
+    {
+      "rank": 2,
+      "name": "Roche Holding AG",
+      "weight_pct": 2.3,
+      "as_of": "2 Dec 2026"
+    },
+    {
+      "rank": 3,
+      "name": "Novartis AG",
+      "weight_pct": 1.98,
+      "as_of": "2 Dec 2026"
+    },
+    {
+      "rank": 4,
+      "name": "AstraZeneca PLC",
+      "weight_pct": 1.97,
+      "as_of": "2 Dec 2026"
+    },
+    {
+      "rank": 5,
+      "name": "HSBC Holdings plc",
+      "weight_pct": 1.96,
+      "as_of": "2 Dec 2026"
+    }
+  ],
+  "news": [
+    {
+      "id": "europe-close-mixed",
+      "headline": "Europe ends mixed and flat on the benchmark as tech jitters offset weak US payrolls",
+      "summary": "The STOXX Europe 600 finished flat at 656.60 with the DAX up 0.4% to 25,917.05 and the CAC 40 down 0.2% to 8,347.40, as November non-farm payrolls came in at -6,000 against +90,000 expected with 78,000 of downward revisions across the prior two months and unemployment easing to 4.0% — a print that eased rate fears without denting the technology selling that kept this fund's heaviest holding, ASML at 3.44%, down 2.28%.",
+      "published": "2026-12-04",
+      "url": "https://www.sharecast.com/",
+      "source": "Sharecast News"
+    },
+    {
+      "id": "dax-sap-weight-cut",
+      "headline": "SAP's DAX weight is cut to 15% on 23 December, forcing index funds to sell",
+      "summary": "Börsen-Zeitung reports SAP's weighting in the DAX is trimmed from 16.2% to 15% effective 23 December, requiring index funds to sell the stock — a dated, mechanical supply arriving on a name that is 1.40% of this fund and its ninth-largest holding, and the reason Friday's 2.71% gain in SAP comes with a known seller behind it.",
+      "published": "2026-12-04",
+      "url": "https://aktiencheck.de/artikel/sap-aktie-springt-ueber-191-euro-tecdax-gewinner-des-tages-2026-12-04",
+      "source": "AktienCheck citing Börsen-Zeitung"
+    }
+  ],
+  "kind": "item",
+  "order": 100,
+  "as_of": "4 Dec 17:35 CET",
+  "sources": [
+    {
+      "url": "https://stockanalysis.com/quote/etr/LYP6/holdings/"
+    },
+    {
+      "url": "https://finance.yahoo.com/quote/LYP6.DE/"
+    }
+  ],
+  "flags": [
+    "Read the 0.06% as \"no meaningful move\", not as a flat day: the fund gained €0.20 on a 612-holding basket whose single largest weight fell 2.28% and whose ninth-largest rose 2.71%, so the two largely cancelled inside the print.",
+    "Confirmed as the STOXX Europe 600 line (612 holdings, €23.41bn), not a EURO STOXX 50 fund; the weights carry a 2 December 2026 update stamp from the data source.",
+    "The ASML and SAP daily percentage changes quoted in the news summaries come from the same holdings page's price-change column, which reflects that page's own snapshot rather than a separately verified close."
+  ]
+}

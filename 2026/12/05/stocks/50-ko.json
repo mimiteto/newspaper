@@ -1,0 +1,55 @@
+{
+  "schema": "mb/item@1",
+  "id": "ko",
+  "section": "stocks",
+  "ticker": "KO",
+  "name": "Coca-Cola",
+  "listing": "NYSE",
+  "price": 95.72,
+  "currency": "USD",
+  "change_abs": 0.87,
+  "change_pct_1d": 0.92,
+  "change_pct_5d": -1.72,
+  "change_pct_1m": -0.08,
+  "news": [
+    {
+      "id": "db-downgrade-99",
+      "headline": "Deutsche Bank cuts Coca-Cola to Hold with a $99 target",
+      "summary": "Deutsche Bank downgraded the stock from Buy to Hold and trimmed its target from $101 to $99 as part of a 2027 outlook across consumer packaged goods, with the analyst saying staples enter next year \"from a fairly unusual starting point\" — a caution taken after the year's rally rather than against the business, and absorbed on a day the shares still rose 0.92% against 21 Buy ratings elsewhere in the consensus.",
+      "published": "2026-12-04",
+      "url": "https://www.marketbeat.com/instant-alerts/analyst-coca-cola-nyse-ko-cut-to-hold-at-deutsche-bank-2026-12-04/",
+      "source": "MarketBeat / TheFly"
+    },
+    {
+      "id": "burry-short-ko",
+      "headline": "Michael Burry discloses a short, calling the stock expensive for single-digit growth",
+      "summary": "Burry said he is short Coca-Cola on the argument that the valuation is rich relative to single-digit growth, adding bearish pressure to a name that has run hard this year and that now carries a beta of 0.26 against a 27.9 price-to-earnings multiple — one investor's published view rather than a consensus change, but the same thesis Burry is running against the hyperscalers' spending commitments.",
+      "published": "2026-12-04",
+      "url": "https://www.marketbeat.com/instant-alerts/analyst-coca-cola-nyse-ko-cut-to-hold-at-deutsche-bank-2026-12-04/",
+      "source": "MarketBeat"
+    },
+    {
+      "id": "kfc-3600-fountains",
+      "headline": "KFC's US fountains switch to Coke from January after four decades of Pepsi",
+      "summary": "Coca-Cola begins replacing PepsiCo at roughly 3,600 US KFC restaurants in January 2027 with the full network converting by spring, on terms neither company has disclosed; BofA analysts put the PepsiCo account at around $500m of annual sales, and the first revenue from the switch has not yet happened — a distribution win that lands on 2027 numbers while North American unit case volume was flat in the third quarter.",
+      "published": "2026-12-04",
+      "url": "https://www.fxstreet.com/news/coca-cola-wins-kfcs-us-fountains-after-four-decades-of-pepsi-202612040747",
+      "source": "FXStreet"
+    }
+  ],
+  "kind": "item",
+  "order": 50,
+  "as_of": "4 Dec 16:00 ET (close)",
+  "sources": [
+    {
+      "url": "https://finance.yahoo.com/quote/KO/"
+    },
+    {
+      "url": "https://www.marketbeat.com/instant-alerts/analyst-coca-cola-nyse-ko-cut-to-hold-at-deutsche-bank-2026-12-04/"
+    }
+  ],
+  "flags": [
+    "The Regal cinema deal reported in this section yesterday (7,600 screens, nine countries, from January 2027) is the same channel logic as the KFC switch: both are 2027 revenue against 2026 spending, and neither has produced a sale yet.",
+    "Coca-Cola rose while the S&P 500 fell 1.47%, which the same-day coverage attributes to a flight into low-beta staples rather than to the news flow; a defensive bid on a down day is not the same as a re-rating."
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "schema": "mb/item@1",
+  "id": "dkng",
+  "section": "stocks",
+  "ticker": "DKNG",
+  "name": "DraftKings",
+  "listing": "NASDAQ",
+  "price": 17.66,
+  "currency": "USD",
+  "change_abs": -0.22,
+  "change_pct_1d": -1.23,
+  "change_pct_5d": -0.95,
+  "change_pct_1m": -23.58,
+  "news": [
+    {
+      "id": "q3-marketing-605",
+      "headline": "The guidance cut is one line: marketing up $245m against $185m of extra revenue",
+      "summary": "DraftKings' third quarter grew revenue 16.2% to $1,329.1m with sports up 31.5% to $783.6m on a 5.6% net revenue margin, but the net loss widened to $468.7m and adjusted EBITDA went to -$316.9m as sales and marketing rose to $605.7m from $360.4m — an increase larger than the extra revenue — with the 2026 adjusted EBITDA guide cut from $700-900m to $175-275m while the core business alone is guided to $875-925m and the $650-700m of Predictions investment accounts for the difference.",
+      "published": "2026-12-04",
+      "url": "https://theigamingledger.com/draftkings-q3-2026-results/",
+      "source": "The iGaming Ledger (from the SEC filing)"
+    },
+    {
+      "id": "supreme-court-2028",
+      "headline": "Base case: a Supreme Court ruling around mid-2028 could end sports contracts in July",
+      "summary": "Management said its base case is a Supreme Court ruling around mid-2028 that could shut down sports prediction contracts from July 2028, that it will adjust the spending as rules develop, and that customers signed up in 2026 get paid back even if the contracts end — with $175-225m of Predictions investment guided for the December quarter alone and the first report on it expected around 10 February 2027.",
+      "published": "2026-12-04",
+      "url": "https://www.trefis.com/stock/dkng/articles/631310/after-its-slide-how-low-can-draftkings-stock-go/2026-12-04",
+      "source": "Trefis"
+    },
+    {
+      "id": "payback-20-months",
+      "headline": "A 20-month payback is a forecast, while the spending is already in the numbers",
+      "summary": "Management expects customers acquired through the Predictions push to earn back their cost in roughly 20 months and guides 2027 revenue of $7.35-7.75bn (+17% at the midpoint) with $800m-$1.0bn of adjusted EBITDA including $650-750m of Predictions revenue — but Predictions contributes little revenue this year because promotions offset most gross revenue, monthly unique payers are up 13% to 4.1m, and total debt reached about $2.3bn at the end of September from about $1.9bn a year earlier.",
+      "published": "2026-12-04",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/draftkings-dkng-more-customers-higher-035638811.html",
+      "source": "Zacks / Yahoo Finance"
+    }
+  ],
+  "kind": "item",
+  "order": 70,
+  "as_of": "4 Dec 16:00 ET (close)",
+  "sources": [
+    {
+      "url": "https://finance.yahoo.com/quote/DKNG/"
+    },
+    {
+      "url": "https://theigamingledger.com/draftkings-q3-2026-results/"
+    }
+  ],
+  "flags": [
+    "The -23.58% month is mostly one day: the shares fell 21% on 6 November when the outlook was cut, so the month measures a single self-inflicted guidance reset rather than a month of drift.",
+    "Every forward number above is management guidance — the 20-month payback, the 2027 EBITDA range, the mid-2028 court date — and the 10 February 2027 reporting date is expected but unconfirmed by the company."
+  ]
+}

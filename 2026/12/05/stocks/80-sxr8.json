@@ -1,0 +1,87 @@
+{
+  "schema": "mb/item@1",
+  "id": "sxr8",
+  "section": "stocks",
+  "ticker": "SXRV",
+  "name": "iShares Core S&P 500 UCITS ETF Acc",
+  "listing": "Euronext Amsterdam",
+  "price": 730.19,
+  "currency": "EUR",
+  "change_abs": -9.36,
+  "change_pct_1d": -1.27,
+  "change_pct_5d": 1.53,
+  "change_pct_1m": 1.46,
+  "holdings": [
+    {
+      "rank": 1,
+      "name": "Apple Inc.",
+      "weight_pct": 7.92,
+      "as_of": "3 Dec 2026"
+    },
+    {
+      "rank": 2,
+      "name": "NVIDIA Corporation",
+      "weight_pct": 5.7,
+      "as_of": "3 Dec 2026"
+    },
+    {
+      "rank": 3,
+      "name": "Microsoft Corporation",
+      "weight_pct": 5.42,
+      "as_of": "3 Dec 2026"
+    },
+    {
+      "rank": 4,
+      "name": "Amazon.com, Inc.",
+      "weight_pct": 3.97,
+      "as_of": "3 Dec 2026"
+    },
+    {
+      "rank": 5,
+      "name": "Alphabet Inc. Class A",
+      "weight_pct": 2.68,
+      "as_of": "3 Dec 2026"
+    }
+  ],
+  "news": [
+    {
+      "id": "nvda-10q-material-weakness",
+      "headline": "Nvidia delays its 10-Q, citing material weaknesses in its own controls",
+      "summary": "Nvidia did not file its quarterly report on Friday, saying it \"did not design and maintain an effective control environment as senior management failed to set an appropriate tone at the top\", citing material weaknesses over its Taiwanese operations and the conduct of the chief executive and a key former executive; the internal review is examining whether export-control rules were violated and the company acknowledged whistleblower reports about a relationship between a former sales executive and an executive at customer Super Micro were ignored — and at 5.70% of this fund, Nvidia is the second-largest single exposure.",
+      "published": "2026-12-04",
+      "url": "https://www.semafor.com/article/12/04/2026/nvidia-likely-to-delay-quarterly-filing-in-midst-of-ceo-jensen-huangs-dc-testimony",
+      "source": "Semafor"
+    },
+    {
+      "id": "breadth-13-to-1",
+      "headline": "The index fell 1.47% while more stocks rose than fell",
+      "summary": "Advancing issues outnumbered declining ones in the S&P 500 by 1.3 to 1.0 on Friday and the index posted 30 new highs against 2 new lows, yet the benchmark dropped 1.47% because the losses were concentrated in its heaviest components — information technology fell 3.8% and communication services 1.3% — which is exactly the shape a cap-weighted S&P 500 tracker absorbs passively.",
+      "published": "2026-12-04",
+      "url": "https://www.investing.com/news/economy-news/wall-st-futures-retreat-as-openai-report-rekindles-ai-concerns-5066825",
+      "source": "Reuters / Investing.com"
+    },
+    {
+      "id": "fed-dec-9-hike",
+      "headline": "Wednesday's Fed decision: a quarter-point hike about 94% priced, target 3.75-4%",
+      "summary": "The Federal Reserve meets on 9 December with futures implying a more than 94% likelihood of a quarter-point rise to 4.00-4.25% from the current 3.75-4%, and CME FedWatch put the quarter-point move at 87.5% after the payrolls print with a half-point move up at 12.5% — the weak labour data pulled back bets on further hikes next year without changing Wednesday, which is the discount rate every valuation in this fund rests on.",
+      "published": "2026-12-04",
+      "url": "https://www.benzinga.com/trading-ideas/movers/26/12/63890568/microsoft-stock-plunges-whats-going-on",
+      "source": "Benzinga"
+    }
+  ],
+  "kind": "item",
+  "order": 80,
+  "as_of": "4 Dec 17:35 CET",
+  "sources": [
+    {
+      "url": "https://stockanalysis.com/quote/ams/CSPX/holdings/"
+    },
+    {
+      "url": "https://finance.yahoo.com/quote/CSPX.AS/"
+    }
+  ],
+  "flags": [
+    "Identity, as in previous briefs: the watch-list ticker SXRV resolves on Xetra to the iShares NASDAQ 100 UCITS ETF, not the S&P 500 accumulator of ISIN IE00B5BMR087. The quote here is the Amsterdam line of that ISIN (AMS:CSPX) and the holdings below are that fund's — 512 holdings, data source Finnhub, weights last updated 3 December 2026.",
+    "The Amsterdam close is stamped 17:35 CET on 4 December, roughly four and a half hours before the US close it is tracking, so the printed -1.27% is a European-venue print against a -1.47% index move rather than the fund's own net asset value."
+  ]
+}

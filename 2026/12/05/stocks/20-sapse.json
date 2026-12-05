@@ -1,0 +1,55 @@
+{
+  "schema": "mb/item@1",
+  "id": "sapse",
+  "section": "stocks",
+  "ticker": "SAP.DE",
+  "name": "SAP SE",
+  "listing": "Xetra",
+  "price": 191.06,
+  "currency": "EUR",
+  "change_abs": 5.04,
+  "change_pct_1d": 2.71,
+  "change_pct_5d": -2.34,
+  "change_pct_1m": -11.44,
+  "news": [
+    {
+      "id": "software-over-silicon",
+      "headline": "SAP is the DAX's third-biggest gainer as money leaves chips for software",
+      "summary": "SAP closed Friday up €5.04 or 2.71% at €191.06 with €394.14m of Xetra turnover — by far the most traded TecDAX name and third on the DAX's gainers — on no company news at all: the Wall Street Journal's report that OpenAI is missing its internal revenue targets hit the chipmakers and data-centre suppliers hardest, while software that enterprises already pay for daily was bought as the beneficiary rather than the investor in AI infrastructure, with the weak US labour print easing the rate worry that had been pressing growth stocks.",
+      "published": "2026-12-04",
+      "url": "https://aktiencheck.de/artikel/sap-aktie-springt-ueber-191-euro-tecdax-gewinner-des-tages-2026-12-04",
+      "source": "AktienCheck"
+    },
+    {
+      "id": "analysts-split-275",
+      "headline": "JPMorgan and Jefferies see up to €275 while DZ Bank says sell",
+      "summary": "Analysts are split on the stock at around €190: JPMorgan and Jefferies put targets as high as €275 on cloud growth and AI integration, while UBS is cautious and DZ Bank recommends selling — a 45% spread of opinion that leaves the 28 January 2027 fourth-quarter report as the first published read on whether AI demand is real, with consensus modelling €7.09 of 2026 earnings and an average target of €247.57.",
+      "published": "2026-12-04",
+      "url": "https://www.ariva.de/news/jpmorgan-prognostiziert-bis-zu-45-prozent-kurspotenzial-fuer-12231131",
+      "source": "finanznachrichten.de / ARIVA"
+    },
+    {
+      "id": "buyback-116m-cloud-26",
+      "headline": "€10bn of buy-backs and a cloud backlog of €24.14bn underpin the move",
+      "summary": "SAP has taken back about 11.6 million of its own shares as of 20 November under a programme that buys up to €10bn by the end of 2027, while third-quarter cloud revenue rose 26% to €6.67bn and the cloud backlog grew 28% to €24.14bn — the contracted, largely predictable revenue that separates it from the AI-infrastructure names being sold, though Bloomberg's report that at least 10,000 roles (about 9% of staff) are under review is the cost side of the same AI story and SAP has decided nothing.",
+      "published": "2026-12-04",
+      "url": "https://aktiencheck.de/artikel/sap-aktie-dax-gewinner-des-tages-walldorf-zurueck-ueber-190-euro-software",
+      "source": "AktienCheck / Bloomberg / dpa-AFX"
+    }
+  ],
+  "kind": "item",
+  "order": 20,
+  "as_of": "4 Dec 17:35 CET",
+  "sources": [
+    {
+      "url": "https://finance.yahoo.com/quote/SAP.DE/"
+    },
+    {
+      "url": "https://aktiencheck.de/artikel/sap-aktie-springt-ueber-191-euro-tecdax-gewinner-des-tages-2026-12-04"
+    }
+  ],
+  "flags": [
+    "The move is a sector rotation, not a company event: no SAP release was published Friday, so the +2.71% is the other side of the chip sell-off and can reverse as quickly as the rotation came.",
+    "A DAX weight cut is scheduled: Börsen-Zeitung reports SAP's index weight is trimmed from 16.2% to 15% on 23 December, which forces index funds to sell — a known, dated supply of stock arriving after this brief."
+  ]
+}

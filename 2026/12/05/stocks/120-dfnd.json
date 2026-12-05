@@ -1,0 +1,21 @@
+{
+  "schema": "mb/item@1",
+  "id": "dfnd",
+  "section": "stocks",
+  "name": "SireN DIVCON Dividend Defender ETF",
+  "listing": "Cboe US (BZX)",
+  "currency": "USD",
+  "kind": "item",
+  "text": "The long/short dividend-defender sleeve still has no quote to report — the exchange returns metadata but no price bars at all — so this line carries no figure rather than a stale one, and the sleeve itself should be checked against the broker's own position list.",
+  "order": 120,
+  "as_of": "no session on 4 December 2026; no daily bars returned for the trailing year",
+  "sources": [
+    {
+      "url": "https://finance.yahoo.com/quote/DFND/"
+    }
+  ],
+  "flags": [
+    "Yahoo returns the instrument record (Cboe US / BTS, ETF, first trade 11 December 2025) with a null regular-market time and an empty quote array across a full year of daily bars, so there is no 1-day, 5-day or 1-month change to print and none is invented.",
+    "Identity hazard, and it has grown: the DFND ticker now also resolves to the iShares Global Aerospace & Defence UCITS ETF (ISIN IE000U9ODG19, about €1,625m, 0.35% TER, top holdings Boeing, GE Aerospace, Rolls-Royce and RTX) and to a VanEck Global Defence ETF on the ASX that published a replacement product disclosure statement on 1 December 2026. No defence-fund price may be substituted for this line."
+  ]
+}
