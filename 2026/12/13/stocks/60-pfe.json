@@ -1,0 +1,32 @@
+{
+  "schema": "mb/item@1",
+  "id": "pfe",
+  "section": "stocks",
+  "ticker": "PFE",
+  "name": "Pfizer",
+  "listing": "NYSE",
+  "price": 27.82,
+  "currency": "USD",
+  "change_abs": -0.23,
+  "change_pct_1d": -0.82,
+  "change_pct_5d": -3.6,
+  "change_pct_1m": -5.53,
+  "news": [
+    {
+      "id": "patent-cliff-piece",
+      "headline": "Ten obesity trials against a 2028 patent cliff — bargain or value trap",
+      "summary": "A Motley Fool essay weighing Pfizer's ten late-stage obesity programmes against the 2028 loss of exclusivity; it adds no new data, only a framing of the valuation debate.",
+      "published": "2026-12-10",
+      "url": "https://www.fool.com/investing/2026/12/10/pfizer-has-10-obesity-trials-and-a-2028-patent-cliff-bargain-or-value-trap/",
+      "source": "The Motley Fool"
+    }
+  ],
+  "kind": "item",
+  "order": 60,
+  "as_of": "11 Dec 2026 22:00 CET",
+  "sources": [
+    {
+      "url": "https://finance.yahoo.com/quote/PFE/"
+    }
+  ]
+}

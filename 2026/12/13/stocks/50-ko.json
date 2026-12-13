@@ -1,0 +1,22 @@
+{
+  "schema": "mb/item@1",
+  "id": "ko",
+  "section": "stocks",
+  "ticker": "KO",
+  "name": "Coca-Cola",
+  "listing": "NYSE",
+  "price": 94.18,
+  "currency": "USD",
+  "change_abs": -1.0,
+  "change_pct_1d": -1.05,
+  "change_pct_5d": -1.61,
+  "change_pct_1m": -3.47,
+  "kind": "item",
+  "order": 50,
+  "as_of": "11 Dec 2026 22:00 CET",
+  "sources": [
+    {
+      "url": "https://finance.yahoo.com/quote/KO/"
+    }
+  ]
+}

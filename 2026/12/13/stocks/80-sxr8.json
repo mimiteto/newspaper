@@ -1,0 +1,60 @@
+{
+  "schema": "mb/item@1",
+  "id": "sxr8",
+  "section": "stocks",
+  "ticker": "SXRV",
+  "name": "iShares NASDAQ 100 UCITS ETF USD (Acc)",
+  "listing": "Xetra",
+  "price": 1410.4,
+  "currency": "EUR",
+  "change_abs": 7.2,
+  "change_pct_1d": 0.51,
+  "change_pct_5d": -1.62,
+  "change_pct_1m": -4.57,
+  "holdings": [
+    {
+      "rank": 1,
+      "name": "Apple Inc.",
+      "weight_pct": 8.18,
+      "as_of": "31 Oct 2026"
+    },
+    {
+      "rank": 2,
+      "name": "NVIDIA Corp.",
+      "weight_pct": 8.02,
+      "as_of": "31 Oct 2026"
+    },
+    {
+      "rank": 3,
+      "name": "Microsoft Corp",
+      "weight_pct": 6.3,
+      "as_of": "31 Oct 2026"
+    },
+    {
+      "rank": 4,
+      "name": "Micron Technology",
+      "weight_pct": 4.49,
+      "as_of": "31 Oct 2026"
+    },
+    {
+      "rank": 5,
+      "name": "Amazon.com, Inc.",
+      "weight_pct": 4.21,
+      "as_of": "31 Oct 2026"
+    }
+  ],
+  "kind": "item",
+  "order": 80,
+  "as_of": "11 Dec 2026 17:35 CET",
+  "sources": [
+    {
+      "url": "https://finance.yahoo.com/quote/SXRV.DE/"
+    },
+    {
+      "url": "https://www.justetf.com/en/etf-profile.html?isin=IE00B53SZB19"
+    }
+  ],
+  "flags": [
+    "Watch-list note pairs SXRV with ISIN IE00B5BMR087 and the name 'iShares Core S&P 500 UCITS ETF Acc', but IE00B5BMR087 is the Xetra line SXR8 (€713.62 on 11 Dec); SXRV is IE00B53SZB19, the NASDAQ-100 fund, per Deutsche Börse, justETF and Yahoo. The name and holdings below follow the verified ISIN."
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "schema": "mb/item@1",
+  "id": "dfnd",
+  "section": "stocks",
+  "ticker": "DFND",
+  "name": "Siren DIVCON Dividend Defender ETF",
+  "listing": "Cboe BZX",
+  "price": 43.22,
+  "currency": "USD",
+  "kind": "item",
+  "order": 120,
+  "as_of": "12 Dec 2025 (last traded)",
+  "sources": [
+    {
+      "url": "https://stockanalysis.com/etf/dfnd/"
+    }
+  ],
+  "flags": [
+    "This fund is not trading. stockanalysis.com marks DFND 'Inactive · Last trade price on Dec 12, 2025' and Yahoo returns no quote or currency for the symbol at all; SRN Advisors announced on 8 Dec 2025 the reorganisation of the Dividend Defender ETF into and with the Siren DIVCON Leaders Dividend ETF (LEAD). The price shown is the last trade a year ago, not a live quote."
+  ]
+}

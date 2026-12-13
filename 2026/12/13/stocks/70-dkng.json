@@ -1,0 +1,35 @@
+{
+  "schema": "mb/item@1",
+  "id": "dkng",
+  "section": "stocks",
+  "ticker": "DKNG",
+  "name": "DraftKings",
+  "listing": "NASDAQ",
+  "price": 16.54,
+  "currency": "USD",
+  "change_abs": 0.0,
+  "change_pct_1d": 0.0,
+  "change_pct_5d": -6.34,
+  "change_pct_1m": -15.78,
+  "news": [
+    {
+      "id": "2027-ebitda-guidance",
+      "headline": "DraftKings points to $1.15–1.25bn of 2027 core adjusted EBITDA",
+      "summary": "Management guides 2027 core adjusted EBITDA — the business excluding Predictions — to $1.15–1.25bn against $875–925m for 2026, a $300m step-up from maturing state markets, which is the number that decides whether the current share price is a valuation or a trap.",
+      "published": "2026-12-10",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/maturing-states-help-lift-dkngs-143000077.html",
+      "source": "Yahoo Finance"
+    }
+  ],
+  "kind": "item",
+  "order": 70,
+  "as_of": "11 Dec 2026 22:00 CET",
+  "sources": [
+    {
+      "url": "https://finance.yahoo.com/quote/DKNG/"
+    }
+  ],
+  "flags": [
+    "Yahoo's quote metadata reports a +0.36% day change against a prior close of 16.48, while its own daily series has 16.54 on both 10 and 11 December; the daily series is used here, so the day reads flat and the real move is the 7% drop on 10 December."
+  ]
+}

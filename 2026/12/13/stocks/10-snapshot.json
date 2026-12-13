@@ -1,0 +1,8 @@
+{
+  "schema": "mb/item@1",
+  "id": "snapshot",
+  "section": "stocks",
+  "kind": "context",
+  "text": "S&P 500 7,066.17 (+0.28%), EUR/USD 1.08. Markets were shut for the weekend, so every quote below is the Friday 11 Dec 2026 close — Xetra 17:35 CET, US 22:00 CET.",
+  "order": 10
+}

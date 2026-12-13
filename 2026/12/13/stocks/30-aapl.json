@@ -1,0 +1,32 @@
+{
+  "schema": "mb/item@1",
+  "id": "aapl",
+  "section": "stocks",
+  "ticker": "AAPL",
+  "name": "Apple",
+  "listing": "NASDAQ",
+  "price": 338.65,
+  "currency": "USD",
+  "change_abs": -2.78,
+  "change_pct_1d": -0.81,
+  "change_pct_5d": -2.09,
+  "change_pct_1m": -4.77,
+  "news": [
+    {
+      "id": "friday-drift",
+      "headline": "Apple drifts lower with the tech complex after Thursday's 3% drop",
+      "summary": "Apple slipped again into the Friday close as the sector digested the Fed's hike and its dot plot pointing at two more increases in 2027, with no Apple-specific development behind the move.",
+      "published": "2026-12-11",
+      "url": "https://www.benzinga.com/trading-ideas/movers/26/12/64070161/whats-going-on-with-apple-stock-friday-2",
+      "source": "Benzinga"
+    }
+  ],
+  "kind": "item",
+  "order": 30,
+  "as_of": "11 Dec 2026 22:00 CET",
+  "sources": [
+    {
+      "url": "https://finance.yahoo.com/quote/AAPL/"
+    }
+  ]
+}

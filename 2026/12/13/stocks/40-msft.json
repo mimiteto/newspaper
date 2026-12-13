@@ -1,0 +1,32 @@
+{
+  "schema": "mb/item@1",
+  "id": "msft",
+  "section": "stocks",
+  "ticker": "MSFT",
+  "name": "Microsoft",
+  "listing": "NASDAQ",
+  "price": 439.91,
+  "currency": "USD",
+  "change_abs": -1.69,
+  "change_pct_1d": -0.38,
+  "change_pct_5d": -2.24,
+  "change_pct_1m": -15.59,
+  "news": [
+    {
+      "id": "cleveland-research",
+      "headline": "Cleveland Research flags weak Copilot and Microsoft 365 E7 demand",
+      "summary": "Cleveland Research's mid-quarter channel survey put fiscal Q2 demand only in line with expectations and showed soft uptake of Copilot and the Microsoft 365 E7 tier, which took roughly 4–5% off the shares on 9 December and is the clearest single cause of a one-month drawdown that now stands near 16%.",
+      "published": "2026-12-09",
+      "url": "https://seekingalpha.com/news/4680863-microsoft-shares-fall-as-cleveland-research-highlights",
+      "source": "Seeking Alpha"
+    }
+  ],
+  "kind": "item",
+  "order": 40,
+  "as_of": "11 Dec 2026 22:00 CET",
+  "sources": [
+    {
+      "url": "https://finance.yahoo.com/quote/MSFT/"
+    }
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "schema": "mb/item@1",
+  "id": "ubu7",
+  "section": "stocks",
+  "ticker": "UBU7",
+  "name": "UBS Core MSCI World UCITS ETF USD dis",
+  "listing": "Xetra",
+  "price": 106.79,
+  "currency": "EUR",
+  "change_abs": -0.17,
+  "change_pct_1d": -0.16,
+  "change_pct_5d": -2.32,
+  "change_pct_1m": -3.73,
+  "news": [
+    {
+      "id": "macro-wrap",
+      "headline": "Wall Street pauses the tech selloff as oil falls and the Fed talks up 2027 hikes",
+      "summary": "The Nasdaq and S&P 500 closed higher on Friday as the previous session's tech losses were partially bought back and cheaper oil eased risk appetite, but momentum faded late as Fed officials discussed further rate hikes in 2027 after this week's quarter-point rise — the macro backdrop behind a broad world fund's flat week.",
+      "published": "2026-12-11",
+      "url": "https://www.theglobeandmail.com/investing/markets/inside-the-market/market-news/article-premarket-global-stocks-slide-as-ai-fears-linger-boosting-us-bonds/",
+      "source": "Reuters"
+    }
+  ],
+  "holdings": [
+    {
+      "rank": 1,
+      "name": "Apple Inc.",
+      "weight_pct": 5.94,
+      "as_of": "7 Dec 2026"
+    },
+    {
+      "rank": 2,
+      "name": "Microsoft Corporation",
+      "weight_pct": 3.76,
+      "as_of": "7 Dec 2026"
+    },
+    {
+      "rank": 3,
+      "name": "NVIDIA Corporation",
+      "weight_pct": 3.49,
+      "as_of": "7 Dec 2026"
+    },
+    {
+      "rank": 4,
+      "name": "Amazon.com, Inc.",
+      "weight_pct": 2.89,
+      "as_of": "7 Dec 2026"
+    },
+    {
+      "rank": 5,
+      "name": "Alphabet Inc.",
+      "weight_pct": 1.97,
+      "as_of": "7 Dec 2026"
+    }
+  ],
+  "kind": "item",
+  "order": 90,
+  "as_of": "11 Dec 2026 17:36 CET",
+  "sources": [
+    {
+      "url": "https://finance.yahoo.com/quote/UBU7.DE/"
+    },
+    {
+      "url": "https://stockanalysis.com/quote/etr/UBU7/holdings/"
+    }
+  ]
+}

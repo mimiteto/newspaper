@@ -1,0 +1,32 @@
+{
+  "schema": "mb/item@1",
+  "id": "sapse",
+  "section": "stocks",
+  "ticker": "SAP.DE",
+  "name": "SAP SE",
+  "listing": "Xetra",
+  "price": 183.12,
+  "currency": "EUR",
+  "change_abs": -3.48,
+  "change_pct_1d": -1.86,
+  "change_pct_5d": -4.16,
+  "change_pct_1m": -13.85,
+  "news": [
+    {
+      "id": "adobe-shock",
+      "headline": "Adobe guidance shock makes SAP the DAX laggard two days running",
+      "summary": "Adobe's FY2027 revenue guidance of $27.9–28.1bn against roughly $29bn expected reset the whole subscription-software trade, and SAP sold off as the DAX's worst name on both Thursday and Friday without publishing anything of its own — the drawdown is sentiment, not company news.",
+      "published": "2026-12-10",
+      "url": "https://de.investing.com/news/stock-market-news/aktien-im-fokus-adobe-trubt-stimmung-im-softwaresektor--sap-daxschlusslicht-3806470",
+      "source": "Investing.com / dpa-AFX"
+    }
+  ],
+  "kind": "item",
+  "order": 20,
+  "as_of": "11 Dec 2026 17:38 CET",
+  "sources": [
+    {
+      "url": "https://finance.yahoo.com/quote/SAP.DE/"
+    }
+  ]
+}

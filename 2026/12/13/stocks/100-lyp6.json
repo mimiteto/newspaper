@@ -1,0 +1,22 @@
+{
+  "schema": "mb/item@1",
+  "id": "lyp6",
+  "section": "stocks",
+  "ticker": "LYP6",
+  "name": "Amundi Core STOXX Europe 600 UCITS ETF Acc",
+  "listing": "Xetra",
+  "price": 318.45,
+  "currency": "EUR",
+  "change_abs": -2.05,
+  "change_pct_1d": -0.64,
+  "change_pct_5d": -2.06,
+  "change_pct_1m": -2.99,
+  "kind": "item",
+  "order": 100,
+  "as_of": "11 Dec 2026 17:36 CET",
+  "sources": [
+    {
+      "url": "https://finance.yahoo.com/quote/LYP6.DE/"
+    }
+  ]
+}
