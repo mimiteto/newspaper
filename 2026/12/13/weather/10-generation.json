@@ -1,0 +1,8 @@
+{
+  "schema": "mb/item@1",
+  "id": "generation",
+  "section": "weather",
+  "kind": "context",
+  "text": "Generated 2026-12-13 09:18 Europe/Sofia; the forecast is as of 09:15 local (open-meteo current block) and cross-checked against wttr.in for Novi Iskar.",
+  "order": 10
+}

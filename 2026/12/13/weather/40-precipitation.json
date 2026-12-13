@@ -1,0 +1,22 @@
+{
+  "schema": "mb/item@1",
+  "id": "precipitation",
+  "section": "weather",
+  "provider": "open-meteo",
+  "kind": "item",
+  "label": "Precipitation",
+  "text": "No rain at all today — 0.0 mm in every hour and a 0% hourly probability — and tomorrow stays dry at 0.0 mm with a 5% daily maximum, while Monday edges up to 1.8 °C.",
+  "order": 40,
+  "as_of": "09:15 local",
+  "sources": [
+    {
+      "url": "https://api.open-meteo.com/v1/forecast?latitude=42.7382&longitude=23.5975&daily=precipitation_sum,precipitation_probability_max,temperature_2m_max&hourly=precipitation,precipitation_probability&timezone=Europe%2FSofia"
+    },
+    {
+      "url": "https://wttr.in/Novi+Iskar?2nqT"
+    }
+  ],
+  "flags": [
+    "wttr.in gives a 23% precipitation probability for tonight and describes 'light freezing precipitation' at noon on Monday, where open-meteo reports 0% probability and 0.0 mm for both."
+  ]
+}

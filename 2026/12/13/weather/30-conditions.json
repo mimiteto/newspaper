@@ -1,0 +1,23 @@
+{
+  "schema": "mb/item@1",
+  "id": "conditions",
+  "section": "weather",
+  "provider": "open-meteo",
+  "kind": "item",
+  "label": "Conditions",
+  "text": "Partly cloudy this morning turning mainly clear through midday and overcasting again after dark, with 8.2 km/h wind from the north-west, 85% humidity and 10 km visibility.",
+  "order": 30,
+  "as_of": "09:15 local",
+  "sources": [
+    {
+      "url": "https://api.open-meteo.com/v1/forecast?latitude=42.7382&longitude=23.5975&current=relative_humidity_2m,weather_code,wind_speed_10m,wind_direction_10m&hourly=weather_code&timezone=Europe%2FSofia"
+    },
+    {
+      "url": "https://wttr.in/Novi+Iskar?2nqT"
+    }
+  ],
+  "flags": [
+    "wttr.in geocodes Novi Iskar at 42.814 N / 23.358 E while the open-meteo grid point used here is 42.738 N / 23.598 E — roughly 18 km apart, so the two agree only approximately.",
+    "wttr.in calls tonight 'Mist' with 5 km visibility where open-meteo shows only cloud codes 1–3."
+  ]
+}
