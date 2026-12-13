@@ -1,0 +1,24 @@
+{
+  "schema": "mb/item@1",
+  "id": "penii-doo-nzok-2027",
+  "section": "bulgarian-finances",
+  "topic": "Extra",
+  "amount": 5680000000,
+  "effective_date": "2027-01-01",
+  "kind": "item",
+  "label": "Пенсии с 7–8% и майчинство 450 евро от 1 януари 2027 г.",
+  "text": "Приетите бюджетни закони за ДОО и НЗОК залагат осъвременяване на пенсиите между 7 и 8% по швейцарското правило, по-високи обезщетения за гледане на дете и за безработица, майчинство от 450 евро втора година и рекорден здравен бюджет от 5,68 млрд. евро.",
+  "order": 30,
+  "sources": [
+    {
+      "url": "https://www.vesti.bg/bulgaria/ns-prie-okonchatelno-biudzheta-na-bylgariia-za-2027-godina-6278832"
+    },
+    {
+      "url": "https://www.mlsp.government.bg/public/parlamentt-prie-okonchatelno-po-visokite-obezshcheteniya-v-zakona-za-byudzheta-na-doo"
+    }
+  ],
+  "flags": [
+    "Източниците дават само диапазона 7–8% без отделен процент за всяка хипотеза.",
+    "Съобщението на МТСП за по-високите обезщетения в Закона за бюджета на ДОО е от 9 декември — извън двумерния прозорец на секцията."
+  ]
+}
