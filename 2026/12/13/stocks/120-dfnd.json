@@ -3,19 +3,59 @@
   "id": "dfnd",
   "section": "stocks",
   "ticker": "DFND",
-  "name": "Siren DIVCON Dividend Defender ETF",
-  "listing": "Cboe BZX",
-  "price": 43.22,
-  "currency": "USD",
-  "kind": "item",
-  "order": 120,
-  "as_of": "12 Dec 2025 (last traded)",
-  "sources": [
+  "name": "iShares Global Aerospace & Defence UCITS ETF USD (Acc)",
+  "listing": "Euronext Paris",
+  "price": 8.56,
+  "currency": "EUR",
+  "change_abs": 0.09,
+  "change_pct_1d": 1.03,
+  "change_pct_5d": 1.23,
+  "change_pct_1m": 4.88,
+  "holdings": [
     {
-      "url": "https://stockanalysis.com/etf/dfnd/"
+      "rank": 1,
+      "name": "RTX Corporation",
+      "weight_pct": 7.95,
+      "as_of": "10 Dec 2026"
+    },
+    {
+      "rank": 2,
+      "name": "GE Aerospace",
+      "weight_pct": 7.92,
+      "as_of": "10 Dec 2026"
+    },
+    {
+      "rank": 3,
+      "name": "Rolls-Royce Holdings plc",
+      "weight_pct": 7.15,
+      "as_of": "10 Dec 2026"
+    },
+    {
+      "rank": 4,
+      "name": "Airbus SE",
+      "weight_pct": 6.29,
+      "as_of": "10 Dec 2026"
+    },
+    {
+      "rank": 5,
+      "name": "The Boeing Company",
+      "weight_pct": 5.86,
+      "as_of": "10 Dec 2026"
     }
   ],
-  "flags": [
-    "This fund is not trading. stockanalysis.com marks DFND 'Inactive · Last trade price on Dec 12, 2025' and Yahoo returns no quote or currency for the symbol at all; SRN Advisors announced on 8 Dec 2025 the reorganisation of the Dividend Defender ETF into and with the Siren DIVCON Leaders Dividend ETF (LEAD). The price shown is the last trade a year ago, not a live quote."
+  "kind": "item",
+  "order": 120,
+  "as_of": "11 Dec 2026 17:35 CET",
+  "sources": [
+    {
+      "url": "https://stockanalysis.com/quote/epa/DFND/"
+    },
+    {
+      "url": "https://www.justetf.com/en/etf-profile.html?isin=IE000U9ODG19"
+    }
+  ],
+  "notes": [
+    "Correction to the first push of this section: it carried $43.22 from a year-old last trade of a different, delisted fund that merely shares the ticker. The holding is IE000U9ODG19.",
+    "Held at IBKR under exchange code SBF, i.e. Euronext Paris, where the same ISIN also closed at €8.56, +€0.09 on 11 Dec. The series above is the Xetra line 5J50.DE, the only venue with a quotable history for this ISIN."
   ]
 }
