@@ -68,7 +68,7 @@ SECTION_FIELDS: dict[str, frozenset[str]] = {
         {
             "ticker", "name", "listing", "currency", "price", "change_abs",
             "change_pct_1d", "change_pct_5d", "change_pct_1m", "news",
-            "holdings", "fund",
+            "holdings", "fund", "move_why",
         }
     ),
     "bulgarian-finances": frozenset({"topic", "bill", "effective_date", "amount"}),
@@ -105,6 +105,11 @@ def _normalise_data(data: dict[str, Any], where: str) -> dict[str, Any]:
             data[key] = normalise_number(data[key], where, key)
     if "holdings" in data:
         data["holdings"] = _norm_holdings(data["holdings"], where)
+    # The one-sentence reason a line moved. A list or a bare number here would
+    # print as "['x']" under someone's label, which is what this function
+    # exists to prevent — hence the same non-empty-string rule as `label`.
+    if "move_why" in data:
+        data["move_why"] = _require_str(data, "move_why", where)
     return data
 
 

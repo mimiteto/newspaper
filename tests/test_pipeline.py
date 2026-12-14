@@ -410,6 +410,32 @@ class ProseStyleTests(RepoTestCase):
         body = self._render({"id": "aapl", "section": "stocks", "ticker": "AAPL", "price": 342.56, "currency": "USD", "as_of": "16:00 ET"})
         self.assertIn("**AAPL.** $342.56, as of 16:00 ET.", body)
 
+    def test_move_why_sits_between_the_price_and_the_prose(self):
+        """Figures, then why they moved, then any prose — one paragraph."""
+        body = self._render({
+            "id": "sapse", "section": "stocks", "ticker": "SAP.DE", "name": "SAP SE",
+            "listing": "Xetra", "price": 183.12, "currency": "EUR", "change_pct_1d": -1.86,
+            "move_why": "Sold off with European software after Adobe's guidance.",
+            "text": "No company-specific disclosure.",
+        })
+        self.assertIn(
+            "**SAP.DE.** €183.12 on Xetra, −1.86% 1d. "
+            "Sold off with European software after Adobe's guidance. "
+            "No company-specific disclosure.",
+            body,
+        )
+
+    def test_move_why_renders_on_a_line_with_no_text(self):
+        """Most holdings carry no prose; the reason must not depend on one."""
+        body = self._render({
+            "id": "ko", "section": "stocks", "ticker": "KO", "price": 94.18, "currency": "USD",
+            "change_pct_1d": -1.05, "move_why": "Rode the defensive bid lower than the market.",
+        })
+        self.assertIn(
+            "**KO.** $94.18, −1.05% 1d. Rode the defensive bid lower than the market.",
+            body,
+        )
+
     def test_label_ending_in_a_period_does_not_double_it(self):
         body = self._render({"id": "mrz", "label": "МРЗ 660 евро от 1 януари 2027 г.", "text": "Прието."})
         self.assertIn("**МРЗ 660 евро от 1 януари 2027 г.** Прието.", body)

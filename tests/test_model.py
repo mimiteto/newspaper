@@ -25,6 +25,25 @@ class ItemValidationTests(unittest.TestCase):
         item = Item.from_json({"id": "aapl", "section": "stocks", "ticker": "AAPL", "price": 342.56})
         self.assertEqual(item.data["ticker"], "AAPL")
 
+    def test_move_why_is_accepted_and_stripped(self):
+        item = Item.from_json(self._item(move_why="  Sold off with the software complex.  "))
+        self.assertEqual(item.data["move_why"], "Sold off with the software complex.")
+
+    def test_move_why_must_be_prose(self):
+        """A list or a bare number here would print as "['x']" under a label."""
+        for bad in (["a", "b"], 3.5, "", "   ", None):
+            with self.subTest(bad=bad), self.assertRaisesRegex(SectionError, "move_why"):
+                Item.from_json(self._item(move_why=bad))
+
+    def test_move_why_is_stocks_only(self):
+        with self.assertRaisesRegex(SectionError, "unknown field"):
+            Item.from_json({"id": "temperature", "section": "weather", "text": "a", "move_why": "cold"})
+
+    def test_move_why_round_trips(self):
+        item = Item.from_json(self._item(move_why="Dragged down by Adobe's guidance."))
+        again = Item.from_json(item.to_json())
+        self.assertEqual(again.data["move_why"], item.data["move_why"])
+
     def test_empty_item_is_rejected(self):
         with self.assertRaises(SectionError):
             Item.from_json({"id": "aapl", "section": "stocks"})

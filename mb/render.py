@@ -211,7 +211,11 @@ def render_item(item: Item) -> list[str]:
         # Drop the prose's own full stop so the stamp does not become "°C. (as of …)".
         body = f"{body.rstrip('.')} (as of {item.as_of})" if body else f"as of {item.as_of}"
 
-    chunks = [chunk for chunk in (lead, body) if chunk]
+    # Price figures, then why they moved, then any prose the draft carries.
+    # `move_why` stays in the paragraph on purpose: `news[]` is the sourced
+    # evidence the decisions API vouched for, and a guessed cause must not
+    # arrive wearing a bullet's markup.
+    chunks = [chunk for chunk in (lead, item.data.get("move_why"), body) if chunk]
     if not chunks:
         return []
     sentence = _sentence(chunks)
