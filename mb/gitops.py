@@ -166,15 +166,6 @@ def clone(
     return False, "none", settings.tries, error
 
 
-def ls_remote_head(settings: GitSettings | None = None) -> str:
-    """Current remote branch sha (8), for a proof line the caller can quote."""
-    settings = settings or GitSettings.from_env()
-    proc = run_git(["ls-remote", "--heads", settings.ssh_url, settings.branch])
-    if proc.returncode != 0 or not proc.stdout.strip():
-        return ""
-    return proc.stdout.split()[0][:8]
-
-
 def head_sha(repo: Path, *, short: int = 0) -> str:
     proc = run_git(["rev-parse"] + ([f"--short={short}"] if short else []) + ["HEAD"], cwd=repo)
     return proc.stdout.strip() if proc.returncode == 0 else ""
@@ -231,9 +222,3 @@ def commit_and_push(
 
 def stage(repo: Path, paths: list[str]) -> None:
     run_git(["add", "--", *paths], cwd=repo, check=True)
-
-
-def remote_has(repo: Path, branch: str, path: str) -> bool:
-    """True when ``origin/<branch>`` already carries ``path`` (bare tree probe)."""
-    proc = run_git(["cat-file", "-e", f"origin/{branch}:{path}"], cwd=repo)
-    return proc.returncode == 0
