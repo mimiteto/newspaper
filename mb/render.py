@@ -231,6 +231,14 @@ def render_item(item: Item) -> list[str]:
         lines.append(_news_bullet(entry, full=True))
     for entry in demoted:
         lines.append(_news_bullet(entry, full=False))
+    # An entry nobody judged still has to reach the page, tagged `[news]` by
+    # _news_tag's fallback. Omitting it instead makes the paper look complete
+    # while quietly dropping the articles — the exact failure
+    # `verify --require-decisions` exists to catch, hidden behind a page that
+    # reads as though nothing went wrong.
+    for entry in item.news:
+        if entry.relevance is None:
+            lines.append(_news_bullet(entry, full=True))
 
     lines.extend(_holdings_lines(item))
     lines.extend(_sources_block(item))

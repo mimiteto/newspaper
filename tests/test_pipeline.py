@@ -287,6 +287,47 @@ class RenderTests(RepoTestCase):
         self.assertNotIn("October buyback", body)                                 # drop -> omitted
         self.assertIn("News triaged by the decisions API: 2 of 3 kept", body)     # and it says so
 
+    def test_an_unjudged_entry_still_reaches_the_page(self):
+        """Omitting it is the silent failure; `[news]` is how the gap shows."""
+        from mb.cli import _ensure_day
+        from mb.ingest import ingest
+        from mb.model import Item
+
+        _ensure_day(self.repo, day_path(DATE), location="Novi Iskar")
+        day = load_day(self.repo, day_path(DATE))
+        item = Item.from_json({
+            "id": "msft", "section": "stocks", "ticker": "MSFT", "price": 439.91, "currency": "USD",
+            "news": [{"id": "survey", "headline": "Channel survey was soft",
+                      "summary": "Copilot uptake looked thin.", "url": "https://x", "source": "Seeking Alpha"}],
+        })
+        ingest(self.repo, day.date, [item])
+        body = render_section(day, "stocks", [item])
+        self.assertIn("- **[news]** Copilot uptake looked thin. — [Seeking Alpha](https://x)", body)
+        self.assertNotIn("News triaged by the decisions API", body, "nothing was judged, so nothing is claimed")
+
+    def test_a_judged_entry_is_not_also_printed_as_unjudged(self):
+        """The two branches must stay disjoint: every entry prints once."""
+        from mb.cli import _ensure_day
+        from mb.ingest import ingest
+        from mb.model import Item
+
+        _ensure_day(self.repo, day_path(DATE), location="Novi Iskar")
+        day = load_day(self.repo, day_path(DATE))
+        item = Item.from_json({
+            "id": "msft", "section": "stocks", "ticker": "MSFT", "price": 439.91, "currency": "USD",
+            "news": [
+                {"id": "a", "headline": "Held back", "summary": "Judged summary.", "url": "https://x", "source": "S",
+                 "relevance": {"brief": True, "price_move": True, "category": "guidance", "verdict": "keep"}},
+                {"id": "b", "headline": "Slipped", "summary": "Unjudged summary.", "url": "https://y", "source": "S"},
+            ],
+        })
+        ingest(self.repo, day.date, [item])
+        body = render_section(day, "stocks", [item])
+        self.assertIn("- **[guidance]** Judged summary.", body)
+        self.assertIn("- **[news]** Unjudged summary.", body)
+        self.assertNotIn("[news] Judged", body, "a judged entry must not also print unjudged")
+        self.assertEqual(body.count("summary."), 2, "one line per entry, no entry twice")
+
     def test_render_is_byte_stable(self):
         before = {path: path.read_text(encoding="utf-8") for path in (self.repo / "2026/11/22").glob("*.md")}
         self.assertEqual(run_mb("--repo", str(self.repo), "render", "--write"), 0)
