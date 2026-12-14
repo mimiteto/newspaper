@@ -129,11 +129,13 @@ def normalise_currency(value: object, where: str) -> str:
     )
 
 
-def normalise_number(value: object, where: str, field: str) -> float | int | None:
+def normalise_number(value: object, where: str, field: str) -> float | int:
     """Accept a JSON number or a numeric string; refuse anything else.
 
     A quoted `"price": "183.68"` is otherwise indistinguishable from a missing
     price once the renderer has had it, and a missing price prints nothing.
+    Never returns None: an absent field is omitted from the record, and a
+    present-but-unusable one is an error naming the item.
     """
     if value is None or isinstance(value, bool):
         raise SectionError(f"{where}: {field} must be a number, got {value!r}")
@@ -493,13 +495,6 @@ class Item:
     def dropped(self) -> bool:
         """True when a decisions-API verdict removed this item from the paper."""
         return self.relevance is not None and self.relevance.verdict == "drop"
-
-    # ---------------------------------------------------------------- helpers
-    @property
-    def number(self) -> int | None:
-        """Explicit ETF/stock list number, when the item carries one."""
-        value = self.data.get("number")
-        return value if isinstance(value, int) and not isinstance(value, bool) else None
 
 
 @dataclass
