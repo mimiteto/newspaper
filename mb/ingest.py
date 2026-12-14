@@ -93,7 +93,6 @@ def inherit_relevance(repo: Path, date: DayPath, items: list[Item]) -> int:
         # Swallowing it here would drop the day's verdicts in silence — the exact
         # failure this function exists to prevent, so it has to be loud.
         old = {prior.id: prior for prior in previous}
-        old = {prior.id: prior for prior in previous}
         for item in section_items:
             origin = old.get(item.id)
             if origin is None:
