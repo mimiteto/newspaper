@@ -112,20 +112,10 @@ def write_item(repo: Path, date: DayPath, item: Item) -> Path:
     return path
 
 
-def item_paths(repo: Path, date: DayPath) -> dict[str, list[Path]]:
-    """Section -> sorted list of item files on disk (no parsing)."""
-    return {
-        section: sorted(section_dir(repo, date, section).glob("*.json"))
-        if section_dir(repo, date, section).is_dir()
-        else []
-        for section in SECTIONS
-    }
-
-
 def counts(repo: Path, date: DayPath) -> dict[str, int]:
     """Item counts per section, for status lines and verify output."""
     result: dict[str, int] = {}
     for section in SECTIONS:
         directory = section_dir(repo, date, section)
-        result[section] = len(sorted(directory.glob("*.json"))) if directory.is_dir() else 0
+        result[section] = sum(1 for _ in directory.glob("*.json")) if directory.is_dir() else 0
     return result

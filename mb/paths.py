@@ -68,16 +68,9 @@ class DayPath:
         return f"{self.year:04d}/{self.month:02d}/{self.day:02d}"
 
     @property
-    def iso(self) -> str:
-        return self.flat
-
-    @property
     def pretty(self) -> str:
         """``22 Nov 2026`` — the section title style used since day one."""
         return f"{self.day} {MONTHS[self.month - 1]} {self.year}"
-
-    def segments(self) -> tuple[str, str, str]:
-        return (f"{self.year:04d}", f"{self.month:02d}", f"{self.day:02d}")
 
 
 MONTHS: tuple[str, ...] = (

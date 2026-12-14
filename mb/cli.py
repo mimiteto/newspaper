@@ -600,7 +600,7 @@ def _backfill_plan(
     paths = sorted(str(path.relative_to(repo)) for path in written)
     paths.append(f"{date.nested}/meta.json")
     print(
-        f"backfill=applied date={date.iso} items={total}"
+        f"backfill=applied date={date.flat} items={total}"
         + (f" restyle={summary.replace(' ', ',')}" if summary else "")
         + f" location={parsed.location!r} started={parsed.started or '—'}"
     )
@@ -633,7 +633,7 @@ def cmd_backfill(args: argparse.Namespace) -> int:
     rc, paths, summary = _backfill_plan(repo, date, apply=apply, allow_restyle=args.allow_restyle)
     if rc or not paths:
         return rc
-    message = args.message or f"feat(brief): backfill {date.iso} from markdown"
+    message = args.message or f"feat(brief): backfill {date.flat} from markdown"
     if summary and not args.message:
         # The commit that changes a published page has to say what it changed,
         # because the JSON diff alone will not show a rewrapped headline.
