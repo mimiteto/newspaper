@@ -31,9 +31,10 @@ SECTION_TITLES = {
 def _num(value: object) -> float | None:
     """Coerce a JSON number, or ``None`` for anything else.
 
-    Section-specific fields are not type-checked by the model layer, and a
-    price quoted as ``"183.68"`` or ``"n/a"`` must degrade to "no number"
-    rather than kill the whole render halfway through CI.
+    The model layer already refuses a non-number in every `NUMBER_FIELDS` entry,
+    so on a parsed day this never fires — it is the last line of defence for the
+    ``object`` these formatters accept, where degrading to "no number" beats
+    killing the render halfway through CI.
     """
     if isinstance(value, bool) or not isinstance(value, (int, float)):
         return None
@@ -325,10 +326,10 @@ def render_day_index(day: Day, counts: dict[str, int], *, generated: bool = True
     lines = [f"# Morning Brief — {day.date.flat}"]
     # Only print a stamp that exists: a day still mid-publish has a start and
     # no finish, and "Finished: -" would be a lie in the paper.
-    stamps = [label for label, value in (("Started", day.started), ("Finished", day.finished)) if value]
+    stamps = [f"**{label}:** {value}" for label, value in (("Started", day.started), ("Finished", day.finished)) if value]
     if stamps:
         lines.append("")
-        lines.extend(f"**{label}:** {value}" for label, value in (("Started", day.started), ("Finished", day.finished)) if value)
+        lines.extend(stamps)
     lines += ["", "## Sections", ""]
     for section in day.sections:
         name = SECTION_TITLES.get(section, section)
