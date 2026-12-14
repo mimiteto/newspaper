@@ -496,7 +496,7 @@ def round_trip(parsed: ParsedDay, *, allow_restyle: bool = False) -> dict[str, s
                     "(the text matches, so this is invisible in a prose diff)"
                 )
             continue
-        problems[section] = _diagnose(section, original, rendered, records, title, allow_restyle=allow_restyle)
+        problems[section] = _diagnose(section, original, rendered, title, allow_restyle=allow_restyle)
     return problems
 
 
@@ -516,7 +516,6 @@ def _diagnose(
     section: str,
     original: str,
     rendered: str,
-    records: list[dict[str, Any]],
     title: str,
     *,
     allow_restyle: bool = False,
