@@ -176,14 +176,14 @@ def apply_verdicts(
     verdicts: dict[str, Any],
     *,
     write: bool = True,
-    section: str | None = None,
+    scope: str | None = None,
 ) -> dict[str, Any]:
     """Attach verdicts to the matching items. Returns a summary dict.
 
-    ``section`` scopes the batch to one section, which is what a publishing
-    lane wants: three lanes race on the same day, and a verdict file naming
-    another lane's sections would succeed or fail depending on whose push
-    landed first. Out-of-scope verdicts are counted as ``skipped``.
+    ``scope`` limits the batch to one section, which is what a publishing lane
+    wants: three lanes race on the same day, and a verdict file naming another
+    lane's sections would succeed or fail depending on whose push landed first.
+    Out-of-scope verdicts are counted as ``skipped``.
 
     An unmatched ``(id[,news_id])`` inside the scope is an error rather than a
     warning: a silently ignored verdict means the pipeline and the classifier
@@ -194,7 +194,6 @@ def apply_verdicts(
     an item is a watch-list line: ``drop`` hides an item, so a classifier asked
     about news that found none would delete a holding from the paper.
     """
-    scope = section
     decided_by = str(verdicts.get("decided_by", ""))
     decided_at = str(verdicts.get("decided_at", ""))
     items_by_section: dict[str, list[Item]] = {}
@@ -214,6 +213,8 @@ def apply_verdicts(
         if section not in SECTIONS or not isinstance(item_id, str):
             raise VerdictError(f"verdicts[{index}]: need 'section' in {SECTIONS} and a string 'id'")
         if scope is not None and section != scope:
+            # `section` here is the row's, not the caller's — that is the whole
+            # reason the parameter is called `scope`.
             summary["skipped"] += 1
             continue
         where = f"verdicts[{index}] {section}/{item_id}"

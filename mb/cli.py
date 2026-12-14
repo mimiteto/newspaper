@@ -251,7 +251,7 @@ def _publish_into(
         verdicts = decide_mod.load_verdicts(Path(args.verdicts))
         # Scoped to this lane's section: a verdict file that also names the
         # other two sections must not depend on whose push landed first.
-        summary = decide_mod.apply_verdicts(repo, date, verdicts, section=section)
+        summary = decide_mod.apply_verdicts(repo, date, verdicts, scope=section)
         skipped = f" skipped={summary['skipped']}" if summary["skipped"] else ""
         print(
             f"decide=ok section={section} applied={summary['applied']} "
@@ -282,7 +282,7 @@ def cmd_decide(args: argparse.Namespace) -> int:
     repo = resolve_repo(args.repo)
     date = day_path(args.date)
     verdicts = decide_mod.load_verdicts(Path(args.verdicts))
-    summary = decide_mod.apply_verdicts(repo, date, verdicts, write=not args.dry_run, section=args.section)
+    summary = decide_mod.apply_verdicts(repo, date, verdicts, write=not args.dry_run, scope=args.section)
     prefix = "decide=dry-run" if args.dry_run else "decide=ok"
     print(
         f"{prefix} scope={summary['scope']} applied={summary['applied']} keep={summary['keep']} "
