@@ -1,0 +1,8 @@
+{
+  "schema": "mb/item@1",
+  "id": "snapshot",
+  "section": "stocks",
+  "kind": "context",
+  "text": "S&P 500 7,301.33, +1.46% — a third straight gain and the index's best three-day stretch since April 2025, as tech and consumer discretionary led while Micron's demand warning blunted the semiconductor rally; Nasdaq Composite +1.92% to 24,888.18. EUR/BGN 1.9558 (fixed peg). Xetra and Amsterdam quotes as of the 18 Dec close (~17:35 CET), US quotes as of the 18 Dec close.",
+  "order": 10
+}

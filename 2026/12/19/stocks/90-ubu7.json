@@ -1,0 +1,56 @@
+{
+  "schema": "mb/item@1",
+  "id": "ubu7",
+  "section": "stocks",
+  "ticker": "UBU7.DE",
+  "name": "UBS Core MSCI World UCITS ETF USD dis",
+  "listing": "Xetra",
+  "price": 109.67,
+  "currency": "EUR",
+  "change_abs": 2.08,
+  "change_pct_1d": 1.93,
+  "holdings": [
+    {
+      "rank": 1,
+      "name": "Apple Inc",
+      "weight_pct": 5.6,
+      "as_of": "30 Oct 2026"
+    },
+    {
+      "rank": 2,
+      "name": "NVIDIA Corp",
+      "weight_pct": 5.21,
+      "as_of": "30 Oct 2026"
+    },
+    {
+      "rank": 3,
+      "name": "Microsoft Corp",
+      "weight_pct": 4.08,
+      "as_of": "30 Oct 2026"
+    },
+    {
+      "rank": 4,
+      "name": "Amazon.com Inc",
+      "weight_pct": 2.58,
+      "as_of": "30 Oct 2026"
+    },
+    {
+      "rank": 5,
+      "name": "Alphabet Inc A",
+      "weight_pct": 1.82,
+      "as_of": "30 Oct 2026"
+    }
+  ],
+  "kind": "item",
+  "text": "Mirrored the world-index move, helped by top weights Apple and Microsoft, both up about 3%.",
+  "order": 90,
+  "as_of": "18 Dec 17:36 CET",
+  "sources": [
+    {
+      "url": "https://www.justetf.com/en/etf-profile.html?isin=IE00B7KQ7B66"
+    },
+    {
+      "url": "https://finance.yahoo.com/quote/UBU7.DE/"
+    }
+  ]
+}

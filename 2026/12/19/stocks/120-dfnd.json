@@ -1,0 +1,56 @@
+{
+  "schema": "mb/item@1",
+  "id": "dfnd",
+  "section": "stocks",
+  "ticker": "5J50.DE",
+  "name": "iShares Global Aerospace & Defence UCITS ETF USD (Acc)",
+  "listing": "Xetra",
+  "price": 8.48,
+  "currency": "EUR",
+  "change_abs": 0.16,
+  "change_pct_1d": 1.9,
+  "holdings": [
+    {
+      "rank": 1,
+      "name": "GE Aerospace",
+      "weight_pct": 7.88,
+      "as_of": "16 Dec 2026"
+    },
+    {
+      "rank": 2,
+      "name": "RTX Corporation",
+      "weight_pct": 7.85,
+      "as_of": "16 Dec 2026"
+    },
+    {
+      "rank": 3,
+      "name": "Rolls-Royce Holdings plc",
+      "weight_pct": 7.16,
+      "as_of": "16 Dec 2026"
+    },
+    {
+      "rank": 4,
+      "name": "Airbus SE",
+      "weight_pct": 6.32,
+      "as_of": "16 Dec 2026"
+    },
+    {
+      "rank": 5,
+      "name": "The Boeing Company",
+      "weight_pct": 5.64,
+      "as_of": "16 Dec 2026"
+    }
+  ],
+  "kind": "item",
+  "text": "Rose with its constituents — the five largest weights (GE Aerospace, RTX, Rolls-Royce, Airbus and Boeing, 35% of the fund combined) all traded higher on the day.",
+  "order": 120,
+  "as_of": "18 Dec 17:36 CET",
+  "sources": [
+    {
+      "url": "https://stockanalysis.com/quote/etr/5J50/holdings/"
+    },
+    {
+      "url": "https://finance.yahoo.com/quote/5J50.DE/"
+    }
+  ]
+}

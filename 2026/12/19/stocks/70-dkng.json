@@ -1,0 +1,41 @@
+{
+  "schema": "mb/item@1",
+  "id": "dkng",
+  "section": "stocks",
+  "ticker": "DKNG",
+  "name": "DraftKings",
+  "listing": "NASDAQ",
+  "price": 17.05,
+  "currency": "USD",
+  "change_abs": 0.07,
+  "change_pct_1d": 0.41,
+  "change_pct_5d": 3.08,
+  "change_pct_1m": -4.85,
+  "news": [
+    {
+      "id": "wf-target",
+      "headline": "Wells Fargo lowers DraftKings target to $18 from $21",
+      "summary": "Wells Fargo cut its target to $18 from $21 at Equal Weight, citing a challenging 2026 and little clarity on prediction-market legislation before early 2027, with iGaming growth seen decelerating.",
+      "published": "2026-12-18",
+      "url": "https://www.tipranks.com/news/the-fly/draftkings-price-target-lowered-to-18-from-21-at-wells-fargo-thefly-news",
+      "source": "TheFly / TipRanks"
+    },
+    {
+      "id": "scotus-delay",
+      "headline": "Key DraftKings catalyst — a Supreme Court ruling on prediction markets — could be delayed",
+      "summary": "The CFTC's move to define sports contracts as swaps may push back a Supreme Court decision on the states' authority over sports event contracts, delaying the regulatory clarity prediction-market investors are waiting for.",
+      "published": "2026-12-17",
+      "url": "https://www.morningstar.com/company-reports/1514524-draftkings-a-key-share-catalyst-of-a-supreme-court-ruling-on-predictive-markets-could-be-delayed",
+      "source": "Morningstar"
+    }
+  ],
+  "kind": "item",
+  "text": "Extended its rebound off recent lows while the prediction-market overhang — a possible Supreme Court hearing on the states' authority over event contracts — kept investors cautious.",
+  "order": 70,
+  "as_of": "18 Dec 22:00 CET",
+  "sources": [
+    {
+      "url": "https://finance.yahoo.com/quote/DKNG/"
+    }
+  ]
+}

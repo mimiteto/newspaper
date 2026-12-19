@@ -1,0 +1,41 @@
+{
+  "schema": "mb/item@1",
+  "id": "pfe",
+  "section": "stocks",
+  "ticker": "PFE",
+  "name": "Pfizer",
+  "listing": "NYSE",
+  "price": 25.79,
+  "currency": "USD",
+  "change_abs": -0.22,
+  "change_pct_1d": -0.85,
+  "change_pct_5d": -7.3,
+  "change_pct_1m": -8.09,
+  "news": [
+    {
+      "id": "guidance-2027",
+      "headline": "Pfizer forecasts downbeat 2027 as patent cliff bites",
+      "summary": "Pfizer guided 2027 revenue to $58–61 bn, below the ~$60.8 bn consensus, and expects sales and profit to fall more than 5% as Eliquis and other blockbusters lose exclusivity — a ~$5 bn year-over-year revenue hit.",
+      "published": "2026-12-15",
+      "url": "https://www.investing.com/news/stock-market-news/pfizer-forecasts-downbeat-2027-as-patent-cliff-looks-too-steep-5087120",
+      "source": "Reuters"
+    },
+    {
+      "id": "keeps-dropping",
+      "headline": "Why Pfizer stock keeps dropping",
+      "summary": "Wall Street weighed in after the guidance miss with cutting estimates, and the shares trade at less than half their pandemic-era highs.",
+      "published": "2026-12-16",
+      "url": "https://www.fool.com/investing/2026/12/16/why-pfizer-stock-keeps-dropping/",
+      "source": "The Motley Fool"
+    }
+  ],
+  "kind": "item",
+  "text": "Still absorbing the guidance miss, as investors weigh the 2027 revenue shortfall against the Eliquis exclusivity loss.",
+  "order": 60,
+  "as_of": "18 Dec 22:00 CET",
+  "sources": [
+    {
+      "url": "https://finance.yahoo.com/quote/PFE/"
+    }
+  ]
+}

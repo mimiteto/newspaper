@@ -1,0 +1,59 @@
+{
+  "schema": "mb/item@1",
+  "id": "vhyl",
+  "section": "stocks",
+  "ticker": "VHYL.AS",
+  "name": "Vanguard FTSE All-World High Dividend Yield UCITS ETF USD dist",
+  "listing": "Amsterdam",
+  "price": 82.1,
+  "currency": "EUR",
+  "change_abs": 1.12,
+  "change_pct_1d": 1.38,
+  "holdings": [
+    {
+      "rank": 1,
+      "name": "JPMorgan Chase & Co",
+      "weight_pct": 2.01,
+      "as_of": "31 Oct 2026"
+    },
+    {
+      "rank": 2,
+      "name": "Samsung Electronics Co",
+      "weight_pct": 1.74,
+      "as_of": "31 Oct 2026"
+    },
+    {
+      "rank": 3,
+      "name": "ExxonMobil Holdings Corp",
+      "weight_pct": 1.72,
+      "as_of": "31 Oct 2026"
+    },
+    {
+      "rank": 4,
+      "name": "Johnson & Johnson",
+      "weight_pct": 1.47,
+      "as_of": "31 Oct 2026"
+    },
+    {
+      "rank": 5,
+      "name": "AbbVie Inc",
+      "weight_pct": 1.17,
+      "as_of": "31 Oct 2026"
+    }
+  ],
+  "kind": "item",
+  "text": "Rose with the broad market; its financials-and-healthcare tilt kept it in step with the index rather than riding the tech leaders.",
+  "order": 110,
+  "as_of": "18 Dec 17:35 CET",
+  "sources": [
+    {
+      "url": "https://etftrace.com/fund/vhyl"
+    },
+    {
+      "url": "https://www.justetf.com/en/etf-profile.html?isin=IE00B8GKDB10"
+    },
+    {
+      "url": "https://finance.yahoo.com/quote/VHYL.AS/"
+    }
+  ]
+}

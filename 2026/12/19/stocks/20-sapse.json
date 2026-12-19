@@ -1,0 +1,41 @@
+{
+  "schema": "mb/item@1",
+  "id": "sapse",
+  "section": "stocks",
+  "ticker": "SAP.DE",
+  "name": "SAP SE",
+  "listing": "Xetra",
+  "price": 187.2,
+  "currency": "EUR",
+  "change_abs": 3.86,
+  "change_pct_1d": 2.11,
+  "change_pct_5d": 2.23,
+  "change_pct_1m": 0.1,
+  "news": [
+    {
+      "id": "ai-portfolio",
+      "headline": "SAP expands SuccessPlan AI portfolio with five new services",
+      "summary": "Release 2611 adds five AI services to the Advanced SuccessPlan portfolio, bringing it to 17 across the AI lifecycle — product momentum that fits the stock's AI-led run.",
+      "published": "2026-12-17",
+      "url": "https://news.sap.com/2026/12/sap-expands-success-plan-ai-portfolio/",
+      "source": "SAP News Center"
+    },
+    {
+      "id": "joule-workiq",
+      "headline": "Microsoft Work IQ integrated with SAP Joule Work",
+      "summary": "SAP wires Microsoft 365's organizational context into Joule Work, giving the AI assistant Teams-level business context — a further interoperability signal between the two software giants.",
+      "published": "2026-12-16",
+      "url": "https://www.dbta.com/Newsletters/5MB-SAP/December-16-2026-15047.aspx",
+      "source": "Database Trends and Applications (Five Minute Briefing)"
+    }
+  ],
+  "kind": "item",
+  "text": "Moved with the broad, tech-led rally; the company's own news flow was AI-product momentum rather than a standalone catalyst.",
+  "order": 20,
+  "as_of": "18 Dec 17:36 CET",
+  "sources": [
+    {
+      "url": "https://finance.yahoo.com/quote/SAP.DE/"
+    }
+  ]
+}

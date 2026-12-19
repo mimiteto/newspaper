@@ -1,0 +1,41 @@
+{
+  "schema": "mb/item@1",
+  "id": "msft",
+  "section": "stocks",
+  "ticker": "MSFT",
+  "name": "Microsoft",
+  "listing": "NASDAQ",
+  "price": 452.15,
+  "currency": "USD",
+  "change_abs": 12.95,
+  "change_pct_1d": 2.95,
+  "change_pct_5d": 2.78,
+  "change_pct_1m": -11.04,
+  "news": [
+    {
+      "id": "citi-target",
+      "headline": "Citi cuts Microsoft target to $650 on near-term headwinds, keeps Buy",
+      "summary": "Citi trimmed its price target to $650 from $680 on modest risk to Microsoft 365 growth into the December quarter, while arguing the stock stays attractive through 2027.",
+      "published": "2026-12-18",
+      "url": "https://www.investing.com/news/stock-market-news/citi-cuts-microsoft-target-on-nearterm-headwinds-says-shares-attractive-for-2027-5094955",
+      "source": "Investing.com / Reuters"
+    },
+    {
+      "id": "ms-preferred-2027",
+      "headline": "Morgan Stanley names Microsoft preferred large-cap software stock for 2027",
+      "summary": "Morgan Stanley put Microsoft at the top of its 2027 large-cap software list — one of the catalysts that reignited the stock after its double-digit drawdown from the November record.",
+      "published": "2026-12-17",
+      "url": "https://www.investing.com/news/stock-market-news/why-is-microsoft-stock-rallying-today-93CH-5092997",
+      "source": "Investing.com / Reuters"
+    }
+  ],
+  "kind": "item",
+  "text": "Continued rebounding from its deep drawdown, with Morgan Stanley's 2027 top-pick call and JPMorgan's focus-list add offsetting Citi's target cut on near-term caution.",
+  "order": 40,
+  "as_of": "18 Dec 22:00 CET",
+  "sources": [
+    {
+      "url": "https://finance.yahoo.com/quote/MSFT/"
+    }
+  ]
+}

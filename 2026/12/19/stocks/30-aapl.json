@@ -1,0 +1,33 @@
+{
+  "schema": "mb/item@1",
+  "id": "aapl",
+  "section": "stocks",
+  "ticker": "AAPL",
+  "name": "Apple",
+  "listing": "NASDAQ",
+  "price": 337.76,
+  "currency": "USD",
+  "change_abs": 9.03,
+  "change_pct_1d": 2.75,
+  "change_pct_5d": -0.26,
+  "change_pct_1m": -4.17,
+  "news": [
+    {
+      "id": "micron-deal",
+      "headline": "Apple's landmark ~$8.5 bn Micron memory-chip deal drives Friday's rally",
+      "summary": "The ~$8.5 bn agreement for Micron's 1α-node LPDDR5X memory — announced 17 Dec — is seen securing long-term supply and easing cost pressure, and it dominated Apple trade on Friday.",
+      "published": "2026-12-18",
+      "url": "https://www.investing.com/news/stock-market-news/why-is-apple-stock-rallying-today-93CH-5095480",
+      "source": "Investing.com / Reuters"
+    }
+  ],
+  "kind": "item",
+  "text": "Outperformed the sector on the landmark Micron memory-supply deal, with investors pricing in secured LPDDR5X supply and eased cost pressure.",
+  "order": 30,
+  "as_of": "18 Dec 22:00 CET",
+  "sources": [
+    {
+      "url": "https://finance.yahoo.com/quote/AAPL/"
+    }
+  ]
+}

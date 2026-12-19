@@ -1,0 +1,23 @@
+{
+  "schema": "mb/item@1",
+  "id": "ko",
+  "section": "stocks",
+  "ticker": "KO",
+  "name": "Coca-Cola",
+  "listing": "NYSE",
+  "price": 93.38,
+  "currency": "USD",
+  "change_abs": 0.59,
+  "change_pct_1d": 0.64,
+  "change_pct_5d": -0.85,
+  "change_pct_1m": -4.8,
+  "kind": "item",
+  "text": "No company-specific catalyst in the window; it drifted up with the broad market, lagging the tech-led rally.",
+  "order": 50,
+  "as_of": "18 Dec 22:00 CET",
+  "sources": [
+    {
+      "url": "https://finance.yahoo.com/quote/KO/"
+    }
+  ]
+}
