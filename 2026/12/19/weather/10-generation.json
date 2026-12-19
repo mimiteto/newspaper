@@ -1,0 +1,8 @@
+{
+  "schema": "mb/item@1",
+  "id": "generation",
+  "section": "weather",
+  "kind": "context",
+  "text": "Generated 2026-12-19 12:41 Europe/Sofia; the forecast is as of 12:30 local (open-meteo current block) and cross-checked against wttr.in.",
+  "order": 10
+}

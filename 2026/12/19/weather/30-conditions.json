@@ -1,0 +1,19 @@
+{
+  "schema": "mb/item@1",
+  "id": "conditions",
+  "section": "weather",
+  "provider": "open-meteo",
+  "kind": "item",
+  "label": "Conditions",
+  "text": "Overcast (WMO code 3) through the day and into tomorrow; at 12:30 the wind is a light 1.5 km/h with 87% humidity and 10 km visibility, and wttr.in expects smoky haze overnight.",
+  "order": 30,
+  "as_of": "12:30 local",
+  "sources": [
+    {
+      "url": "https://api.open-meteo.com/v1/forecast?latitude=42.7382&longitude=23.5975&current=temperature_2m,apparent_temperature,relative_humidity_2m,weathercode,wind_speed_10m&timezone=Europe%2FSofia"
+    },
+    {
+      "url": "https://wttr.in/Novi+Iskar?2nqT"
+    }
+  ]
+}

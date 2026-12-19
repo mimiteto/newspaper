@@ -1,0 +1,23 @@
+{
+  "schema": "mb/item@1",
+  "id": "temperature",
+  "section": "weather",
+  "metric": "air_temperature",
+  "provider": "open-meteo",
+  "kind": "item",
+  "label": "Temperature today",
+  "text": "High 3.5 °C / low −2.9 °C, 1.1 °C (feels like −1.4 °C) at 12:30, peak in the 15:00 hour.",
+  "order": 20,
+  "as_of": "12:30 local",
+  "sources": [
+    {
+      "url": "https://api.open-meteo.com/v1/forecast?latitude=42.7382&longitude=23.5975&daily=temperature_2m_max,temperature_2m_min&timezone=Europe%2FSofia&forecast_days=1"
+    },
+    {
+      "url": "https://wttr.in/Novi+Iskar?2nqT"
+    }
+  ],
+  "flags": [
+    "Today's high 3.5 °C (open-meteo) vs 5 °C at noon (wttr.in); wttr.in geocoded the location to 42.81°N / 23.36°E (central Sofia) rather than Novi Iskar (42.74°N / 23.60°E)."
+  ]
+}

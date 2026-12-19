@@ -1,0 +1,19 @@
+{
+  "schema": "mb/item@1",
+  "id": "air_daylight",
+  "section": "weather",
+  "provider": "open-meteo",
+  "kind": "item",
+  "label": "Air & daylight",
+  "text": "US AQI 75 at noon — moderate, ranging 64–77 across the day — with PM₂.₅ between 8.8 and 25.9 µg/m³ (9.1 at noon); daylight lasts 9 h 02 m (07:51–16:53) and the maximum UV index is 2.15.",
+  "order": 50,
+  "as_of": "12:00 local",
+  "sources": [
+    {
+      "url": "https://air-quality-api.open-meteo.com/v1/air-quality?latitude=42.7382&longitude=23.5975&hourly=pm2_5,us_aqi&timezone=Europe%2FSofia&forecast_days=1"
+    },
+    {
+      "url": "https://api.open-meteo.com/v1/forecast?latitude=42.7382&longitude=23.5975&daily=sunrise,sunset,uv_index_max&timezone=Europe%2FSofia&forecast_days=1"
+    }
+  ]
+}

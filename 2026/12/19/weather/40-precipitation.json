@@ -1,0 +1,16 @@
+{
+  "schema": "mb/item@1",
+  "id": "precipitation",
+  "section": "weather",
+  "provider": "open-meteo",
+  "kind": "item",
+  "label": "Precipitation",
+  "text": "A dry day: 0.0 mm today with a 0% maximum probability, and nothing forecast for tomorrow either (0.0 mm, 0%) while the high climbs to 8.4 °C — a warm-up rather than a front.",
+  "order": 40,
+  "as_of": "12:30 local",
+  "sources": [
+    {
+      "url": "https://api.open-meteo.com/v1/forecast?latitude=42.7382&longitude=23.5975&daily=precipitation_sum,precipitation_probability_max&timezone=Europe%2FSofia&forecast_days=2"
+    }
+  ]
+}
