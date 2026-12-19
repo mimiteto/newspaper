@@ -1,6 +1,7 @@
 # Morning Brief — 2026-12-19
 
 **Started:** 2026-12-19T12:40:58+02:00
+**Finished:** 2026-12-19T13:32:00+02:00
 
 ## Sections
 
