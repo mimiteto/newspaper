@@ -38,6 +38,16 @@ class ItemValidationTests(unittest.TestCase):
         with self.assertRaisesRegex(SectionError, "unknown field"):
             Item.from_json({"id": "x", "section": "weather", "text": "a", "ticker": "AAPL"})
 
+    def test_move_why_is_a_stocks_field_and_survives_a_round_trip(self):
+        item = Item.from_json(self._item(move_why="Sold off with European software after Adobe's guidance."))
+        self.assertEqual(item.data["move_why"], "Sold off with European software after Adobe's guidance.")
+        self.assertEqual(Item.from_json(item.to_json()).data["move_why"], item.data["move_why"])
+
+    def test_move_why_is_refused_outside_stocks(self):
+        """Like `ticker`, it is a stocks field; elsewhere it would hide a typo."""
+        with self.assertRaisesRegex(SectionError, "unknown field"):
+            Item.from_json({"id": "x", "section": "weather", "text": "a", "move_why": "b"})
+
     def test_bad_section_is_rejected(self):
         with self.assertRaisesRegex(SectionError, "section"):
             Item.from_json(self._item(section="sport"))
@@ -98,6 +108,10 @@ class FieldNormalisationTests(unittest.TestCase):
         """`€` belongs in `currency`; in `price` it silently becomes no price."""
         with self.assertRaisesRegex(SectionError, "price must be a number"):
             Item.from_json(self._stock(price="789,98 €"))
+
+    def test_move_why_must_be_a_string(self):
+        with self.assertRaisesRegex(SectionError, "move_why must be a string"):
+            Item.from_json(self._stock(move_why=42))
 
     def test_holdings_reject_a_near_miss_key(self):
         with self.assertRaisesRegex(SectionError, "holdings\\[0\\].*weight"):
