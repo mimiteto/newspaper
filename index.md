@@ -5,6 +5,10 @@ title: Morning Brief
 
 Published briefs, newest first.
 
+## [2026-12-22](2026/12/22/index.md)
+
+[Weather](2026/12/22/weather.md) · [Holdings](2026/12/22/stocks.md) · [Bulgaria](2026/12/22/bulgarian-finances.md)
+
 ## [2026-12-19](2026/12/19/index.md)
 
 [Weather](2026/12/19/weather.md) · [Holdings](2026/12/19/stocks.md) · [Bulgaria](2026/12/19/bulgarian-finances.md)
