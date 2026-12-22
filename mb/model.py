@@ -68,7 +68,7 @@ SECTION_FIELDS: dict[str, frozenset[str]] = {
         {
             "ticker", "name", "listing", "currency", "price", "change_abs",
             "change_pct_1d", "change_pct_5d", "change_pct_1m", "news",
-            "holdings", "fund",
+            "holdings", "fund", "move_why",
         }
     ),
     "bulgarian-finances": frozenset({"topic", "bill", "effective_date", "amount"}),
@@ -100,6 +100,10 @@ def _normalise_data(data: dict[str, Any], where: str) -> dict[str, Any]:
     """
     if "currency" in data:
         data["currency"] = normalise_currency(data["currency"], where)
+    if "move_why" in data:
+        if not isinstance(data["move_why"], str):
+            raise SectionError(f"{where}: move_why must be a string, got {type(data['move_why']).__name__}")
+        data["move_why"] = data["move_why"].strip()
     for key in NUMBER_FIELDS:
         if key in data:
             data[key] = normalise_number(data[key], where, key)
