@@ -1,0 +1,62 @@
+{
+  "schema": "mb/item@1",
+  "id": "msft",
+  "section": "stocks",
+  "ticker": "MSFT",
+  "name": "Microsoft",
+  "listing": "NASDAQ",
+  "price": 458.91,
+  "currency": "USD",
+  "change_abs": -0.46,
+  "change_pct_1d": -0.1,
+  "change_pct_5d": 8.67,
+  "news": [
+    {
+      "id": "citi-target-650",
+      "headline": "Citi trims Microsoft target to $650, stays a buyer",
+      "summary": "Citi lowered its price target to $650 while keeping Buy, flagging that capital spending consumed about 68 cents of every operating-cash dollar this quarter — the valuation debate behind the stock's eight-week run.",
+      "published": "2026-12-21",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/citi-trims-microsoft-stock-target-192637505.html",
+      "source": "Yahoo Finance",
+      "relevance": {
+        "brief": true,
+        "price_move": false,
+        "category": "analyst",
+        "confidence": 0.1,
+        "verdict": "keep",
+        "decided_by": "llama.cpp/unsloth/Qwen4-35B-A3B-GGUF:Q6_K_XL",
+        "decided_at": "2026-12-22T21:29:26.525Z",
+        "why": "brief=1.00 price_move=0.45",
+        "ambiguous": true
+      }
+    },
+    {
+      "id": "nadella-ai-security",
+      "headline": "Nadella warns AI is making software vulnerabilities easier to exploit",
+      "summary": "The CEO's sweeping public warning that AI is making software vulnerabilities easier to find and exploit keeps Microsoft's AI risk narrative — and its security business — in focus after a strong four-day run.",
+      "published": "2026-12-21",
+      "url": "https://www.investing.com/news/stock-market-news/why-is-microsoft-stock-gaining-today-93CH-5098520",
+      "source": "Investing.com",
+      "relevance": {
+        "brief": true,
+        "price_move": false,
+        "category": "strategic",
+        "confidence": 0.07,
+        "verdict": "keep",
+        "decided_by": "llama.cpp/unsloth/Qwen4-35B-A3B-GGUF:Q6_K_XL",
+        "decided_at": "2026-12-22T21:29:26.525Z",
+        "why": "brief=0.54 price_move=0.01",
+        "ambiguous": true
+      }
+    }
+  ],
+  "kind": "item",
+  "text": "Paused after its best four-day run since August; Citi trimmed its target but kept a Buy, and Nadella's warning that AI is making software vulnerabilities easier to exploit kept the AI-risk thread in focus.",
+  "order": 40,
+  "as_of": "22 Dec 16:00 ET",
+  "sources": [
+    {
+      "url": "https://finance.yahoo.com/quote/MSFT/"
+    }
+  ]
+}

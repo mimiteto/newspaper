@@ -1,0 +1,81 @@
+{
+  "schema": "mb/item@1",
+  "id": "sapse",
+  "section": "stocks",
+  "ticker": "SAP.DE",
+  "name": "SAP SE",
+  "listing": "Xetra",
+  "price": 187.48,
+  "currency": "EUR",
+  "change_abs": -2.68,
+  "change_pct_1d": -1.41,
+  "change_pct_5d": 2.12,
+  "news": [
+    {
+      "id": "jefferies-260",
+      "headline": "Jefferies keeps Buy, EUR 260 target; sees 2027 as AI turning point",
+      "summary": "Jefferies reiterated its Buy rating and EUR 260 price target (raised from EUR 250 in early December), arguing AI agents will shift SAP's growth from cloud migration to direct monetisation — the thesis bulls need after a weak December.",
+      "published": "2026-12-22",
+      "url": "https://www.sharedeals.de/kompakt/sap-aktie-sind-die-260-euro-von-jefferies-jetzt-drin/",
+      "source": "sharedeals.de",
+      "relevance": {
+        "brief": true,
+        "price_move": false,
+        "category": "analyst",
+        "confidence": 0.81,
+        "verdict": "keep",
+        "decided_by": "llama.cpp/unsloth/Qwen4-35B-A3B-GGUF:Q6_K_XL",
+        "decided_at": "2026-12-22T21:29:26.525Z",
+        "why": "brief=1.00 price_move=0.09",
+        "ambiguous": false
+      }
+    },
+    {
+      "id": "pigment-talks",
+      "headline": "SAP in exclusive talks to acquire AI-planning maker Pigment",
+      "summary": "SAP entered exclusive talks for French AI-planning software maker Pigment — reportedly around USD 3 billion per CNBC, close expected H1 2027 — a building block of its autonomous-enterprise AI strategy and the first material M&A step of the Klein era's AI push.",
+      "published": "2026-12-22",
+      "url": "https://www.ad-hoc-news.de/boerse/news/unternehmensnachrichten/sap-s-cloud-backlog-takes-center-stage-ahead-of-january-28-results-as-pigment-talks-signal-ai/70695433",
+      "source": "ad-hoc-news.de",
+      "relevance": {
+        "brief": true,
+        "price_move": true,
+        "category": "strategic",
+        "confidence": 1.0,
+        "verdict": "keep",
+        "decided_by": "llama.cpp/unsloth/Qwen4-35B-A3B-GGUF:Q6_K_XL",
+        "decided_at": "2026-12-22T21:29:26.525Z",
+        "why": "brief=1.00 price_move=1.00",
+        "ambiguous": false
+      }
+    },
+    {
+      "id": "underperforms-peers",
+      "headline": "SAP closes weaker than European software peers",
+      "summary": "The shares lagged a firmer DAX and their software peers on the day, with no fresh company-specific catalyst in the day's coverage.",
+      "published": "2026-12-22",
+      "url": "https://digitaldaily.de/aktie-sap/",
+      "source": "digitaldaily.de",
+      "relevance": {
+        "brief": false,
+        "price_move": false,
+        "category": "noise",
+        "confidence": 1.0,
+        "verdict": "drop",
+        "decided_by": "llama.cpp/unsloth/Qwen4-35B-A3B-GGUF:Q6_K_XL",
+        "decided_at": "2026-12-22T21:29:26.525Z",
+        "why": "brief=0.00 price_move=0.00",
+        "ambiguous": false
+      }
+    }
+  ],
+  "kind": "item",
+  "text": "Gave back part of Monday's analyst-driven rally; the software sector is still digesting the Adobe guidance shock of early December that revived AI-disruption fears about established vendors.",
+  "order": 20,
+  "as_of": "22 Dec 17:36 CET",
+  "sources": [
+    {
+      "url": "https://finance.yahoo.com/quote/SAP.DE/"
+    }
+  ]
+}

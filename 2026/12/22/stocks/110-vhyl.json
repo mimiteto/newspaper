@@ -1,0 +1,57 @@
+{
+  "schema": "mb/item@1",
+  "id": "vhyl",
+  "section": "stocks",
+  "ticker": "VHYL",
+  "name": "Vanguard FTSE All-World High Dividend Yield UCITS ETF USD dist",
+  "listing": "Amsterdam",
+  "price": 82.68,
+  "currency": "EUR",
+  "change_abs": 0.38,
+  "change_pct_1d": 0.46,
+  "change_pct_5d": 0.29,
+  "holdings": [
+    {
+      "rank": 1,
+      "name": "JPMorgan Chase & Co",
+      "weight_pct": 2.0,
+      "as_of": "30 Nov 2026"
+    },
+    {
+      "rank": 2,
+      "name": "Samsung Electronics Co Ltd",
+      "weight_pct": 1.8,
+      "as_of": "30 Nov 2026"
+    },
+    {
+      "rank": 3,
+      "name": "ExxonMobil Holdings Corp",
+      "weight_pct": 1.5,
+      "as_of": "30 Nov 2026"
+    },
+    {
+      "rank": 4,
+      "name": "Johnson & Johnson",
+      "weight_pct": 1.5,
+      "as_of": "30 Nov 2026"
+    },
+    {
+      "rank": 5,
+      "name": "AbbVie Inc",
+      "weight_pct": 1.2,
+      "as_of": "30 Nov 2026"
+    }
+  ],
+  "kind": "item",
+  "text": "The high-dividend, financials-and-healthcare tilt kept the fund outside the chip-led Nasdaq selloff; its largest holding, JPMorgan, is a bank, not a chip stock.",
+  "order": 110,
+  "as_of": "22 Dec 17:35 CET",
+  "sources": [
+    {
+      "url": "https://finance.yahoo.com/quote/VHYL.AS/"
+    },
+    {
+      "url": "https://etftrace.com/fund/vhyl"
+    }
+  ]
+}

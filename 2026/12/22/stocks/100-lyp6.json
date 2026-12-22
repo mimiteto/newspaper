@@ -1,0 +1,57 @@
+{
+  "schema": "mb/item@1",
+  "id": "lyp6",
+  "section": "stocks",
+  "ticker": "LYP6",
+  "name": "Amundi Core STOXX Europe 600 UCITS ETF Acc",
+  "listing": "Xetra",
+  "price": 322.35,
+  "currency": "EUR",
+  "change_abs": 1.8,
+  "change_pct_1d": 0.56,
+  "change_pct_5d": 1.22,
+  "holdings": [
+    {
+      "rank": 1,
+      "name": "ASML Holding NV",
+      "weight_pct": 4.14,
+      "as_of": "23 Oct 2026"
+    },
+    {
+      "rank": 2,
+      "name": "Roche Holding AG",
+      "weight_pct": 2.25,
+      "as_of": "23 Oct 2026"
+    },
+    {
+      "rank": 3,
+      "name": "HSBC Holdings Plc",
+      "weight_pct": 2.1,
+      "as_of": "23 Oct 2026"
+    },
+    {
+      "rank": 4,
+      "name": "Shell Plc",
+      "weight_pct": 2.03,
+      "as_of": "23 Oct 2026"
+    },
+    {
+      "rank": 5,
+      "name": "Novartis AG",
+      "weight_pct": 1.99,
+      "as_of": "23 Oct 2026"
+    }
+  ],
+  "kind": "item",
+  "text": "Tracked the firmer European session (DAX +0.71%) higher; the chip-export worry that weighed on ASML, the fund's largest holding, on Monday did not repeat at the fund level.",
+  "order": 100,
+  "as_of": "22 Dec 17:36 CET",
+  "sources": [
+    {
+      "url": "https://finance.yahoo.com/quote/LYP6.DE/"
+    },
+    {
+      "url": "https://www.justetf.com/en/etf-profile.html?isin=LU0908500753"
+    }
+  ]
+}

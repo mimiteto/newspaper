@@ -1,0 +1,62 @@
+{
+  "schema": "mb/item@1",
+  "id": "aapl",
+  "section": "stocks",
+  "ticker": "AAPL",
+  "name": "Apple",
+  "listing": "NASDAQ",
+  "price": 341.54,
+  "currency": "USD",
+  "change_abs": -0.41,
+  "change_pct_1d": -0.12,
+  "change_pct_5d": 4.23,
+  "news": [
+    {
+      "id": "broadcom-30bn",
+      "headline": "Apple signs USD 30 billion US chip-manufacturing agreement with Broadcom",
+      "summary": "The largest domestic manufacturing agreement in the US to date covers more than 15 billion chips plus USD 1.5 billion for Broadcom's Fort Collins facility — a cornerstone of Apple's USD 600 billion American Manufacturing Program and a direct hedge against tariff and supply-chain risk.",
+      "published": "2026-12-22",
+      "url": "https://www.akm.ru/eng/news/apple-and-broadcom-have-signed-a-30-billion-agreement-/",
+      "source": "AK&M",
+      "relevance": {
+        "brief": true,
+        "price_move": true,
+        "category": "strategic",
+        "confidence": 0.98,
+        "verdict": "keep",
+        "decided_by": "llama.cpp/unsloth/Qwen4-35B-A3B-GGUF:Q6_K_XL",
+        "decided_at": "2026-12-22T21:29:26.525Z",
+        "why": "brief=1.00 price_move=0.99",
+        "ambiguous": false
+      }
+    },
+    {
+      "id": "india-tariff-exemption",
+      "headline": "India-US interim deal exempts smartphones from proposed 17% tariff",
+      "summary": "Indian officials said smartphones stay exempt from the proposed US tariff under the interim bilateral trade agreement announced December 14, preserving duty-free access for India-made iPhones as Apple diversifies manufacturing beyond China.",
+      "published": "2026-12-22",
+      "url": "https://www.benzinga.com/trading-ideas/movers/26/12/64368549/whats-going-on-with-apple-stock-tuesday-3",
+      "source": "Benzinga",
+      "relevance": {
+        "brief": true,
+        "price_move": true,
+        "category": "macro",
+        "confidence": 0.91,
+        "verdict": "keep",
+        "decided_by": "llama.cpp/unsloth/Qwen4-35B-A3B-GGUF:Q6_K_XL",
+        "decided_at": "2026-12-22T21:29:26.525Z",
+        "why": "brief=1.00 price_move=0.95",
+        "ambiguous": false
+      }
+    }
+  ],
+  "kind": "item",
+  "text": "Held steady while the Nasdaq fell on chip-export fears; the Broadcom US-manufacturing agreement and the India tariff exemption underpinned the stock.",
+  "order": 30,
+  "as_of": "22 Dec 16:00 ET",
+  "sources": [
+    {
+      "url": "https://finance.yahoo.com/quote/AAPL/"
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "schema": "mb/item@1",
+  "id": "snapshot",
+  "section": "stocks",
+  "kind": "context",
+  "text": "S&P 500 7,318.07, -0.42% on the day; the Nasdaq fell 1.1% and snapped a four-day rally as chip stocks sold off on the House-passed export-control bill. EUR/USD 1.0704. Xetra quotes as of 17:36 CET, US quotes as of the 16:00 ET close.",
+  "order": 10
+}

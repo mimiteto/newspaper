@@ -1,0 +1,87 @@
+{
+  "schema": "mb/item@1",
+  "id": "dfnd",
+  "section": "stocks",
+  "ticker": "DFND",
+  "name": "iShares Global Aerospace & Defence UCITS ETF USD (Acc)",
+  "listing": "Xetra",
+  "price": 8.69,
+  "currency": "EUR",
+  "change_abs": -0.02,
+  "change_pct_1d": -0.23,
+  "change_pct_5d": 1.57,
+  "news": [
+    {
+      "id": "rtx-germany-patriot",
+      "headline": "RTX unit wins $1.9 billion German Patriot fire-unit contract",
+      "summary": "Raytheon's contract for truck-mounted Patriot fire units for Germany deepens the fund's largest holding's European manufacturing footprint, tying future revenue to allied defense budgets and the NATO-wide Patriot interceptor program.",
+      "published": "2026-12-22",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/rtx-rtx-europe-defense-contracts-170820756.html",
+      "source": "Yahoo Finance",
+      "relevance": {
+        "brief": true,
+        "price_move": false,
+        "category": "strategic",
+        "confidence": 0.85,
+        "verdict": "keep",
+        "decided_by": "llama.cpp/unsloth/Qwen4-35B-A3B-GGUF:Q6_K_XL",
+        "decided_at": "2026-12-22T21:29:26.525Z",
+        "why": "brief=1.00 price_move=0.07",
+        "ambiguous": false
+      }
+    },
+    {
+      "id": "rtx-egypt-nasams",
+      "headline": "Raytheon lands $711.8 million in Egypt NASAMS and missile orders",
+      "summary": "Two US defense modifications — four NASAMS fire units for Egypt plus Rolling Airframe Missile equipment — add fully funded Foreign Military Sales work to RTX's backlog, the fund's top holding at 7.96%.",
+      "published": "2026-12-22",
+      "url": "https://www.gurufocus.com/news/9267171/rtx-unit-wins-7118m-in-egypt-nasams-missile-orders",
+      "source": "GuruFocus",
+      "relevance": {
+        "brief": true,
+        "price_move": false,
+        "category": "strategic",
+        "confidence": 0.82,
+        "verdict": "keep",
+        "decided_by": "llama.cpp/unsloth/Qwen4-35B-A3B-GGUF:Q6_K_XL",
+        "decided_at": "2026-12-22T21:29:26.525Z",
+        "why": "brief=1.00 price_move=0.09",
+        "ambiguous": false
+      }
+    },
+    {
+      "id": "rolls-royce-raynesway",
+      "headline": "Rolls-Royce signs MoD contract to expand Raynesway submarine site",
+      "summary": "The mid-December Ministry of Defence contract extends the Derby site building nuclear reactors for Royal Navy and Australian AUKUS submarines — the fund's third-largest holding converting defense demand into multi-year capital work.",
+      "published": "2026-12-22",
+      "url": "https://kalkinemedia.com/uk/stocks/bluechip/rolls-royce-lserr-rises-as-a-raynesway-submarine-site-contract-lands",
+      "source": "Kalkine Media",
+      "relevance": {
+        "brief": true,
+        "price_move": false,
+        "category": "strategic",
+        "confidence": 0.98,
+        "verdict": "keep",
+        "decided_by": "llama.cpp/unsloth/Qwen4-35B-A3B-GGUF:Q6_K_XL",
+        "decided_at": "2026-12-22T21:29:26.525Z",
+        "why": "brief=0.99 price_move=0.01",
+        "ambiguous": false
+      }
+    }
+  ],
+  "kind": "item",
+  "text": "Eased after Monday's defense rally — Japan's new security strategy had lifted Airbus, BAE and Rolls-Royce — even as RTX added a German Patriot contract and an Egypt NASAMS order to its book.",
+  "order": 120,
+  "as_of": "22 Dec 17:36 CET",
+  "sources": [
+    {
+      "url": "https://finance.yahoo.com/quote/5J50.DE/"
+    },
+    {
+      "url": "https://www.justetf.com/en/etf-profile.html?isin=IE000U9ODG19"
+    }
+  ],
+  "flags": [
+    "Quote is the Xetra line 5J50.DE (same ISIN IE000U9ODG19, same EUR close); the holding is at IBKR under exchange code SBF = Euronext Paris, traded in EUR."
+  ]
+}

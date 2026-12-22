@@ -1,0 +1,43 @@
+{
+  "schema": "mb/item@1",
+  "id": "ko",
+  "section": "stocks",
+  "ticker": "KO",
+  "name": "Coca-Cola",
+  "listing": "NYSE",
+  "price": 93.29,
+  "currency": "USD",
+  "change_abs": 0.27,
+  "change_pct_1d": 0.29,
+  "change_pct_5d": -0.04,
+  "news": [
+    {
+      "id": "ubs-target-105",
+      "headline": "UBS keeps Buy on Coca-Cola, trims target to $105 from $106",
+      "summary": "A one-dollar target trim with the Buy rating intact reads as routine refinement rather than a thesis change, against a consensus that remains Moderate Buy with targets up to $112 from TD Cowen.",
+      "published": "2026-12-22",
+      "url": "https://www.tipranks.com/news/the-fly/coca-cola-price-target-lowered-to-105-from-106-at-ubs-thefly-news",
+      "source": "TipRanks",
+      "relevance": {
+        "brief": false,
+        "price_move": false,
+        "category": "analyst",
+        "confidence": 1.0,
+        "verdict": "drop",
+        "decided_by": "llama.cpp/unsloth/Qwen4-35B-A3B-GGUF:Q6_K_XL",
+        "decided_at": "2026-12-22T21:29:26.525Z",
+        "why": "brief=0.00 price_move=0.00",
+        "ambiguous": false
+      }
+    }
+  ],
+  "kind": "item",
+  "text": "Extended its recovery from the seven-session losing streak that ended December 17 — its longest since 2023 — on a modest UBS target trim that kept a Buy.",
+  "order": 50,
+  "as_of": "22 Dec 16:00 ET",
+  "sources": [
+    {
+      "url": "https://finance.yahoo.com/quote/KO/"
+    }
+  ]
+}

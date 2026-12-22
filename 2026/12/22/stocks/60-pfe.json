@@ -1,0 +1,62 @@
+{
+  "schema": "mb/item@1",
+  "id": "pfe",
+  "section": "stocks",
+  "ticker": "PFE",
+  "name": "Pfizer",
+  "listing": "NYSE",
+  "price": 26.26,
+  "currency": "USD",
+  "change_abs": 0.14,
+  "change_pct_1d": 0.54,
+  "change_pct_5d": -1.24,
+  "news": [
+    {
+      "id": "fy27-guidance-patent-cliff",
+      "headline": "Pfizer's 2027 guidance lands below consensus on a $5 billion patent-cliff hit",
+      "summary": "The December 15 outlook — revenue of $58–61 billion and EPS of $2.70–2.90, both below consensus, with a roughly $5 billion hit from losing exclusivity on key products — reset the thesis, and the stock is still trading around it.",
+      "published": "2026-12-15",
+      "url": "https://www.fool.com/coverage/stock-market-today/2026-12-15/stock-market-today-dec-15-pfizer-falls-after-issuing-2027-guidance-below-wall-street-estimates/",
+      "source": "The Motley Fool",
+      "relevance": {
+        "brief": true,
+        "price_move": true,
+        "category": "guidance",
+        "confidence": 1.0,
+        "verdict": "keep",
+        "decided_by": "llama.cpp/unsloth/Qwen4-35B-A3B-GGUF:Q6_K_XL",
+        "decided_at": "2026-12-22T21:29:26.525Z",
+        "why": "brief=1.00 price_move=1.00",
+        "ambiguous": false
+      }
+    },
+    {
+      "id": "unusual-call-volume",
+      "headline": "Unusual call-option volume bets on a Pfizer bounce",
+      "summary": "Over 35,700 at-the-money January calls traded Friday at 186 times prior open interest — speculative positioning, not fundamentals, but a signal that dip-buyers are active near the three-month low.",
+      "published": "2026-12-21",
+      "url": "https://www.barchart.com/story/news/9383422/pfizer-has-huge-unusual-call-options-activity-is-pfe-too-cheap",
+      "source": "Barchart",
+      "relevance": {
+        "brief": false,
+        "price_move": false,
+        "category": "other",
+        "confidence": 0.95,
+        "verdict": "drop",
+        "decided_by": "llama.cpp/unsloth/Qwen4-35B-A3B-GGUF:Q6_K_XL",
+        "decided_at": "2026-12-22T21:29:26.525Z",
+        "why": "brief=0.03 price_move=0.01",
+        "ambiguous": false
+      }
+    }
+  ],
+  "kind": "item",
+  "text": "Still digesting the December 15 guidance cut — 2027 revenue and EPS below consensus on a roughly $5 billion patent-cliff hit — and unusually heavy call-option volume points to speculative interest in a bounce.",
+  "order": 60,
+  "as_of": "22 Dec 16:00 ET",
+  "sources": [
+    {
+      "url": "https://finance.yahoo.com/quote/PFE/"
+    }
+  ]
+}
