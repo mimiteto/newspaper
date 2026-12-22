@@ -58,7 +58,13 @@ publish time instead of silently dropping a citation:
 Per-section extras: `weather` → `metric`, `provider`;
 `bulgarian-finances` → `topic`, `bill`, `effective_date`, `amount`;
 `stocks` → `ticker`, `name`, `listing`, `currency`, `price`, `change_abs`,
-`change_pct_1d|5d|1m`, `holdings[]`, `news[]`.
+`change_pct_1d|5d|1m`, `holdings[]`, `news[]`, `move_why`.
+
+`stocks.move_why` is the drafter's own one-or-two-sentence read on *why* the
+line moved — the reason for the numbers above it, never a restatement of them.
+It renders in the same paragraph, right after the price clause and before
+`text`, and it carries no category tag or source link: those belong to
+`news[]`, where the decisions API vouched for them.
 
 `stocks.holdings[]` renders the ETF top-5 list; `stocks.news[]` is the unit the
 relevance classifier judges:

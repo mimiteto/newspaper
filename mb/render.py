@@ -211,7 +211,11 @@ def render_item(item: Item) -> list[str]:
         # Drop the prose's own full stop so the stamp does not become "°C. (as of …)".
         body = f"{body.rstrip('.')} (as of {item.as_of})" if body else f"as of {item.as_of}"
 
-    chunks = [chunk for chunk in (lead, body) if chunk]
+    # `move_why` (stocks) is the drafter's own read on why the line moved: it
+    # renders in the same paragraph, right after the price clause, before any
+    # `text` — and never in place of it.
+    move_why = str(item.data.get("move_why") or "").strip()
+    chunks = [chunk for chunk in (lead, move_why, body) if chunk]
     if not chunks:
         return []
     sentence = _sentence(chunks)
