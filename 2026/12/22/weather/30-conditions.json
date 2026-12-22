@@ -1,0 +1,16 @@
+{
+  "schema": "mb/item@1",
+  "id": "conditions",
+  "section": "weather",
+  "provider": "open-meteo",
+  "kind": "item",
+  "label": "Conditions",
+  "text": "Light rain in the first hours of the day (0.3 mm by 01:00), then overcast; at 23:00 it is 4.9 °C with 93% humidity and a light 5.4 km/h wind.",
+  "order": 30,
+  "as_of": "23:00 local",
+  "sources": [
+    {
+      "url": "https://api.open-meteo.com/v1/forecast?latitude=42.7382&longitude=23.5975&daily=temperature_2m_max,temperature_2m_min,precipitation_sum,precipitation_probability_max,sunrise,sunset,uv_index_max,weather_code&hourly=precipitation,precipitation_probability&current=temperature_2m,apparent_temperature,weather_code,wind_speed_10m,relative_humidity_2m&timezone=Europe%2FSofia&forecast_days=2"
+    }
+  ]
+}

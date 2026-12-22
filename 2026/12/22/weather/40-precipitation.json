@@ -1,0 +1,19 @@
+{
+  "schema": "mb/item@1",
+  "id": "precipitation",
+  "section": "weather",
+  "provider": "open-meteo",
+  "kind": "item",
+  "label": "Precipitation",
+  "text": "Only 0.3 mm today, all of it by 01:00 on a 75% overnight probability; tomorrow is cooler (high 8.2 °C / low 3.7 °C) with 0.6 mm expected, falling late in the evening (0.3 mm at 22:00 and 23:00 as probability climbs to 33%).",
+  "order": 40,
+  "as_of": "23:00 local",
+  "sources": [
+    {
+      "url": "https://api.open-meteo.com/v1/forecast?latitude=42.7382&longitude=23.5975&daily=temperature_2m_max,temperature_2m_min,precipitation_sum,precipitation_probability_max,sunrise,sunset,uv_index_max,weather_code&hourly=precipitation,precipitation_probability&current=temperature_2m,apparent_temperature,weather_code,wind_speed_10m,relative_humidity_2m&timezone=Europe%2FSofia&forecast_days=2"
+    }
+  ],
+  "flags": [
+    "Tomorrow's 0.6 mm is a single-provider signal: open-meteo daily code 61 versus wttr.in 0.0 mm in every hourly slot."
+  ]
+}
