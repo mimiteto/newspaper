@@ -1,0 +1,18 @@
+{
+  "schema": "mb/item@1",
+  "id": "meal-vouchers",
+  "section": "bulgarian-finances",
+  "topic": "Extra",
+  "amount": 200,
+  "effective_date": "2027-01-01",
+  "kind": "item",
+  "label": "Ваучери за храна до 200 евро на месец от 2027 г.",
+  "text": "Годишната квота за електронни ваучери за храна е 1,5 млрд. евро, а максималната месечна стойност нараства до 200 евро — до 102,26 евро не се облагат, върху горната част се начислява 7% данък.",
+  "order": 60,
+  "as_of": "22 Dec 2026",
+  "sources": [
+    {
+      "url": "https://www.bgnes.bg/darjaven-vestnik-obnarodva-byudjet-2027-g"
+    }
+  ]
+}

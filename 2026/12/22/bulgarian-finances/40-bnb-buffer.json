@@ -1,0 +1,22 @@
+{
+  "schema": "mb/item@1",
+  "id": "bnb-buffer",
+  "section": "bulgarian-finances",
+  "topic": "Extra",
+  "kind": "item",
+  "label": "БНБ: антицикличният капиталов буфер 2,5% от 2028 г.",
+  "text": "БНБ повиши антицикличния капиталов буфер с 0,25 процентни пункта до 2,5% (от първото тримесечие на 2028 г.) заради трайно високата кредитна динамика — съотношението кредит/БВП е 78,3% към края на третото тримесечие, а комбинираното изискване достига най-високото си приложимо ниво от 8,5% в еврозоната.",
+  "order": 40,
+  "as_of": "22 Dec 2026",
+  "sources": [
+    {
+      "url": "https://www.bta.bg/bg/news/economy/1272553-bnb-povishi-nivoto-na-antitsiklichniya-kapitalov-bufer-do-2-5-na-sto"
+    },
+    {
+      "url": "https://www.investor.bg/a/539-banki-i-zastrahovateli/441381-bnb-povishava-nivoto-na-antitsiklichniya-bufer-na-25-prez-parvoto-trimesechie-na-2028-g"
+    }
+  ],
+  "flags": [
+    "По БТА нивото 2,25% се прилага от 1 април 2027 г.; рекалибрираните ипотечни стандарти (макс. 80% LTV и 45% DTI) влизат от 1 февруари 2027 г. съгласно решение на УС на БНБ от 7 декември 2026 г."
+  ]
+}

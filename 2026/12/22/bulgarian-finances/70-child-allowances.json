@@ -1,0 +1,21 @@
+{
+  "schema": "mb/item@1",
+  "id": "child-allowances",
+  "section": "bulgarian-finances",
+  "topic": "Extra",
+  "amount": 30,
+  "effective_date": "2027-01-01",
+  "kind": "item",
+  "label": "Детски добавки 30/65/100/105 евро от 2027 г.",
+  "text": "Месечните помощи за отглеждане на дете стават 30 евро за едно дете (от 25,57), 65 за две, 100 за три и 105 за четири, с по 15 евро за всяко следващо; пълният размер се полага при средномесечен доход до 450 евро на член от семейството и 80% при 450,01–500 евро.",
+  "order": 70,
+  "as_of": "22 Dec 2026",
+  "sources": [
+    {
+      "url": "https://www.bgnes.bg/darjaven-vestnik-obnarodva-byudjet-2027-g"
+    },
+    {
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=248496"
+    }
+  ]
+}
