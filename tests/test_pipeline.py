@@ -350,6 +350,44 @@ class RenderTests(RepoTestCase):
         self.assertEqual(body, "# Weather — Novi Iskar, 22 Nov 2026\n")
 
 
+class MoveWhyTests(RepoTestCase):
+    """`move_why` is the drafter's own read on why a line moved: it renders in
+    the same paragraph, right after the price clause and before `text`, and
+    never replaces it."""
+
+    def setUp(self) -> None:
+        super().setUp()
+        draft = {"section": "stocks", "items": [
+            {"id": "sapse", "ticker": "SAPSE", "name": "SAP SE", "listing": "Xetra",
+             "currency": "EUR", "price": 183.68, "change_pct_1d": -1.79,
+             "as_of": "20 Nov 17:36 CET",
+             "move_why": "Sold off with European software after Adobe's guidance.",
+             "text": "The cloud backlog grew 28%.",
+             "sources": ["https://finance.yahoo.com/quote/SAP.DE/"]},
+            {"id": "aapl", "ticker": "AAPL", "name": "Apple", "listing": "NASDAQ",
+             "currency": "USD", "price": 341.54, "change_pct_1d": -0.12,
+             "as_of": "20 Nov 16:00 ET", "text": "Held steady while the tape sold off."},
+        ]}
+        run_mb("--repo", str(self.repo), "ingest", "--date", DATE, "--file", self.write_draft(draft, "mw.json"))
+        self.assertEqual(run_mb("--repo", str(self.repo), "render", "--date", DATE, "--write"), 0)
+        self.lines = (self.repo / "2026/11/22" / "stocks.md").read_text(encoding="utf-8").splitlines()
+
+    def test_move_why_sits_between_the_price_clause_and_text(self):
+        line = next(row for row in self.lines if row.startswith("**SAPSE.**"))
+        self.assertIn("€183.68 on Xetra, −1.79% 1d, as of 20 Nov 17:36 CET.", line)
+        self.assertIn("Sold off with European software after Adobe's guidance.", line)
+        self.assertIn("The cloud backlog grew 28%.", line)
+        self.assertLess(line.index("CET."), line.index("Sold off"))
+        self.assertLess(line.index("Sold off"), line.index("The cloud backlog"))
+
+    def test_an_item_without_move_why_renders_as_before(self):
+        line = next(row for row in self.lines if row.startswith("**AAPL.**"))
+        self.assertEqual(
+            line,
+            "**AAPL.** $341.54 on NASDAQ, −0.12% 1d, as of 20 Nov 16:00 ET. Held steady while the tape sold off.",
+        )
+
+
 class MetaStampTests(RepoTestCase):
     """meta.json is written by three lanes, so filling it in must be careful.
 
