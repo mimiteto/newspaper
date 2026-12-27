@@ -1,0 +1,19 @@
+{
+  "schema": "mb/item@1",
+  "id": "precipitation",
+  "section": "weather",
+  "provider": "open-meteo",
+  "kind": "item",
+  "label": "Precipitation",
+  "text": "No precipitation today, 0.00 mm, max probability 5%; tomorrow 0.10 mm with 10% probability.",
+  "order": 40,
+  "as_of": "19:15 local",
+  "sources": [
+    {
+      "url": "https://api.open-meteo.com/v1/forecast?latitude=42.7382&longitude=23.5975&daily=precipitation_sum,precipitation_probability_max&timezone=Europe%2FSofia"
+    }
+  ],
+  "flags": [
+    "wttr.in indicates chance of freezing rain/snow in hourly slots but 0.0 mm reported."
+  ]
+}

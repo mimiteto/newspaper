@@ -1,0 +1,16 @@
+{
+  "schema": "mb/item@1",
+  "id": "conditions",
+  "section": "weather",
+  "provider": "open-meteo",
+  "kind": "item",
+  "label": "Conditions",
+  "text": "Partly cloudy with smoky haze, humidity 90% at 19:15, wind 1.8 km/h.",
+  "order": 30,
+  "as_of": "19:15 local",
+  "sources": [
+    {
+      "url": "https://api.open-meteo.com/v1/forecast?latitude=42.7382&longitude=23.5975&current=temperature_2m,relative_humidity_2m,wind_speed_10m,weather_code&timezone=Europe%2FSofia"
+    }
+  ]
+}
