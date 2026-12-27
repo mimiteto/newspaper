@@ -1,0 +1,109 @@
+{
+  "schema": "mb/item@1",
+  "id": "dfnd",
+  "section": "stocks",
+  "ticker": "5J50.DE",
+  "name": "iShares Global Aerospace & Defence UCITS ETF USD (Acc)",
+  "listing": "Xetra",
+  "price": 8.81,
+  "currency": "EUR",
+  "change_abs": 0.12,
+  "change_pct_1d": 1.35,
+  "move_why": "Rallied with defence names on year-end inflows.",
+  "holdings": [
+    {
+      "rank": 1,
+      "name": "GE Aerospace",
+      "weight_pct": 8.09,
+      "as_of": "2026-12-27"
+    },
+    {
+      "rank": 2,
+      "name": "RTX Corp",
+      "weight_pct": 7.97,
+      "as_of": "2026-12-27"
+    },
+    {
+      "rank": 3,
+      "name": "Rolls-Royce Holdings PLC",
+      "weight_pct": 6.94,
+      "as_of": "2026-12-27"
+    },
+    {
+      "rank": 4,
+      "name": "Boeing Co",
+      "weight_pct": 6.55,
+      "as_of": "2026-12-27"
+    },
+    {
+      "rank": 5,
+      "name": "Airbus SE",
+      "weight_pct": 6.3,
+      "as_of": "2026-12-27"
+    }
+  ],
+  "news": [
+    {
+      "id": "news-7f695c4d4c",
+      "headline": "Forget the Charts: These 3 Drone Stocks Are Quietly Growing by Double Digits",
+      "published": "2026-12-26",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/forget-charts-3-drone-stocks-134000740.html",
+      "source": "MarketBeat",
+      "relevance": {
+        "brief": false,
+        "price_move": false,
+        "category": "stale",
+        "confidence": 0.45,
+        "verdict": "drop",
+        "decided_by": "llama.cpp/unsloth/Muse-Glimmer-30B-GGUF:Q8_K_XL,llama.cpp/unsloth/gemma-4-31B-it-GGUF:Q6_K_XL,llama.cpp/unsloth/Qwen4-35B-A3B-GGUF:Q6_K_XL",
+        "decided_at": "2026-12-27T17:42:56.084Z",
+        "why": "brief=0.26 price_move=0.27",
+        "ambiguous": false
+      }
+    },
+    {
+      "id": "news-1600b76db3",
+      "headline": "Position Exited in Kratos Defense (KTOS) Amid Heavy Reinvestment and Delayed Cash Flow Conversion",
+      "published": "2026-12-25",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/position-exited-kratos-defense-ktos-141729336.html",
+      "source": "Insider Monkey",
+      "relevance": {
+        "brief": false,
+        "price_move": false,
+        "category": "analyst",
+        "confidence": 0.33,
+        "verdict": "drop",
+        "decided_by": "llama.cpp/unsloth/Muse-Glimmer-30B-GGUF:Q8_K_XL,llama.cpp/unsloth/gemma-4-31B-it-GGUF:Q6_K_XL,llama.cpp/unsloth/Qwen4-35B-A3B-GGUF:Q6_K_XL",
+        "decided_at": "2026-12-27T17:42:56.084Z",
+        "why": "brief=0.33 price_move=0.30",
+        "ambiguous": true
+      }
+    },
+    {
+      "id": "news-86663f3083",
+      "headline": "3 Defense Stocks Retail Investors Are Watching After New AI Chip Export Controls",
+      "published": "2026-12-24",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/3-defense-stocks-retail-investors-221126055.html",
+      "source": "Simply Wall St.",
+      "relevance": {
+        "brief": false,
+        "price_move": false,
+        "category": "analyst",
+        "confidence": 0.36,
+        "verdict": "drop",
+        "decided_by": "llama.cpp/unsloth/Muse-Glimmer-30B-GGUF:Q8_K_XL,llama.cpp/unsloth/gemma-4-31B-it-GGUF:Q6_K_XL,llama.cpp/unsloth/Qwen4-35B-A3B-GGUF:Q6_K_XL",
+        "decided_at": "2026-12-27T17:42:56.084Z",
+        "why": "brief=0.32 price_move=0.31",
+        "ambiguous": false
+      }
+    }
+  ],
+  "kind": "item",
+  "order": 120,
+  "as_of": "2026-12-23",
+  "sources": [
+    {
+      "url": "https://finance.yahoo.com/quote/5J50.DE"
+    }
+  ]
+}

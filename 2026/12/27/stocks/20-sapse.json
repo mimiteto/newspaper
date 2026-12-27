@@ -1,0 +1,61 @@
+{
+  "schema": "mb/item@1",
+  "id": "sapse",
+  "section": "stocks",
+  "ticker": "SAP.DE",
+  "name": "SAP SE",
+  "listing": "Xetra",
+  "price": 189.72,
+  "currency": "EUR",
+  "change_abs": 2.24,
+  "change_pct_1d": 1.19,
+  "move_why": "Rallied with European software after a week of year-end buying.",
+  "news": [
+    {
+      "id": "news-e6a5a17614",
+      "headline": "SAP enters exclusive talks to acquire AI planning company Pigment",
+      "summary": "SAP is in exclusive talks to acquire Pigment to boost AI planning capabilities.",
+      "published": "2026-12-23",
+      "url": "https://finance.yahoo.com/news/sap-enters-exclusive-talks-acquire-082829260.html",
+      "source": "Verdict",
+      "relevance": {
+        "brief": false,
+        "price_move": false,
+        "category": "analyst",
+        "confidence": 0.27,
+        "verdict": "drop",
+        "decided_by": "llama.cpp/unsloth/Muse-Glimmer-30B-GGUF:Q8_K_XL,llama.cpp/unsloth/gemma-4-31B-it-GGUF:Q6_K_XL,llama.cpp/unsloth/Qwen4-35B-A3B-GGUF:Q6_K_XL",
+        "decided_at": "2026-12-27T17:42:56.084Z",
+        "why": "brief=0.36 price_move=0.35",
+        "ambiguous": true
+      }
+    },
+    {
+      "id": "news-5074c50561",
+      "headline": "SAP sets out to boost AI capabilities with Pigment acquisition",
+      "summary": "SAP aims to strengthen AI capabilities via Pigment acquisition.",
+      "published": "2026-12-22",
+      "url": "https://finance.yahoo.com/technology/ai/articles/sap-sets-boost-ai-capabilities-200146954.html",
+      "source": "CIO Dive",
+      "relevance": {
+        "brief": false,
+        "price_move": false,
+        "category": "analyst",
+        "confidence": 0.31,
+        "verdict": "drop",
+        "decided_by": "llama.cpp/unsloth/Muse-Glimmer-30B-GGUF:Q8_K_XL,llama.cpp/unsloth/gemma-4-31B-it-GGUF:Q6_K_XL,llama.cpp/unsloth/Qwen4-35B-A3B-GGUF:Q6_K_XL",
+        "decided_at": "2026-12-27T17:42:56.084Z",
+        "why": "brief=0.33 price_move=0.35",
+        "ambiguous": true
+      }
+    }
+  ],
+  "kind": "item",
+  "order": 20,
+  "as_of": "2026-12-23",
+  "sources": [
+    {
+      "url": "https://finance.yahoo.com/quote/SAP.DE"
+    }
+  ]
+}

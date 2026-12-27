@@ -1,0 +1,78 @@
+{
+  "schema": "mb/item@1",
+  "id": "msft",
+  "section": "stocks",
+  "ticker": "MSFT",
+  "name": "Microsoft Corp.",
+  "listing": "NASDAQ",
+  "price": 466.63,
+  "currency": "USD",
+  "change_abs": 6.42,
+  "change_pct_1d": 1.4,
+  "move_why": "Benefited from defensive bid into year-end.",
+  "news": [
+    {
+      "id": "news-948030fba5",
+      "headline": "Vodafone cyber attack: What to do if your personal data is stolen by hackers",
+      "summary": "Cyber attacks are becoming a regular occurrence – here’s some expert advice on what to do if your data is affected",
+      "published": "2026-12-27",
+      "url": "https://www.independent.co.uk/tech/vodafone-cyber-attack-data-breach-email-b3108844.html?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "relevance": {
+        "brief": false,
+        "price_move": false,
+        "category": "analyst",
+        "confidence": 0.3,
+        "verdict": "drop",
+        "decided_by": "llama.cpp/unsloth/Muse-Glimmer-30B-GGUF:Q8_K_XL,llama.cpp/unsloth/gemma-4-31B-it-GGUF:Q6_K_XL,llama.cpp/unsloth/Qwen4-35B-A3B-GGUF:Q6_K_XL",
+        "decided_at": "2026-12-27T17:42:56.084Z",
+        "why": "brief=0.35 price_move=0.33",
+        "ambiguous": true
+      }
+    },
+    {
+      "id": "news-c8ebeb1ec6",
+      "headline": "“It’s Time to Move On” From the Magnificent 7, per Steve Sosnick. So Where Does That Leave Nvidia?",
+      "published": "2026-12-27",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/time-move-magnificent-7-per-163644340.html",
+      "source": "TIKR",
+      "relevance": {
+        "brief": false,
+        "price_move": false,
+        "category": "analyst",
+        "confidence": 0.41,
+        "verdict": "drop",
+        "decided_by": "llama.cpp/unsloth/Muse-Glimmer-30B-GGUF:Q8_K_XL,llama.cpp/unsloth/gemma-4-31B-it-GGUF:Q6_K_XL,llama.cpp/unsloth/Qwen4-35B-A3B-GGUF:Q6_K_XL",
+        "decided_at": "2026-12-27T17:42:56.084Z",
+        "why": "brief=0.29 price_move=0.29",
+        "ambiguous": false
+      }
+    },
+    {
+      "id": "news-7bc3b40a81",
+      "headline": "Jim Cramer: “The Domestic Users of Semiconductors Are the Winners.” That’s Good News for Meta and Microsoft",
+      "published": "2026-12-27",
+      "url": "https://finance.yahoo.com/technology/articles/jim-cramer-domestic-users-semiconductors-160723542.html",
+      "source": "TIKR",
+      "relevance": {
+        "brief": false,
+        "price_move": false,
+        "category": "analyst",
+        "confidence": 0.46,
+        "verdict": "drop",
+        "decided_by": "llama.cpp/unsloth/Muse-Glimmer-30B-GGUF:Q8_K_XL,llama.cpp/unsloth/gemma-4-31B-it-GGUF:Q6_K_XL,llama.cpp/unsloth/Qwen4-35B-A3B-GGUF:Q6_K_XL",
+        "decided_at": "2026-12-27T17:42:56.084Z",
+        "why": "brief=0.27 price_move=0.27",
+        "ambiguous": false
+      }
+    }
+  ],
+  "kind": "item",
+  "order": 40,
+  "as_of": "2026-12-24",
+  "sources": [
+    {
+      "url": "https://finance.yahoo.com/quote/MSFT"
+    }
+  ]
+}

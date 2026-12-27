@@ -1,0 +1,59 @@
+{
+  "schema": "mb/item@1",
+  "id": "lyp6",
+  "section": "stocks",
+  "ticker": "LYP6.DE",
+  "name": "Amundi Core Stoxx Europe 600 UCITS ETF Acc",
+  "listing": "Xetra",
+  "price": 325.4,
+  "currency": "EUR",
+  "change_abs": 3.05,
+  "change_pct_1d": 0.95,
+  "move_why": "Rallied with European equities on year-end positioning.",
+  "news": [
+    {
+      "id": "news-f1a08b3fa9",
+      "headline": "European Equities Rise in Thursday Trading; Altria, Japan Tobacco Extend Deadline for Imperial Brands Bid",
+      "published": "2026-12-24",
+      "url": "https://finance.yahoo.com/markets/world-indices/articles/european-equities-rise-thursday-trading-145910646.html",
+      "source": "MT Newswires",
+      "relevance": {
+        "brief": false,
+        "price_move": false,
+        "category": "stale",
+        "confidence": 0.28,
+        "verdict": "drop",
+        "decided_by": "llama.cpp/unsloth/Muse-Glimmer-30B-GGUF:Q8_K_XL,llama.cpp/unsloth/gemma-4-31B-it-GGUF:Q6_K_XL,llama.cpp/unsloth/Qwen4-35B-A3B-GGUF:Q6_K_XL",
+        "decided_at": "2026-12-27T17:42:56.084Z",
+        "why": "brief=0.36 price_move=0.32",
+        "ambiguous": true
+      }
+    },
+    {
+      "id": "news-03f8c22e9b",
+      "headline": "European shares scale five-week peak in Christmas Eve rally",
+      "published": "2026-12-24",
+      "url": "https://finance.yahoo.com/markets/world-indices/articles/european-shares-gain-us-china-083239958.html",
+      "source": "Reuters",
+      "relevance": {
+        "brief": false,
+        "price_move": false,
+        "category": "analyst",
+        "confidence": 0.34,
+        "verdict": "drop",
+        "decided_by": "llama.cpp/unsloth/Muse-Glimmer-30B-GGUF:Q8_K_XL,llama.cpp/unsloth/gemma-4-31B-it-GGUF:Q6_K_XL,llama.cpp/unsloth/Qwen4-35B-A3B-GGUF:Q6_K_XL",
+        "decided_at": "2026-12-27T17:42:56.084Z",
+        "why": "brief=0.33 price_move=0.33",
+        "ambiguous": true
+      }
+    }
+  ],
+  "kind": "item",
+  "order": 100,
+  "as_of": "2026-12-23",
+  "sources": [
+    {
+      "url": "https://finance.yahoo.com/quote/LYP6.DE"
+    }
+  ]
+}

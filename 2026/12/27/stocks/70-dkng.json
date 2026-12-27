@@ -1,0 +1,61 @@
+{
+  "schema": "mb/item@1",
+  "id": "dkng",
+  "section": "stocks",
+  "ticker": "DKNG",
+  "name": "DraftKings Inc.",
+  "listing": "NASDAQ",
+  "price": 17.7,
+  "currency": "USD",
+  "change_abs": 0.45,
+  "change_pct_1d": 2.61,
+  "move_why": "Outperformed on year-end speculative flows.",
+  "news": [
+    {
+      "id": "news-cf6bade0ac",
+      "headline": "Wall Street Analysts Think DraftKings (DKNG) Is a Good Investment: Is It?",
+      "summary": "Based on the average brokerage recommendation (ABR), DraftKings (DKNG) should be added to one's portfolio.",
+      "published": "2026-12-25",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/wall-street-analysts-think-draftkings-133003234.html?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "relevance": {
+        "brief": false,
+        "price_move": false,
+        "category": "noise",
+        "confidence": 0.21,
+        "verdict": "drop",
+        "decided_by": "llama.cpp/unsloth/Muse-Glimmer-30B-GGUF:Q8_K_XL,llama.cpp/unsloth/gemma-4-31B-it-GGUF:Q6_K_XL,llama.cpp/unsloth/Qwen4-35B-A3B-GGUF:Q6_K_XL",
+        "decided_at": "2026-12-27T17:42:56.084Z",
+        "why": "brief=0.39 price_move=0.37",
+        "ambiguous": true
+      }
+    },
+    {
+      "id": "news-d4650d1e63",
+      "headline": "DraftKings (DKNG) Outpaces Stock Market Gains: What You Should Know",
+      "summary": "DraftKings (DKNG) closed at $17.7 in the latest trading session, marking a +2.61% move from the prior day.",
+      "published": "2026-12-24",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/draftkings-dkng-outpaces-stock-market-215003614.html?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "relevance": {
+        "brief": false,
+        "price_move": false,
+        "category": "analyst",
+        "confidence": 0.24,
+        "verdict": "drop",
+        "decided_by": "llama.cpp/unsloth/Muse-Glimmer-30B-GGUF:Q8_K_XL,llama.cpp/unsloth/gemma-4-31B-it-GGUF:Q6_K_XL,llama.cpp/unsloth/Qwen4-35B-A3B-GGUF:Q6_K_XL",
+        "decided_at": "2026-12-27T17:42:56.084Z",
+        "why": "brief=0.34 price_move=0.38",
+        "ambiguous": true
+      }
+    }
+  ],
+  "kind": "item",
+  "order": 70,
+  "as_of": "2026-12-24",
+  "sources": [
+    {
+      "url": "https://finance.yahoo.com/quote/DKNG"
+    }
+  ]
+}

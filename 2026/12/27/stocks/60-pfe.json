@@ -1,0 +1,61 @@
+{
+  "schema": "mb/item@1",
+  "id": "pfe",
+  "section": "stocks",
+  "ticker": "PFE",
+  "name": "Pfizer Inc.",
+  "listing": "NYSE",
+  "price": 26.71,
+  "currency": "USD",
+  "change_abs": 0.26,
+  "change_pct_1d": 0.98,
+  "move_why": "Rallied with healthcare ahead of year-end rebalancing.",
+  "news": [
+    {
+      "id": "news-f4e85a0364",
+      "headline": "Merck Just Raised Its Dividend but the Drug Behind Nearly Half Its Revenue Faces a 2028 Patent Cliff",
+      "summary": "Merck keeps handing shareholders bigger checks while its biggest moneymaker counts down to generic competition.",
+      "published": "2026-12-27",
+      "url": "https://247wallst.com/investing/2026/12/27/merck-just-raised-its-dividend-but-the-drug-behind-nearly-half-its-revenue-faces-a-2028-patent-cliff/?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "relevance": {
+        "brief": false,
+        "price_move": false,
+        "category": "analyst",
+        "confidence": 0.28,
+        "verdict": "drop",
+        "decided_by": "llama.cpp/unsloth/Muse-Glimmer-30B-GGUF:Q8_K_XL,llama.cpp/unsloth/gemma-4-31B-it-GGUF:Q6_K_XL,llama.cpp/unsloth/Qwen4-35B-A3B-GGUF:Q6_K_XL",
+        "decided_at": "2026-12-27T17:42:56.084Z",
+        "why": "brief=0.36 price_move=0.33",
+        "ambiguous": true
+      }
+    },
+    {
+      "id": "news-47320d7027",
+      "headline": "2 Beaten-Down Healthcare Stocks to Buy for 2027 and Beyond",
+      "summary": "Don’t overlook these companies because of recent obstacles.",
+      "published": "2026-12-27",
+      "url": "https://www.fool.com/investing/2026/12/26/2-beaten-down-healthcare-stocks-to-buy-for-2027-and-beyond/?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "relevance": {
+        "brief": false,
+        "price_move": false,
+        "category": "analyst",
+        "confidence": 0.39,
+        "verdict": "drop",
+        "decided_by": "llama.cpp/unsloth/Muse-Glimmer-30B-GGUF:Q8_K_XL,llama.cpp/unsloth/gemma-4-31B-it-GGUF:Q6_K_XL,llama.cpp/unsloth/Qwen4-35B-A3B-GGUF:Q6_K_XL",
+        "decided_at": "2026-12-27T17:42:56.084Z",
+        "why": "brief=0.31 price_move=0.25",
+        "ambiguous": false
+      }
+    }
+  ],
+  "kind": "item",
+  "order": 60,
+  "as_of": "2026-12-24",
+  "sources": [
+    {
+      "url": "https://finance.yahoo.com/quote/PFE"
+    }
+  ]
+}

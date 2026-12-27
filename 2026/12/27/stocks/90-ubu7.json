@@ -1,0 +1,53 @@
+{
+  "schema": "mb/item@1",
+  "id": "ubu7",
+  "section": "stocks",
+  "ticker": "UBU7.DE",
+  "name": "UBS Core MSCI World UCITS ETF USD (Dist)",
+  "listing": "Xetra",
+  "price": 110.67,
+  "currency": "EUR",
+  "change_abs": 0.79,
+  "change_pct_1d": 0.72,
+  "move_why": "Tracked the MSCI World with Apple and NVIDIA leading the weight.",
+  "holdings": [
+    {
+      "rank": 1,
+      "name": "Apple Inc",
+      "weight_pct": 5.94,
+      "as_of": "2026-12-27"
+    },
+    {
+      "rank": 2,
+      "name": "NVIDIA Corp",
+      "weight_pct": 4.01,
+      "as_of": "2026-12-27"
+    },
+    {
+      "rank": 3,
+      "name": "Microsoft Corp",
+      "weight_pct": 3.92,
+      "as_of": "2026-12-27"
+    },
+    {
+      "rank": 4,
+      "name": "Amazon.com Inc",
+      "weight_pct": 2.86,
+      "as_of": "2026-12-27"
+    },
+    {
+      "rank": 5,
+      "name": "Alphabet Inc Class A",
+      "weight_pct": 1.98,
+      "as_of": "2026-12-27"
+    }
+  ],
+  "kind": "item",
+  "order": 90,
+  "as_of": "2026-12-23",
+  "sources": [
+    {
+      "url": "https://finance.yahoo.com/quote/UBU7.DE"
+    }
+  ]
+}

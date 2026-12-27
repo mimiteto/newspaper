@@ -1,0 +1,61 @@
+{
+  "schema": "mb/item@1",
+  "id": "ko",
+  "section": "stocks",
+  "ticker": "KO",
+  "name": "The Coca-Cola Co.",
+  "listing": "NYSE",
+  "price": 94.07,
+  "currency": "USD",
+  "change_abs": 0.48,
+  "change_pct_1d": 0.51,
+  "move_why": "Held steady with defensive consumer staples.",
+  "news": [
+    {
+      "id": "news-7150b16d20",
+      "headline": "Bank of America Picks Top U.S. Consumer Staples Stocks for 2027",
+      "summary": "Investing.com -- Bank of America has named its top U.S. consumer staples stocks for 2027, as the sector trades at elevated valuations following strong outperformance in 2026.",
+      "published": "2026-12-27",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/bank-america-picks-top-u-165626159.html?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "relevance": {
+        "brief": false,
+        "price_move": false,
+        "category": "analyst",
+        "confidence": 0.42,
+        "verdict": "drop",
+        "decided_by": "llama.cpp/unsloth/Muse-Glimmer-30B-GGUF:Q8_K_XL,llama.cpp/unsloth/gemma-4-31B-it-GGUF:Q6_K_XL,llama.cpp/unsloth/Qwen4-35B-A3B-GGUF:Q6_K_XL",
+        "decided_at": "2026-12-27T17:42:56.084Z",
+        "why": "brief=0.29 price_move=0.29",
+        "ambiguous": false
+      }
+    },
+    {
+      "id": "news-5a8975c88f",
+      "headline": "“He Told Us About Coca-Cola And Egged Us On To Buy The Stock.” Ty Cobb’s Baseball Salary Never Topped $40,000, But When He Died In 1961, His Estate Was Worth An Estimated $11.78 Million, All Because Of Two Stocks",
+      "summary": "Ty Cobb gave his Tigers teammates a stock tip they were too poorly paid to use.",
+      "published": "2026-12-27",
+      "url": "https://247wallst.com/investing/2026/12/27/he-told-us-about-coca-cola-and-egged-us-on-to-buy-the-stock-ty-cobbs-baseball-salary-never-topped-40000-but-when-he-died-in-1961-his-estate-was-worth-an-estimated-11-78-million-all-becaus/?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "relevance": {
+        "brief": false,
+        "price_move": false,
+        "category": "analyst",
+        "confidence": 0.29,
+        "verdict": "drop",
+        "decided_by": "llama.cpp/unsloth/Muse-Glimmer-30B-GGUF:Q8_K_XL,llama.cpp/unsloth/gemma-4-31B-it-GGUF:Q6_K_XL,llama.cpp/unsloth/Qwen4-35B-A3B-GGUF:Q6_K_XL",
+        "decided_at": "2026-12-27T17:42:56.084Z",
+        "why": "brief=0.35 price_move=0.35",
+        "ambiguous": true
+      }
+    }
+  ],
+  "kind": "item",
+  "order": 50,
+  "as_of": "2026-12-24",
+  "sources": [
+    {
+      "url": "https://finance.yahoo.com/quote/KO"
+    }
+  ]
+}

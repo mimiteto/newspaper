@@ -1,0 +1,109 @@
+{
+  "schema": "mb/item@1",
+  "id": "vhyl",
+  "section": "stocks",
+  "ticker": "VHYL.L",
+  "name": "Vanguard FTSE All-World High Dividend Yield UCITS ETF USD (Dist)",
+  "listing": "London Stock Exchange",
+  "price": 69.91,
+  "currency": "GBP",
+  "change_abs": 0.23,
+  "change_pct_1d": 0.32,
+  "move_why": "Held up with high dividend names in defensive rotation.",
+  "holdings": [
+    {
+      "rank": 1,
+      "name": "JPMorgan Chase & Co",
+      "weight_pct": 2.0,
+      "as_of": "2026-12-27"
+    },
+    {
+      "rank": 2,
+      "name": "Samsung Electronics Co Ltd",
+      "weight_pct": 1.55,
+      "as_of": "2026-12-27"
+    },
+    {
+      "rank": 3,
+      "name": "ExxonMobil Holdings Corp",
+      "weight_pct": 1.54,
+      "as_of": "2026-12-27"
+    },
+    {
+      "rank": 4,
+      "name": "Johnson & Johnson",
+      "weight_pct": 1.52,
+      "as_of": "2026-12-27"
+    },
+    {
+      "rank": 5,
+      "name": "AbbVie Inc",
+      "weight_pct": 1.2,
+      "as_of": "2026-12-27"
+    }
+  ],
+  "news": [
+    {
+      "id": "news-2adb5afc81",
+      "headline": "My Top 3 Dividend ETFs for 2027 for Investors Who Want Effortless Passive Income",
+      "published": "2026-12-27",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/top-3-dividend-etfs-2027-100401501.html",
+      "source": "Motley Fool",
+      "relevance": {
+        "brief": false,
+        "price_move": false,
+        "category": "analyst",
+        "confidence": 0.25,
+        "verdict": "drop",
+        "decided_by": "llama.cpp/unsloth/Muse-Glimmer-30B-GGUF:Q8_K_XL,llama.cpp/unsloth/gemma-4-31B-it-GGUF:Q6_K_XL,llama.cpp/unsloth/Qwen4-35B-A3B-GGUF:Q6_K_XL",
+        "decided_at": "2026-12-27T17:42:56.084Z",
+        "why": "brief=0.38 price_move=0.32",
+        "ambiguous": true
+      }
+    },
+    {
+      "id": "news-0fdb46c89c",
+      "headline": "SCHD Doesn’t Own Apple or Nvidia. Fidelity’s High Dividend ETF Owns Both, Yields About 3% and Has Averaged Nearly 13% a Year Since 2016",
+      "published": "2026-12-26",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/schd-doesn-t-own-apple-173315905.html",
+      "source": "24/7 Wall St.",
+      "relevance": {
+        "brief": false,
+        "price_move": false,
+        "category": "analyst",
+        "confidence": 0.34,
+        "verdict": "drop",
+        "decided_by": "llama.cpp/unsloth/Muse-Glimmer-30B-GGUF:Q8_K_XL,llama.cpp/unsloth/gemma-4-31B-it-GGUF:Q6_K_XL,llama.cpp/unsloth/Qwen4-35B-A3B-GGUF:Q6_K_XL",
+        "decided_at": "2026-12-27T17:42:56.084Z",
+        "why": "brief=0.33 price_move=0.33",
+        "ambiguous": true
+      }
+    },
+    {
+      "id": "news-c46ccc33e3",
+      "headline": "How SCHD Could Turn a Roth IRA Into a Tax-Free Dividend Machine for Retirement",
+      "published": "2026-12-26",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/schd-could-turn-roth-ira-170301144.html",
+      "source": "24/7 Wall St.",
+      "relevance": {
+        "brief": false,
+        "price_move": false,
+        "category": "analyst",
+        "confidence": 0.29,
+        "verdict": "drop",
+        "decided_by": "llama.cpp/unsloth/Muse-Glimmer-30B-GGUF:Q8_K_XL,llama.cpp/unsloth/gemma-4-31B-it-GGUF:Q6_K_XL,llama.cpp/unsloth/Qwen4-35B-A3B-GGUF:Q6_K_XL",
+        "decided_at": "2026-12-27T17:42:56.084Z",
+        "why": "brief=0.36 price_move=0.35",
+        "ambiguous": true
+      }
+    }
+  ],
+  "kind": "item",
+  "order": 110,
+  "as_of": "2026-12-24",
+  "sources": [
+    {
+      "url": "https://finance.yahoo.com/quote/VHYL.L"
+    }
+  ]
+}

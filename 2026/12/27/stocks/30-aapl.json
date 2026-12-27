@@ -1,0 +1,99 @@
+{
+  "schema": "mb/item@1",
+  "id": "aapl",
+  "section": "stocks",
+  "ticker": "AAPL",
+  "name": "Apple Inc.",
+  "listing": "NASDAQ",
+  "price": 345.67,
+  "currency": "USD",
+  "change_abs": 3.24,
+  "change_pct_1d": 0.95,
+  "move_why": "Held up with tech as investors positioned for year-end flows.",
+  "news": [
+    {
+      "id": "news-2120fe2611",
+      "headline": "The Best \"Magnificent Seven\" Stocks to Buy With $1,000 Right Now",
+      "summary": "Three companies that start with the same letter were highly profitable long before generative AI took off.",
+      "published": "2026-12-27",
+      "url": "https://www.fool.com/investing/2026/12/27/the-best-magnificent-seven-stocks-to-buy-with-1000-right-now/?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "relevance": {
+        "brief": false,
+        "price_move": false,
+        "category": "analyst",
+        "confidence": 0.22,
+        "verdict": "drop",
+        "decided_by": "llama.cpp/unsloth/Muse-Glimmer-30B-GGUF:Q8_K_XL,llama.cpp/unsloth/gemma-4-31B-it-GGUF:Q6_K_XL,llama.cpp/unsloth/Qwen4-35B-A3B-GGUF:Q6_K_XL",
+        "decided_at": "2026-12-27T17:42:56.084Z",
+        "why": "brief=0.39 price_move=0.32",
+        "ambiguous": true
+      }
+    },
+    {
+      "id": "news-05b98203bd",
+      "headline": "Apple Is Up 27.5% in 2026. Its January Report Must Show the Memory Squeeze Is Peaking",
+      "summary": "Key Takeaways Apple shares are up 27.5% in 2026 heading into the final trading days, while memory supplier Micron has gained 141%.",
+      "published": "2026-12-27",
+      "url": "https://www.tikr.com/blog/apple-is-up-27-5-in-2026-its-january-report-must-show-the-memory-squeeze-is-peaking?ref=yahoofinance&tlnk=yf-261227-2f3gfjrr&.tsrc=rss",
+      "source": "Yahoo Finance",
+      "relevance": {
+        "brief": false,
+        "price_move": false,
+        "category": "analyst",
+        "confidence": 0.3,
+        "verdict": "drop",
+        "decided_by": "llama.cpp/unsloth/Muse-Glimmer-30B-GGUF:Q8_K_XL,llama.cpp/unsloth/gemma-4-31B-it-GGUF:Q6_K_XL,llama.cpp/unsloth/Qwen4-35B-A3B-GGUF:Q6_K_XL",
+        "decided_at": "2026-12-27T17:42:56.084Z",
+        "why": "brief=0.29 price_move=0.35",
+        "ambiguous": true
+      }
+    },
+    {
+      "id": "news-6fa7552b44",
+      "headline": "“It’s Time to Move On” From the Magnificent 7, per Steve Sosnick. So Where Does That Leave Nvidia?",
+      "summary": "Key Takeaways Steve Sosnick says the Magnificent 7 idea has run its course, with only three of the seven up this year.",
+      "published": "2026-12-27",
+      "url": "https://www.tikr.com/blog/its-time-to-move-on-from-the-magnificent-7-per-steve-sosnick-so-where-does-that-leave-nvidia?ref=yahoofinance&tlnk=yf-261227-2hhx4j86&.tsrc=rss",
+      "source": "Yahoo Finance",
+      "relevance": {
+        "brief": false,
+        "price_move": false,
+        "category": "analyst",
+        "confidence": 0.3,
+        "verdict": "drop",
+        "decided_by": "llama.cpp/unsloth/Muse-Glimmer-30B-GGUF:Q8_K_XL,llama.cpp/unsloth/gemma-4-31B-it-GGUF:Q6_K_XL,llama.cpp/unsloth/Qwen4-35B-A3B-GGUF:Q6_K_XL",
+        "decided_at": "2026-12-27T17:42:56.084Z",
+        "why": "brief=0.30 price_move=0.35",
+        "ambiguous": true
+      }
+    },
+    {
+      "id": "news-aee7efe32c",
+      "headline": "Not Apple. Not Nvidia. This Could Be 2027’s Biggest Stock Winner",
+      "summary": "Marvell sank more than 50% from its summer peak, yet analysts keep raising earnings estimates.",
+      "published": "2026-12-27",
+      "url": "https://247wallst.com/investing/2026/12/27/not-apple-not-nvidia-this-could-be-2027s-biggest-stock-winner/?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "relevance": {
+        "brief": false,
+        "price_move": false,
+        "category": "analyst",
+        "confidence": 0.34,
+        "verdict": "drop",
+        "decided_by": "llama.cpp/unsloth/Muse-Glimmer-30B-GGUF:Q8_K_XL,llama.cpp/unsloth/gemma-4-31B-it-GGUF:Q6_K_XL,llama.cpp/unsloth/Qwen4-35B-A3B-GGUF:Q6_K_XL",
+        "decided_at": "2026-12-27T17:42:56.084Z",
+        "why": "brief=0.33 price_move=0.31",
+        "ambiguous": true
+      }
+    }
+  ],
+  "kind": "item",
+  "order": 30,
+  "as_of": "2026-12-24",
+  "sources": [
+    {
+      "url": "https://finance.yahoo.com/quote/AAPL"
+    }
+  ]
+}
