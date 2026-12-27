@@ -1,0 +1,8 @@
+{
+  "schema": "mb/item@1",
+  "id": "no-news",
+  "section": "bulgarian-finances",
+  "kind": "context",
+  "text": "No ДДС/МРЗ/Кодекс на труда/ЗЧРБ amendment appeared in the 26–27 Dec 2026 window.",
+  "order": 10
+}
