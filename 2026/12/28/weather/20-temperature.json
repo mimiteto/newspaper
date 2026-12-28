@@ -1,0 +1,23 @@
+{
+  "schema": "mb/item@1",
+  "id": "temperature",
+  "section": "weather",
+  "metric": "air_temperature",
+  "provider": "open-meteo",
+  "kind": "item",
+  "label": "Temperature today",
+  "text": "High 3.3 °C / low 0.1 °C, 1.8 °C (feels like -2.4 °C) at 21:45, peak in the 14:00–16:00 hours, with apparent temperatures bottoming at -3.3 °C overnight.",
+  "order": 20,
+  "as_of": "21:45 local",
+  "sources": [
+    {
+      "url": "https://api.open-meteo.com/v1/forecast?latitude=42.7382&longitude=23.5975&daily=temperature_2m_max,temperature_2m_min,apparent_temperature_max,apparent_temperature_min&timezone=Europe%2FSofia"
+    },
+    {
+      "url": "https://wttr.in/42.7382,23.5975?format=j1"
+    }
+  ],
+  "flags": [
+    "Today's high 3.3 °C (open-meteo) vs 5 °C (wttr.in) and low 0.1 °C vs -1 °C; wttr.in resolved Novi Iskar to 42.814, 23.358, west of the 42.7382, 23.5975 point used for open-meteo."
+  ]
+}

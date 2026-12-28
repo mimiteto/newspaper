@@ -1,0 +1,16 @@
+{
+  "schema": "mb/item@1",
+  "id": "conditions",
+  "section": "weather",
+  "provider": "open-meteo",
+  "kind": "item",
+  "label": "Conditions",
+  "text": "Partly cloudy at 21:45 (76% cloud cover, 85% humidity, no precipitation), with a WNW wind at 13.3 km/h gusting to 29.2 km/h and a sea-level pressure of 1018.4 hPa.",
+  "order": 30,
+  "as_of": "21:45 local",
+  "sources": [
+    {
+      "url": "https://api.open-meteo.com/v1/forecast?latitude=42.7382&longitude=23.5975&current=temperature_2m,relative_humidity_2m,apparent_temperature,weather_code,cloud_cover,pressure_msl,wind_speed_10m,wind_gusts_10m&timezone=Europe%2FSofia"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "schema": "mb/item@1",
+  "id": "precipitation",
+  "section": "weather",
+  "provider": "open-meteo",
+  "kind": "item",
+  "label": "Precipitation",
+  "text": "Only 0.2 mm today, both hours in the evening (0.1 mm at 17:00 and 0.1 mm at 18:00, probability up to 23%); tomorrow is dry (0.0 mm, 0% probability) and warmer, high 6.8 °C / low 1.1 °C.",
+  "order": 40,
+  "as_of": "21:45 local",
+  "sources": [
+    {
+      "url": "https://api.open-meteo.com/v1/forecast?latitude=42.7382&longitude=23.5975&daily=precipitation_sum,precipitation_probability_max,weathercode&timezone=Europe%2FSofia"
+    },
+    {
+      "url": "https://wttr.in/42.7382,23.5975?format=j1"
+    }
+  ],
+  "flags": [
+    "Evening rain is a single-provider signal: open-meteo daily code 61 with 0.2 mm vs wttr.in 0.0 mm in every hourly slot."
+  ]
+}

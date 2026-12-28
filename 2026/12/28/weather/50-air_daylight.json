@@ -1,0 +1,22 @@
+{
+  "schema": "mb/item@1",
+  "id": "air_daylight",
+  "section": "weather",
+  "provider": "open-meteo",
+  "kind": "item",
+  "label": "Air & daylight",
+  "text": "US AQI 72 (moderate) at 21:00, with PM2.5 21.1 µg/m³, PM10 23.6 µg/m³, ozone 50.0 µg/m³ and nitrogen dioxide 8.7 µg/m³; daylight lasts 9 h 03 min, sunrise 07:55 and sunset 16:58, with a maximum UV index of 1.85.",
+  "order": 50,
+  "as_of": "21:00 local",
+  "sources": [
+    {
+      "url": "https://air-quality-api.open-meteo.com/v1/air-quality?latitude=42.7382&longitude=23.5975&timezone=Europe%2FSofia&current=us_aqi,pm2_5,pm10,ozone,nitrogen_dioxide"
+    },
+    {
+      "url": "https://api.open-meteo.com/v1/forecast?latitude=42.7382&longitude=23.5975&daily=sunrise,sunset,daylight_duration,uv_index_max&timezone=Europe%2FSofia"
+    }
+  ],
+  "flags": [
+    "Sunrise/sunset differ by 1–2 minutes between open-meteo (07:55 / 16:58) and wttr.in (07:56 / 17:00)."
+  ]
+}
