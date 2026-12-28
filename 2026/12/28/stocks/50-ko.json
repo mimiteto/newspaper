@@ -1,0 +1,36 @@
+{
+  "schema": "mb/item@1",
+  "id": "ko",
+  "section": "stocks",
+  "ticker": "KO",
+  "name": "The Coca-Cola Company",
+  "listing": "NYSE",
+  "price": 95.0,
+  "currency": "USD",
+  "change_abs": 0.93,
+  "change_pct_1d": 0.99,
+  "change_pct_5d": 1.73,
+  "change_pct_1m": -2.65,
+  "move_why": "Rose after Freedom Broker raised its price target on revised fourth-quarter estimates, citing resilient non-alcoholic demand against GLP-1 headwinds.",
+  "news": [
+    {
+      "id": "freedom-broker-target",
+      "headline": "Freedom Broker raises Coca-Cola price target to $97",
+      "summary": "Freedom Broker raised its Coca-Cola price target from $89 to $97 while keeping a Hold rating, citing resilient global non-alcoholic beverage demand and international growth, while flagging GLP-1 weight-management drugs as a structural headwind for sugary drinks.",
+      "published": "2026-12-28",
+      "url": "https://ng.investing.com/news/stock-market-news/cocacola-stock-price-target-raised-to-97-by-freedom-broker-on-revised-estimates-93CH-2876937",
+      "source": "Investing.com"
+    }
+  ],
+  "kind": "item",
+  "order": 50,
+  "as_of": "28 Dec 15:30 CET",
+  "sources": [
+    {
+      "url": "https://finance.yahoo.com/quote/KO/"
+    }
+  ],
+  "flags": [
+    "Yahoo's meta fulldayChangePercent disagreed with the daily-close series; the series value is used."
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "schema": "mb/item@1",
+  "id": "dfnd",
+  "section": "stocks",
+  "ticker": "DFND",
+  "name": "iShares Global Aerospace & Defence UCITS ETF USD (Acc)",
+  "listing": "Xetra",
+  "price": 8.85,
+  "currency": "EUR",
+  "change_abs": 0.05,
+  "change_pct_1d": 0.55,
+  "change_pct_5d": 7.91,
+  "change_pct_1m": 14.87,
+  "move_why": "Rose modestly after a strong month, with RTX, GE Aerospace and Rolls-Royce — together a fifth of the fund — carrying the defence theme.",
+  "holdings": [
+    {
+      "rank": 1,
+      "name": "RTX",
+      "weight_pct": 7.96,
+      "as_of": "30 Oct 2026"
+    },
+    {
+      "rank": 2,
+      "name": "GE Aerospace (ex General Electric)",
+      "weight_pct": 7.33,
+      "as_of": "30 Oct 2026"
+    },
+    {
+      "rank": 3,
+      "name": "Rolls-Royce Holdings",
+      "weight_pct": 6.66,
+      "as_of": "30 Oct 2026"
+    },
+    {
+      "rank": 4,
+      "name": "The Boeing Co.",
+      "weight_pct": 6.53,
+      "as_of": "30 Oct 2026"
+    },
+    {
+      "rank": 5,
+      "name": "Airbus SE",
+      "weight_pct": 6.4,
+      "as_of": "30 Oct 2026"
+    }
+  ],
+  "kind": "item",
+  "order": 120,
+  "as_of": "28 Dec 17:36 CET",
+  "sources": [
+    {
+      "url": "https://finance.yahoo.com/quote/5J50.DE/"
+    },
+    {
+      "url": "https://www.justetf.com/en/etf-profile.html?isin=IE000U9ODG19"
+    }
+  ],
+  "flags": [
+    "Held at IBKR under exchange code SBF (Euronext Paris); the quote above is the Xetra line 5J50.DE for the same ISIN. Bare DFND on Yahoo is a different, dead fund."
+  ]
+}

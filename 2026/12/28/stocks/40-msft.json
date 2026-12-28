@@ -1,0 +1,44 @@
+{
+  "schema": "mb/item@1",
+  "id": "msft",
+  "section": "stocks",
+  "ticker": "MSFT",
+  "name": "Microsoft Corporation",
+  "listing": "NASDAQ",
+  "price": 464.58,
+  "currency": "USD",
+  "change_abs": -2.05,
+  "change_pct_1d": -0.44,
+  "change_pct_5d": 2.75,
+  "change_pct_1m": -5.17,
+  "move_why": "Lagged as Citi cut its price target after a November outage and currency headwinds, while the dividend and buyback story was weighed against accelerating AI capital spending.",
+  "news": [
+    {
+      "id": "citi-target-cut",
+      "headline": "Citi lowers Microsoft price target to $650, keeps Buy rating",
+      "summary": "Citi cut its Microsoft price target from $680 to $650 while keeping a Buy rating, trimming near-term growth forecasts after a November system outage and currency headwinds, though it still expects Azure growth of 49% to 50% in constant currency.",
+      "published": "2026-12-28",
+      "url": "https://www.gurufocus.com/news/9272821/msft-stock-citi-lowers-target-to-650-keeps-buy-rating",
+      "source": "GuruFocus"
+    },
+    {
+      "id": "dividend-buyback-capex",
+      "headline": "Microsoft dividend and buybacks weighed against rising AI capex",
+      "summary": "Microsoft's quarterly dividend rose 8% to 98 cents and $37.7 billion remained under its $60 billion buyback authorisation at 30 September, but it expects to spend more than $50 billion in the second quarter of fiscal 2027, testing whether payouts can keep pace with AI infrastructure.",
+      "published": "2026-12-28",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/dividends-buybacks-keep-microsoft-stock-135200129.html",
+      "source": "Yahoo Finance"
+    }
+  ],
+  "kind": "item",
+  "order": 40,
+  "as_of": "28 Dec 15:30 CET",
+  "sources": [
+    {
+      "url": "https://finance.yahoo.com/quote/MSFT/"
+    }
+  ],
+  "flags": [
+    "Yahoo's meta fulldayChangePercent disagreed with the daily-close series; the series value is used."
+  ]
+}

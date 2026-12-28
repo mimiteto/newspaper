@@ -1,0 +1,26 @@
+{
+  "schema": "mb/item@1",
+  "id": "dkng",
+  "section": "stocks",
+  "ticker": "DKNG",
+  "name": "DraftKings Inc.",
+  "listing": "NASDAQ",
+  "price": 17.76,
+  "currency": "USD",
+  "change_abs": 0.06,
+  "change_pct_1d": 0.32,
+  "change_pct_5d": 4.14,
+  "change_pct_1m": 0.6,
+  "move_why": "No company-specific catalyst surfaced in the window; the line moved with a broadly flat US tape.",
+  "kind": "item",
+  "order": 70,
+  "as_of": "28 Dec 15:30 CET",
+  "sources": [
+    {
+      "url": "https://finance.yahoo.com/quote/DKNG/"
+    }
+  ],
+  "flags": [
+    "Yahoo's meta fulldayChangePercent disagreed with the daily-close series; the series value is used."
+  ]
+}

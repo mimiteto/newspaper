@@ -1,0 +1,41 @@
+{
+  "schema": "mb/item@1",
+  "id": "sapse",
+  "section": "stocks",
+  "ticker": "SAP.DE",
+  "name": "SAP SE",
+  "listing": "Xetra",
+  "price": 191.64,
+  "currency": "EUR",
+  "change_abs": 1.92,
+  "change_pct_1d": 1.01,
+  "change_pct_5d": 4.53,
+  "change_pct_1m": 0.96,
+  "move_why": "Rose with the DAX amid reports of exclusive talks to acquire the AI planning firm Pigment, which would feed SAP's Business Data Cloud and Joule assistant.",
+  "news": [
+    {
+      "id": "pigment-talks",
+      "headline": "SAP in exclusive talks to acquire AI planning firm Pigment",
+      "summary": "SAP is in exclusive talks to buy Pigment, last valued at about $2.3 billion, with a reported price near €3 billion and a close targeted for the first half of 2027; Pigment would become the preferred planning platform in the Business Data Cloud and Joule.",
+      "published": "2026-12-28",
+      "url": "https://www.wallstreet-online.de/nachricht/21894552-news-ueberblick-sap-aktuellen-meldungen-steckt",
+      "source": "Wall Street Online"
+    },
+    {
+      "id": "blackrock-voting",
+      "headline": "BlackRock voting stake in SAP edges higher",
+      "summary": "BlackRock disclosed attributed voting rights of 6.49% in SAP (6.66% including financial instruments), up from a 6.45% aggregate in the prior filing, following a threshold crossed on 18 December.",
+      "published": "2026-12-28",
+      "url": "https://www.ad-hoc-news.de/boerse/news/unternehmensnachrichten/blackrock-s-voting-stake-in-sap-edges-higher-as-investors-weigh-the-real-earnings-test/70707409",
+      "source": "ad-hoc-news.de"
+    }
+  ],
+  "kind": "item",
+  "order": 20,
+  "as_of": "28 Dec 17:36 CET",
+  "sources": [
+    {
+      "url": "https://finance.yahoo.com/quote/SAP.DE/"
+    }
+  ]
+}

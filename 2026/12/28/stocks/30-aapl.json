@@ -1,0 +1,44 @@
+{
+  "schema": "mb/item@1",
+  "id": "aapl",
+  "section": "stocks",
+  "ticker": "AAPL",
+  "name": "Apple Inc.",
+  "listing": "NASDAQ",
+  "price": 344.36,
+  "currency": "USD",
+  "change_abs": -1.31,
+  "change_pct_1d": -0.38,
+  "change_pct_5d": 1.95,
+  "change_pct_1m": -3.16,
+  "move_why": "Edged lower with US tech as chip-export restrictions and military strikes on Cuba weighed on sentiment, per Benzinga, despite holding up better than several chip stocks.",
+  "news": [
+    {
+      "id": "micron-memory-deal",
+      "headline": "Apple agrees to buy about $8.5 billion of US-made memory from Micron",
+      "summary": "Apple agreed to buy about $8.5 billion of US-made memory from Micron starting in 2028 and plans final Mac mini assembly in Houston, a supply move aimed at the memory-cost pressure behind its guided 45% to 46% December-quarter gross margin.",
+      "published": "2026-12-28",
+      "url": "https://www.tradingview.com/news/tradingview:f43413ed7277a:0-weekly-recap-apple-forecasts-7-10-revenue-growth-and-agrees-to-8-5b-micron-deal/",
+      "source": "TradingView"
+    },
+    {
+      "id": "iphone-security-warning",
+      "headline": "Apple warns of extremely sophisticated iPhone attack targeting select users",
+      "summary": "Apple warned that hackers may have exploited an iPhone vulnerability in an extremely sophisticated attack on a select group of users on iOS before 27.3, patched in iOS 27.3.1 released on 21 December.",
+      "published": "2026-12-27",
+      "url": "https://www.benzinga.com/markets/tech/26/12/64442489/apple-stock-performance-ai-ambitions-iphone-security-warning",
+      "source": "Benzinga"
+    }
+  ],
+  "kind": "item",
+  "order": 30,
+  "as_of": "28 Dec 15:30 CET",
+  "sources": [
+    {
+      "url": "https://finance.yahoo.com/quote/AAPL/"
+    }
+  ],
+  "flags": [
+    "Yahoo's meta fulldayChangePercent disagreed with the daily-close series; the series value is used."
+  ]
+}

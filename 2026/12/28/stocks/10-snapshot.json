@@ -1,0 +1,8 @@
+{
+  "schema": "mb/item@1",
+  "id": "snapshot",
+  "section": "stocks",
+  "kind": "context",
+  "text": "S&P 500 7,416.42, -0.20% on the day; Nasdaq Composite -0.49%; STOXX Europe 600 661.52, +0.68%; EUR/USD 1.07 as of 20:56 CET. Quotes stamped per item.",
+  "order": 10
+}
