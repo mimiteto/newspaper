@@ -1,0 +1,16 @@
+{
+  "schema": "mb/item@1",
+  "id": "services-prices-q3",
+  "section": "bulgarian-finances",
+  "topic": "Extra",
+  "amount": 6.8,
+  "kind": "item",
+  "label": "Услугите поскъпват с 6,8% през третото тримесечие",
+  "text": "През третото тримесечие цените на услугите са нараснали с 6,8% на годишна основа, а на общественото хранене — с 9,6%, докато обемът на ресторантьорските услуги е намалял с 12%; горивата за лични автомобили са поскъпнали с почти една трета.",
+  "order": 50,
+  "sources": [
+    {
+      "url": "https://p26.bg/news/balgariya-zavarshva-parvata-si-godina-s-evroto-pri-poskapi-goriva-i-uslugi-21816news.html"
+    }
+  ]
+}

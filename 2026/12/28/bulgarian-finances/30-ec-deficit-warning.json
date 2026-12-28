@@ -1,0 +1,15 @@
+{
+  "schema": "mb/item@1",
+  "id": "ec-deficit-warning",
+  "section": "bulgarian-finances",
+  "topic": "Extra",
+  "kind": "item",
+  "label": "Европейската комисия препоръча официално предупреждение при прекомерен дефицит",
+  "text": "На 22 декември Комисията препоръча на Съвета да отправи предупреждение към България по чл. 126, ал. 9 ДФЕС, с таван на нетните разходи от 4,8% през 2027 г. и доклад за предприети мерки до 19 март 2027 г.; очаква се Съветът да одобри предупреждението през януари 2027 г.",
+  "order": 30,
+  "sources": [
+    {
+      "url": "https://investbulgaria.com/bg/novini/bulgaria-eu-deficit-notice-article-126-9-net-expenditure-ceilings-2027-2029-march-deadline-analysis"
+    }
+  ]
+}

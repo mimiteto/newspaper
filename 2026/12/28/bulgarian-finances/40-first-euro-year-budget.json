@@ -1,0 +1,15 @@
+{
+  "schema": "mb/item@1",
+  "id": "first-euro-year-budget",
+  "section": "bulgarian-finances",
+  "topic": "Extra",
+  "kind": "item",
+  "label": "Първата година в еврозоната завършва с приет бюджет за 2027 г.",
+  "text": "БТА припомни на 28 декември, че България започна годината без приет бюджет и в процедура при прекомерен дефицит, а за 2027 г. е предвиден дефицит от 4,2% от БВП по начислен принцип и държавен дълг до 44,3 млрд. евро (31,4% от БВП) към края на годината.",
+  "order": 40,
+  "sources": [
+    {
+      "url": "https://www.bta.bg/en/news/economy/1274059-bulgaria-starts-first-year-in-euro-area-without-regular-budget-ends-it-with-202"
+    }
+  ]
+}
