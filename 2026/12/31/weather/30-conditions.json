@@ -1,0 +1,16 @@
+{
+  "schema": "mb/item@1",
+  "id": "conditions",
+  "section": "weather",
+  "provider": "open-meteo",
+  "kind": "item",
+  "label": "Conditions",
+  "text": "Mostly clear at 09:45 (18% cloud cover) turning overcast for the day, with a light north-easterly wind of 4.2 km/h and 82% humidity.",
+  "order": 30,
+  "as_of": "09:45 local",
+  "sources": [
+    {
+      "url": "https://api.open-meteo.com/v1/forecast?latitude=42.7382&longitude=23.5975&timezone=Europe%2FSofia&current=weather_code,cloud_cover,wind_speed_10m,wind_direction_10m,relative_humidity_2m&daily=weather_code"
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "schema": "mb/item@1",
+  "id": "precipitation",
+  "section": "weather",
+  "provider": "open-meteo",
+  "kind": "item",
+  "label": "Precipitation",
+  "text": "0.0 mm today with a maximum hourly probability of 0%; tomorrow brings 0.10 mm of light rain with a maximum probability of 40%, on a warmer day (high 11.3 °C).",
+  "order": 40,
+  "as_of": "09:45 local",
+  "sources": [
+    {
+      "url": "https://api.open-meteo.com/v1/forecast?latitude=42.7382&longitude=23.5975&timezone=Europe%2FSofia&daily=precipitation_sum,precipitation_probability_max,weather_code,temperature_2m_max&hourly=precipitation,precipitation_probability"
+    }
+  ],
+  "flags": [
+    "Tomorrow's rain is a single-provider signal: open-meteo daily code 61 and 0.10 mm vs wttr.in 0.3 mm at 46% overnight."
+  ]
+}

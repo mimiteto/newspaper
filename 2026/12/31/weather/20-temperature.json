@@ -1,0 +1,20 @@
+{
+  "schema": "mb/item@1",
+  "id": "temperature",
+  "section": "weather",
+  "metric": "air_temperature",
+  "provider": "open-meteo",
+  "kind": "item",
+  "label": "Temperature today",
+  "text": "High 7.7 °C / low -0.3 °C, 1.6 °C (feels like -1.4 °C) at 09:45, peak in the 14:00–15:00 hours.",
+  "order": 20,
+  "as_of": "09:45 local",
+  "sources": [
+    {
+      "url": "https://api.open-meteo.com/v1/forecast?latitude=42.7382&longitude=23.5975&timezone=Europe%2FSofia&current=temperature_2m,apparent_temperature&daily=temperature_2m_max,temperature_2m_min"
+    }
+  ],
+  "flags": [
+    "Today's high 7.7 °C (open-meteo) vs about 6 °C at noon (wttr.in)."
+  ]
+}

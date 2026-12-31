@@ -1,0 +1,19 @@
+{
+  "schema": "mb/item@1",
+  "id": "air_daylight",
+  "section": "weather",
+  "provider": "open-meteo",
+  "kind": "item",
+  "label": "Air & daylight",
+  "text": "US AQI 62 (PM2.5 19.0 µg/m³, PM10 20.7 µg/m³) at 09:00; daylight 9 h 05 min, sunrise 07:55, sunset 17:01, maximum UV index 2.05.",
+  "order": 50,
+  "as_of": "09:00 local",
+  "sources": [
+    {
+      "url": "https://air-quality-api.open-meteo.com/v1/air-quality?latitude=42.7382&longitude=23.5975&timezone=Europe%2FSofia&current=us_aqi,pm2_5,pm10"
+    },
+    {
+      "url": "https://api.open-meteo.com/v1/forecast?latitude=42.7382&longitude=23.5975&timezone=Europe%2FSofia&daily=sunrise,sunset,uv_index_max,daylight_duration"
+    }
+  ]
+}
