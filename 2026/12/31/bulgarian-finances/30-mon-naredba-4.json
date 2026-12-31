@@ -1,0 +1,15 @@
+{
+  "schema": "mb/item@1",
+  "id": "mon-naredba-4",
+  "section": "bulgarian-finances",
+  "topic": "Extra",
+  "kind": "item",
+  "label": "МОН: консултация по Наредба № 4 за нормиране и заплащане на труда",
+  "text": "На 30 декември МОН откри обществена консултация по проект за изменение на Наредба № 4 от 2017 г. за нормиране и заплащане на труда на педагогическите специалисти, която приключва на 29 януари 2027 г.",
+  "order": 30,
+  "sources": [
+    {
+      "url": "https://www.mon.bg/project-document/proekt-na-naredba-za-izmenenie-na-naredba-%e2%84%96-4-ot-2017-g-za-normirane-i-zaplasthane-na-truda-2/"
+    }
+  ]
+}
