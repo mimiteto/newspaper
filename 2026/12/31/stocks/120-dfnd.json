@@ -1,0 +1,58 @@
+{
+  "schema": "mb/item@1",
+  "id": "dfnd",
+  "section": "stocks",
+  "ticker": "DFND",
+  "name": "iShares Global Aerospace & Defence UCITS ETF USD (Acc)",
+  "listing": "Xetra",
+  "price": 8.858,
+  "currency": "EUR",
+  "change_abs": 0.01,
+  "change_pct_1d": 0.09,
+  "holdings": [
+    {
+      "rank": 1,
+      "name": "GE Aerospace (ex General Electric)",
+      "weight_pct": 8.09,
+      "as_of": "2026-11-30"
+    },
+    {
+      "rank": 2,
+      "name": "RTX",
+      "weight_pct": 7.97,
+      "as_of": "2026-11-30"
+    },
+    {
+      "rank": 3,
+      "name": "Rolls-Royce Holdings",
+      "weight_pct": 6.94,
+      "as_of": "2026-11-30"
+    },
+    {
+      "rank": 4,
+      "name": "The Boeing Co.",
+      "weight_pct": 6.55,
+      "as_of": "2026-11-30"
+    },
+    {
+      "rank": 5,
+      "name": "Airbus SE",
+      "weight_pct": 6.3,
+      "as_of": "2026-11-30"
+    }
+  ],
+  "kind": "item",
+  "order": 120,
+  "as_of": "30 Dec 2026 close",
+  "sources": [
+    {
+      "url": "https://finance.yahoo.com/quote/5J50.DE/"
+    },
+    {
+      "url": "https://www.justetf.com/en/etf-profile.html?isin=IE000U9ODG19"
+    }
+  ],
+  "flags": [
+    "Quoted via the Xetra line 5J50.DE (same ISIN, EUR); bare DFND on Yahoo is a different, dead fund."
+  ]
+}

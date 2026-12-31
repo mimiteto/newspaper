@@ -1,0 +1,47 @@
+{
+  "schema": "mb/item@1",
+  "id": "dkng",
+  "section": "stocks",
+  "ticker": "DKNG",
+  "name": "DraftKings",
+  "listing": "NASDAQ",
+  "price": 17.35,
+  "currency": "USD",
+  "change_abs": -0.55,
+  "change_pct_1d": -3.07,
+  "change_pct_5d": 0.58,
+  "change_pct_1m": -2.69,
+  "move_why": "Fell with the broader market on the third losing day, despite a 30 Dec upgrade citing 2027 guidance.",
+  "news": [
+    {
+      "id": "upgrade-2027-guidance",
+      "headline": "DraftKings upgraded after 31.9% fall; 2027 guidance reiterated",
+      "summary": "An upgrade on 30 Dec pointed to 2027 guidance of $7.35–7.75 billion revenue and $800 million–$1 billion EBITDA, with Predictions approaching cash-flow breakeven after heavy investment depressed profitability.",
+      "published": "2026-12-30",
+      "url": "https://seekingalpha.com/article/4981181-draftkings-has-fallen-enough-to-bet-on-upgrade",
+      "source": "Seeking Alpha",
+      "relevance": {
+        "brief": true,
+        "price_move": true,
+        "category": "analyst",
+        "confidence": 0.99,
+        "verdict": "keep",
+        "decided_by": "llama.cpp/unsloth/gemma-4-31B-it-GGUF:Q6_K_XL",
+        "decided_at": "2026-12-31T08:31:11.177Z",
+        "why": "brief=1.00 price_move=1.00",
+        "ambiguous": false
+      }
+    }
+  ],
+  "kind": "item",
+  "order": 70,
+  "as_of": "30 Dec 2026 close",
+  "sources": [
+    {
+      "url": "https://finance.yahoo.com/quote/DKNG/"
+    },
+    {
+      "url": "https://seekingalpha.com/article/4981181-draftkings-has-fallen-enough-to-bet-on-upgrade"
+    }
+  ]
+}

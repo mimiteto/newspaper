@@ -1,0 +1,47 @@
+{
+  "schema": "mb/item@1",
+  "id": "aapl",
+  "section": "stocks",
+  "ticker": "AAPL",
+  "name": "Apple Inc.",
+  "listing": "NASDAQ",
+  "price": 339.98,
+  "currency": "USD",
+  "change_abs": -3.42,
+  "change_pct_1d": -1.0,
+  "change_pct_5d": -0.46,
+  "change_pct_1m": -5.18,
+  "move_why": "Fell with the Magnificent Seven after hawkish Fed minutes; year-to-date strength was not enough to hold the tape.",
+  "news": [
+    {
+      "id": "fed-minutes-memory",
+      "headline": "Apple falls 1% with Magnificent Seven after hawkish Fed minutes",
+      "summary": "Fed minutes lifted expectations of further rate hikes and Apple fell with the tape; separately reported memory-component cost pressure could weigh on margins ahead of the 28 Jan report.",
+      "published": "2026-12-30",
+      "url": "https://www.cnbc.com/2026/12/29/stock-market-today-live-updates.html",
+      "source": "CNBC",
+      "relevance": {
+        "brief": true,
+        "price_move": true,
+        "category": "macro",
+        "confidence": 1.0,
+        "verdict": "keep",
+        "decided_by": "llama.cpp/unsloth/gemma-4-31B-it-GGUF:Q6_K_XL",
+        "decided_at": "2026-12-31T08:31:11.177Z",
+        "why": "brief=1.00 price_move=1.00",
+        "ambiguous": false
+      }
+    }
+  ],
+  "kind": "item",
+  "order": 30,
+  "as_of": "30 Dec 2026 close",
+  "sources": [
+    {
+      "url": "https://finance.yahoo.com/quote/AAPL/"
+    },
+    {
+      "url": "https://www.cnbc.com/2026/12/29/stock-market-today-live-updates.html"
+    }
+  ]
+}

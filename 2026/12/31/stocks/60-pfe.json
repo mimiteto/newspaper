@@ -1,0 +1,47 @@
+{
+  "schema": "mb/item@1",
+  "id": "pfe",
+  "section": "stocks",
+  "ticker": "PFE",
+  "name": "Pfizer",
+  "listing": "NYSE",
+  "price": 26.55,
+  "currency": "USD",
+  "change_abs": -0.12,
+  "change_pct_1d": -0.45,
+  "change_pct_5d": 1.07,
+  "change_pct_1m": -6.91,
+  "move_why": "Fell with the tape; a 29 Dec downgrade argued the stock had no edge over the market, not a company catalyst.",
+  "news": [
+    {
+      "id": "downgrade",
+      "headline": "Pfizer downgraded: 'Pointless to fight against the market'",
+      "summary": "A 29 Dec downgrade argued Pfizer offers no advantage over the market, which frames the defensive holding as a market proxy rather than a source of alpha.",
+      "published": "2026-12-29",
+      "url": "https://seekingalpha.com/",
+      "source": "Seeking Alpha",
+      "relevance": {
+        "brief": true,
+        "price_move": true,
+        "category": "analyst",
+        "confidence": 1.0,
+        "verdict": "keep",
+        "decided_by": "llama.cpp/unsloth/gemma-4-31B-it-GGUF:Q6_K_XL",
+        "decided_at": "2026-12-31T08:31:11.177Z",
+        "why": "brief=1.00 price_move=1.00",
+        "ambiguous": false
+      }
+    }
+  ],
+  "kind": "item",
+  "order": 60,
+  "as_of": "30 Dec 2026 close",
+  "sources": [
+    {
+      "url": "https://finance.yahoo.com/quote/PFE/"
+    },
+    {
+      "url": "https://seekingalpha.com/"
+    }
+  ]
+}

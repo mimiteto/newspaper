@@ -1,0 +1,58 @@
+{
+  "schema": "mb/item@1",
+  "id": "vhyl",
+  "section": "stocks",
+  "ticker": "VHYL",
+  "name": "Vanguard FTSE All-World High Div Yield UCITS ETF USD dist",
+  "listing": "Amsterdam",
+  "price": 84.4,
+  "currency": "EUR",
+  "change_abs": 0.16,
+  "change_pct_1d": 0.19,
+  "holdings": [
+    {
+      "rank": 1,
+      "name": "JPMorgan Chase & Co.",
+      "weight_pct": 1.98,
+      "as_of": "2026-11-30"
+    },
+    {
+      "rank": 2,
+      "name": "Samsung Electronics Co., Ltd.",
+      "weight_pct": 1.54,
+      "as_of": "2026-11-30"
+    },
+    {
+      "rank": 3,
+      "name": "ExxonMobil Holdings Corp.",
+      "weight_pct": 1.53,
+      "as_of": "2026-11-30"
+    },
+    {
+      "rank": 4,
+      "name": "Johnson & Johnson",
+      "weight_pct": 1.5,
+      "as_of": "2026-11-30"
+    },
+    {
+      "rank": 5,
+      "name": "AbbVie, Inc.",
+      "weight_pct": 1.18,
+      "as_of": "2026-11-30"
+    }
+  ],
+  "kind": "item",
+  "order": 110,
+  "as_of": "30 Dec 2026 close",
+  "sources": [
+    {
+      "url": "https://finance.yahoo.com/quote/VHYL.AS/"
+    },
+    {
+      "url": "https://www.justetf.com/en/etf-profile.html?isin=IE00B8GKDB10"
+    }
+  ],
+  "flags": [
+    "Quoted on Amsterdam as VHYL.AS; the Xetra line for this ISIN is VGWD."
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "schema": "mb/item@1",
+  "id": "ubu7",
+  "section": "stocks",
+  "ticker": "UBU7",
+  "name": "UBS Core MSCI World UCITS ETF dis",
+  "listing": "Xetra",
+  "price": 112.48,
+  "currency": "EUR",
+  "change_abs": 0.6,
+  "change_pct_1d": 0.54,
+  "holdings": [
+    {
+      "rank": 1,
+      "name": "Apple",
+      "weight_pct": 5.94,
+      "as_of": "2026-11-30"
+    },
+    {
+      "rank": 2,
+      "name": "NVIDIA Corp.",
+      "weight_pct": 4.01,
+      "as_of": "2026-11-30"
+    },
+    {
+      "rank": 3,
+      "name": "Microsoft Corp",
+      "weight_pct": 3.92,
+      "as_of": "2026-11-30"
+    },
+    {
+      "rank": 4,
+      "name": "Amazon.com, Inc.",
+      "weight_pct": 2.86,
+      "as_of": "2026-11-30"
+    },
+    {
+      "rank": 5,
+      "name": "Alphabet, Inc. A",
+      "weight_pct": 1.98,
+      "as_of": "2026-11-30"
+    }
+  ],
+  "kind": "item",
+  "order": 90,
+  "as_of": "30 Dec 2026 close",
+  "sources": [
+    {
+      "url": "https://finance.yahoo.com/quote/UBU7.DE/"
+    },
+    {
+      "url": "https://www.justetf.com/en/etf-profile.html?isin=IE00B7KQ7B66"
+    }
+  ],
+  "flags": [
+    "No 5d change shown: Yahoo printed an anomalous 117.05 bar on 18 Dec, next day 110.08, so the 5-session base is unreliable."
+  ]
+}

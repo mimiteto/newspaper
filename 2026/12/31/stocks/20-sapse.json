@@ -1,0 +1,48 @@
+{
+  "schema": "mb/item@1",
+  "id": "sapse",
+  "section": "stocks",
+  "ticker": "SAP.DE",
+  "name": "SAP SE",
+  "listing": "Xetra",
+  "price": 195.5,
+  "currency": "EUR",
+  "change_abs": 2.34,
+  "change_pct_1d": 1.21,
+  "move_why": "Fourth straight gain after the 22 Dec Pigment dip; the move was a broad European software lift rather than a new company announcement on 30 Dec.",
+  "news": [
+    {
+      "id": "pigment-recovery",
+      "headline": "SAP makes fourth straight gain after Pigment dip; no new company news on 30 Dec",
+      "summary": "SAP entered exclusive talks to buy AI planning-software maker Pigment on 22 Dec with no price named and a close targeted for H1 2027, and the stock has recovered for four sessions since; Q4 results follow on 28 Jan.",
+      "published": "2026-12-30",
+      "url": "https://aktiencheck.de/artikel/warum-steigt-sap-aktie-heute-30-dezember-2026",
+      "source": "aktiencheck.de",
+      "relevance": {
+        "brief": true,
+        "price_move": true,
+        "category": "strategic",
+        "confidence": 1.0,
+        "verdict": "keep",
+        "decided_by": "llama.cpp/unsloth/gemma-4-31B-it-GGUF:Q6_K_XL",
+        "decided_at": "2026-12-31T08:31:11.177Z",
+        "why": "brief=1.00 price_move=1.00",
+        "ambiguous": false
+      }
+    }
+  ],
+  "kind": "item",
+  "order": 20,
+  "as_of": "30 Dec 2026 close",
+  "sources": [
+    {
+      "url": "https://finance.yahoo.com/quote/SAP.DE/"
+    },
+    {
+      "url": "https://aktiencheck.de/artikel/warum-steigt-sap-aktie-heute-30-dezember-2026"
+    }
+  ],
+  "flags": [
+    "Yahoo's chart series had not finalised the 30 Dec daily bar at research time; the 195.50 close is cross-checked against aktiencheck's Xetra-Schluss report."
+  ]
+}

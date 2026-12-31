@@ -1,0 +1,55 @@
+{
+  "schema": "mb/item@1",
+  "id": "lyp6",
+  "section": "stocks",
+  "ticker": "LYP6",
+  "name": "Amundi Core STOXX Europe 600 UCITS ETF Acc",
+  "listing": "Xetra",
+  "price": 328.25,
+  "currency": "EUR",
+  "change_abs": 0.5,
+  "change_pct_1d": 0.15,
+  "holdings": [
+    {
+      "rank": 1,
+      "name": "ASML Holding NV",
+      "weight_pct": 3.55,
+      "as_of": "2026-11-24"
+    },
+    {
+      "rank": 2,
+      "name": "Roche Holding AG",
+      "weight_pct": 2.36,
+      "as_of": "2026-11-24"
+    },
+    {
+      "rank": 3,
+      "name": "Novartis AG",
+      "weight_pct": 2.02,
+      "as_of": "2026-11-24"
+    },
+    {
+      "rank": 4,
+      "name": "AstraZeneca PLC",
+      "weight_pct": 1.97,
+      "as_of": "2026-11-24"
+    },
+    {
+      "rank": 5,
+      "name": "HSBC Holdings Plc",
+      "weight_pct": 1.94,
+      "as_of": "2026-11-24"
+    }
+  ],
+  "kind": "item",
+  "order": 100,
+  "as_of": "30 Dec 2026 close",
+  "sources": [
+    {
+      "url": "https://finance.yahoo.com/quote/LYP6.DE/"
+    },
+    {
+      "url": "https://www.justetf.com/en/etf-profile.html?isin=LU0908500753"
+    }
+  ]
+}

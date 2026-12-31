@@ -1,0 +1,8 @@
+{
+  "schema": "mb/item@1",
+  "id": "snapshot",
+  "section": "stocks",
+  "kind": "context",
+  "text": "S&P 500 7,331.44, −0.84% on the 30 Dec close, a third straight losing day after hawkish Federal Reserve minutes; all quotes are 30 Dec closes, European daily bars not yet finalised in Yahoo's chart series at research time.",
+  "order": 10
+}

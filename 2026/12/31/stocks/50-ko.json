@@ -1,0 +1,23 @@
+{
+  "schema": "mb/item@1",
+  "id": "ko",
+  "section": "stocks",
+  "ticker": "KO",
+  "name": "Coca-Cola",
+  "listing": "NYSE",
+  "price": 94.11,
+  "currency": "USD",
+  "change_abs": -0.59,
+  "change_pct_1d": -0.62,
+  "change_pct_5d": 0.89,
+  "change_pct_1m": -3.38,
+  "move_why": "Fell with the tape, but held up better than the index in a defensive bid.",
+  "kind": "item",
+  "order": 50,
+  "as_of": "30 Dec 2026 close",
+  "sources": [
+    {
+      "url": "https://finance.yahoo.com/quote/KO/"
+    }
+  ]
+}
