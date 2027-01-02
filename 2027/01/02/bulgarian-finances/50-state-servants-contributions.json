@@ -1,0 +1,16 @@
+{
+  "schema": "mb/item@1",
+  "id": "state-servants-contributions",
+  "section": "bulgarian-finances",
+  "topic": "Extra",
+  "effective_date": "2027-01-01",
+  "kind": "item",
+  "label": "Държавните служители поемат лични осигуровки от 1 януари 2027 г.",
+  "text": "Държавните служители и заетите по Закона за съдебната власт започват да поемат лични осигурителни вноски по съотношението за останалите работещи, с компенсации срещу понижаване на нетните възнаграждения.",
+  "order": 50,
+  "sources": [
+    {
+      "url": "https://www.investor.bg/a/540-danatsi-i-byudzhet/441675-uvelichenie-na-minimalnata-zaplata-novi-danachni-oblekcheniya-kakvo-vliza-v-sila-ot-1-yanuari"
+    }
+  ]
+}

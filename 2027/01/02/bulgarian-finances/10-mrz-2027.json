@@ -1,0 +1,24 @@
+{
+  "schema": "mb/item@1",
+  "id": "mrz-2027",
+  "section": "bulgarian-finances",
+  "topic": "МРЗ",
+  "bill": "Постановление № 235",
+  "amount": 660,
+  "effective_date": "2027-01-01",
+  "kind": "item",
+  "label": "МРЗ 660 евро от 1 януари 2027 г.",
+  "text": "От 1 януари 2027 г. минималната месечна работна заплата става 660 евро (часова 3,98 евро), по Постановление № 235 на Министерския съвет от 29 октомври 2026 г.",
+  "order": 10,
+  "sources": [
+    {
+      "url": "https://www.investor.bg/a/540-danatsi-i-byudzhet/441675-uvelichenie-na-minimalnata-zaplata-novi-danachni-oblekcheniya-kakvo-vliza-v-sila-ot-1-yanuari"
+    },
+    {
+      "url": "https://trud.bg/a/articles/minimalnata-rabotna-zaplata-stava-660-evro-liniata-na-bednost-sashto-se-vdiga"
+    },
+    {
+      "url": "https://news.google.com/rss/search?q=%D0%BC%D0%B8%D0%BD%D0%B8%D0%BC%D0%B0%D0%BB%D0%BD%D0%B0+%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D0%BD%D0%B0+%D0%B7%D0%B0%D0%BF%D0%BB%D0%B0%D1%82%D0%B0&hl=bg&gl=BG&ceid=BG:bg"
+    }
+  ]
+}

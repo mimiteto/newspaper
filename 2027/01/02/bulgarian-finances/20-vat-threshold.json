@@ -1,0 +1,17 @@
+{
+  "schema": "mb/item@1",
+  "id": "vat-threshold",
+  "section": "bulgarian-finances",
+  "topic": "ДДС",
+  "amount": 60000,
+  "effective_date": "2027-01-01",
+  "kind": "item",
+  "label": "ДДС-прагът 60 000 евро от 1 януари 2027 г.",
+  "text": "Националният праг за задължителна регистрация по ЗДДС се увеличава от 51 130 на 60 000 евро годишен оборот, с поетапно повишаване до 70 000 евро от 1 януари 2028 г. и 75 000 евро от 1 януари 2029 г.",
+  "order": 20,
+  "sources": [
+    {
+      "url": "https://www.investor.bg/a/540-danatsi-i-byudzhet/441675-uvelichenie-na-minimalnata-zaplata-novi-danachni-oblekcheniya-kakvo-vliza-v-sila-ot-1-yanuari"
+    }
+  ]
+}

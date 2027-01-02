@@ -1,0 +1,17 @@
+{
+  "schema": "mb/item@1",
+  "id": "insurance-ceiling",
+  "section": "bulgarian-finances",
+  "topic": "МРЗ",
+  "amount": 2400,
+  "effective_date": "2027-01-01",
+  "kind": "item",
+  "label": "Максимален осигурителен доход 2400 евро от 1 януари 2027 г.",
+  "text": "Максималният месечен осигурителен доход се увеличава от 2300 на 2400 евро, а минималният осигурителен доход за самоосигуряващите се става 660 евро заедно с новата МРЗ.",
+  "order": 30,
+  "sources": [
+    {
+      "url": "https://www.investor.bg/a/540-danatsi-i-byudzhet/441675-uvelichenie-na-minimalnata-zaplata-novi-danachni-oblekcheniya-kakvo-vliza-v-sila-ot-1-yanuari"
+    }
+  ]
+}
