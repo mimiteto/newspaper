@@ -1,0 +1,32 @@
+{
+  "schema": "mb/item@1",
+  "id": "pfe",
+  "section": "stocks",
+  "ticker": "PFE",
+  "name": "Pfizer",
+  "listing": "NYSE",
+  "price": 26.41,
+  "currency": "USD",
+  "change_abs": -0.14,
+  "change_pct_1d": -0.53,
+  "change_pct_5d": -0.15,
+  "move_why": "Essentially flat into the close after the first 2027 outlook, issued 15 December, set the frame: growth from launched and acquired products offset by loss of exclusivity.",
+  "news": [
+    {
+      "id": "guidance-2027",
+      "headline": "Pfizer reaffirms 2026 guidance and issues first 2027 outlook",
+      "summary": "Pfizer guided 2027 revenue of $58–61 billion and adjusted EPS of $2.70–2.90, warning loss of exclusivity cuts revenue by about $5 billion, which makes the flat close a guidance story rather than drift.",
+      "published": "2026-12-31",
+      "url": "https://kalkine.com/news/healthcare/pfizer-nysepfe-stock-is-little-changed-premarket-as-futures-slip-on-final-day-of-2026",
+      "source": "Kalkine"
+    }
+  ],
+  "kind": "item",
+  "order": 60,
+  "as_of": "31 Dec close",
+  "sources": [
+    {
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/PFE?range=3mo&interval=1d"
+    }
+  ]
+}

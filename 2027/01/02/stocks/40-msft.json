@@ -1,0 +1,32 @@
+{
+  "schema": "mb/item@1",
+  "id": "msft",
+  "section": "stocks",
+  "ticker": "MSFT",
+  "name": "Microsoft",
+  "listing": "NASDAQ",
+  "price": 457.31,
+  "currency": "USD",
+  "change_abs": -4.86,
+  "change_pct_1d": -1.05,
+  "change_pct_5d": -0.63,
+  "move_why": "Led the megacap decline into the year-end close as higher yields and oil pressured the tape, extending a year in which AI-trade doubts weighed on the name.",
+  "news": [
+    {
+      "id": "dec31-selloff",
+      "headline": "Megacaps Microsoft and Apple lead declines as Wall Street closes out a turbulent 2026",
+      "summary": "Microsoft fell 1.05% on 31 December in a broad selloff driven by rising oil and Treasury yields, closing 2026 down 5.44% — a tape move that explains the day but not the year's AI-spending debate.",
+      "published": "2026-12-31",
+      "url": "https://moneywise.com/investing/stocks/sp-500-weakest-year-2022-nvda-stock-fed-rate-hikes",
+      "source": "Reuters via Moneywise"
+    }
+  ],
+  "kind": "item",
+  "order": 40,
+  "as_of": "31 Dec close",
+  "sources": [
+    {
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/MSFT?range=3mo&interval=1d"
+    }
+  ]
+}

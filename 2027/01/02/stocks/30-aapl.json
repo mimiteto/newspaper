@@ -1,0 +1,32 @@
+{
+  "schema": "mb/item@1",
+  "id": "aapl",
+  "section": "stocks",
+  "ticker": "AAPL",
+  "name": "Apple",
+  "listing": "NASDAQ",
+  "price": 337.33,
+  "currency": "USD",
+  "change_abs": -2.65,
+  "change_pct_1d": -0.78,
+  "change_pct_5d": -1.49,
+  "move_why": "Fell with the broad year-end selloff as oil and Treasury yields rose; the decline did not change its standing as the best-performing Magnificent Seven name in 2026.",
+  "news": [
+    {
+      "id": "year-best",
+      "headline": "Apple stock closes 2026 up 24%, continues longest positive streak since 2014",
+      "summary": "Apple closed 2026 up 24.08% at $337.33, ahead of every other Magnificent Seven name, despite the final session's selloff, which is why the year-end dip reads as tape rather than thesis.",
+      "published": "2026-12-31",
+      "url": "https://9to5mac.com/2026/12/31/apple-stock-closes-2026-up-24-continues-longest-positive-streak-since-2014/",
+      "source": "9to5Mac"
+    }
+  ],
+  "kind": "item",
+  "order": 30,
+  "as_of": "31 Dec close",
+  "sources": [
+    {
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/AAPL?range=3mo&interval=1d"
+    }
+  ]
+}

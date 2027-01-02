@@ -1,0 +1,22 @@
+{
+  "schema": "mb/item@1",
+  "id": "dkng",
+  "section": "stocks",
+  "ticker": "DKNG",
+  "name": "DraftKings",
+  "listing": "NASDAQ",
+  "price": 17.42,
+  "currency": "USD",
+  "change_abs": 0.07,
+  "change_pct_1d": 0.4,
+  "change_pct_5d": 0.99,
+  "move_why": "Held flat against a falling tape; the sources consulted for the last session carried only promotional and DFS content, no company catalyst.",
+  "kind": "item",
+  "order": 70,
+  "as_of": "31 Dec close",
+  "sources": [
+    {
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/DKNG?range=3mo&interval=1d"
+    }
+  ]
+}

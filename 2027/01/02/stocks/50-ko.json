@@ -1,0 +1,22 @@
+{
+  "schema": "mb/item@1",
+  "id": "ko",
+  "section": "stocks",
+  "ticker": "KO",
+  "name": "Coca-Cola",
+  "listing": "NYSE",
+  "price": 93.24,
+  "currency": "USD",
+  "change_abs": -0.87,
+  "change_pct_1d": -0.92,
+  "change_pct_5d": -0.37,
+  "move_why": "Fell with the broad year-end tape; no company catalyst was found in the sources consulted for the last session.",
+  "kind": "item",
+  "order": 50,
+  "as_of": "31 Dec close",
+  "sources": [
+    {
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/KO?range=3mo&interval=1d"
+    }
+  ]
+}

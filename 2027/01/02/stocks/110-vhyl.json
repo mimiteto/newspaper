@@ -1,0 +1,60 @@
+{
+  "schema": "mb/item@1",
+  "id": "vhyl",
+  "section": "stocks",
+  "ticker": "VHYL",
+  "name": "Vanguard FTSE All-World High Div Yield UCITS ETF USD dist",
+  "listing": "Euronext Amsterdam",
+  "price": 84.16,
+  "currency": "EUR",
+  "change_abs": -0.24,
+  "change_pct_1d": -0.28,
+  "change_pct_5d": 1.14,
+  "move_why": "Near-flat, with the defensive top holdings offsetting each other: ExxonMobil rose on 31 December while JPMorgan and Coca-Cola fell in the same US session.",
+  "holdings": [
+    {
+      "rank": 1,
+      "name": "JPMorgan Chase & Co.",
+      "weight_pct": 1.98,
+      "as_of": "2026-11-30"
+    },
+    {
+      "rank": 2,
+      "name": "Samsung Electronics Co., Ltd.",
+      "weight_pct": 1.54,
+      "as_of": "2026-11-30"
+    },
+    {
+      "rank": 3,
+      "name": "ExxonMobil Holdings Corp.",
+      "weight_pct": 1.53,
+      "as_of": "2026-11-30"
+    },
+    {
+      "rank": 4,
+      "name": "Johnson & Johnson",
+      "weight_pct": 1.5,
+      "as_of": "2026-11-30"
+    },
+    {
+      "rank": 5,
+      "name": "AbbVie, Inc.",
+      "weight_pct": 1.18,
+      "as_of": "2026-11-30"
+    }
+  ],
+  "kind": "item",
+  "order": 110,
+  "as_of": "31 Dec 15:00 CET",
+  "sources": [
+    {
+      "url": "https://www.justetf.com/en/etf-profile.html?isin=IE00B8GKDB10"
+    },
+    {
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/VHYL.AS?range=3mo&interval=1d"
+    }
+  ],
+  "flags": [
+    "Quote is the Amsterdam VHYL.AS line (same ISIN IE00B8GKDB10); stockanalysis has no VHYL page. Holdings as of 30 Nov 2026 (justETF)."
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "schema": "mb/item@1",
+  "id": "snapshot",
+  "section": "stocks",
+  "kind": "context",
+  "text": "S&P 500 7,265.61, -0.90% on 31 Dec, finishing 2026 up 6.1%; EUR/USD 1.0597 on 31 Dec. Xetra quotes are the 30 Dec close (New Year holiday), US quotes the 31 Dec close; stamped per item.",
+  "order": 10
+}

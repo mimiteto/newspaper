@@ -1,0 +1,32 @@
+{
+  "schema": "mb/item@1",
+  "id": "sapse",
+  "section": "stocks",
+  "ticker": "SAP.DE",
+  "name": "SAP SE",
+  "listing": "Xetra",
+  "price": 195.5,
+  "currency": "EUR",
+  "change_abs": 2.34,
+  "change_pct_1d": 1.21,
+  "change_pct_5d": 2.81,
+  "move_why": "Fourth straight gain as the recovery from the Pigment-deal dip continued, carried by a broad lift in European software rather than a company announcement on the day.",
+  "news": [
+    {
+      "id": "pigment",
+      "headline": "SAP enters exclusive talks to buy AI planning platform Pigment",
+      "summary": "Exclusive talks to buy Pigment, announced 22 December with closing expected in the first half of 2027 and no price disclosed, have become the story the recovery from the initial dip is being judged against.",
+      "published": "2026-12-30",
+      "url": "https://aktiencheck.de/artikel/warum-steigt-sap-aktie-heute-30-dezember-2026",
+      "source": "AktienCheck"
+    }
+  ],
+  "kind": "item",
+  "order": 20,
+  "as_of": "30 Dec 15:08 CET",
+  "sources": [
+    {
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/SAP.DE?range=3mo&interval=1d"
+    }
+  ]
+}
