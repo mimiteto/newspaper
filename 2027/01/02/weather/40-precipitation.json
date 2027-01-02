@@ -1,0 +1,22 @@
+{
+  "schema": "mb/item@1",
+  "id": "precipitation",
+  "section": "weather",
+  "provider": "open-meteo",
+  "kind": "item",
+  "label": "Precipitation",
+  "text": "No rain today (0.0 mm, max hourly probability 8%); tomorrow stays dry at 0.0 mm, but 4 January brings 14.8 mm with a temperature fall to a high of 7.9 °C and a low of -0.9 °C.",
+  "order": 40,
+  "as_of": "10:15 local",
+  "sources": [
+    {
+      "url": "https://api.open-meteo.com/v1/forecast?latitude=42.7382&longitude=23.5975&timezone=Europe%2FSofia&daily=temperature_2m_max,temperature_2m_min,precipitation_sum,precipitation_probability_max,sunrise,sunset,daylight_duration,uv_index_max&current=temperature_2m,apparent_temperature,relative_humidity_2m,wind_speed_10m,wind_gusts_10m"
+    },
+    {
+      "url": "https://wttr.in/Novi%20Iskar?2nqT"
+    }
+  ],
+  "flags": [
+    "Tomorrow's rain is a single-provider signal: open-meteo shows 0.0 mm on 3 January while wttr.in shows patchy rain by day (25%) and light drizzle at night (0.2 mm, 52%)."
+  ]
+}

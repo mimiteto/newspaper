@@ -1,0 +1,16 @@
+{
+  "schema": "mb/item@1",
+  "id": "conditions",
+  "section": "weather",
+  "provider": "open-meteo",
+  "kind": "item",
+  "label": "Conditions",
+  "text": "Clear at 10:15 with 0% cloud cover, 84% humidity, wind 3.7 km/h gusting 9.4 km/h, sea-level pressure 1011.1 hPa.",
+  "order": 30,
+  "as_of": "10:15 local",
+  "sources": [
+    {
+      "url": "https://api.open-meteo.com/v1/forecast?latitude=42.7382&longitude=23.5975&timezone=Europe%2FSofia&daily=temperature_2m_max,temperature_2m_min,precipitation_sum,precipitation_probability_max,sunrise,sunset,daylight_duration,uv_index_max&current=temperature_2m,apparent_temperature,relative_humidity_2m,wind_speed_10m,wind_gusts_10m"
+    }
+  ]
+}
